@@ -1,0 +1,17 @@
+﻿l_english:
+    STATE_ABU_DHABI_muskati: "Kalba—Fujairah"
+    STATE_ABU_DHABI_omani: "Kalba—Fujairah"
+    
+    STATE_HAIL_syrian: "Homs"
+    STATE_HAIL_iraqi: "Karbala"
+    STATE_HAIL_hashemite: "Amman"
+    
+    STATE_DEIR_EZ_ZOR_iraqi: "Nineveh"
+    
+    STATE_BALUCHISTAN_muskati: "Gwadar"
+    
+    STATE_HILL_PUNJAB_indian: "Punjab"
+    HUB_NAME_STATE_HILL_PUNJAB_city_indian: "Ludhiana"
+    HUB_NAME_STATE_HILL_PUNJAB_mine_indian: "Shimla"
+    HUB_NAME_STATE_HILL_PUNJAB_farm_indian: "Amritsar"
+    HUB_NAME_STATE_HILL_PUNJAB_wood_indian: "Patiala"
