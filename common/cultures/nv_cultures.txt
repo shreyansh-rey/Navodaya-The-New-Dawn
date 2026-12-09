@@ -1,0 +1,8662 @@
+﻿parsi= {
+	color= rgb{ 315 100 57 }
+	religion = mazdayasna
+	heritage = heritage_iranian
+	language = language_western_indic
+	traditions = { tradition_persianate }
+	male_common_first_names = {
+		Rustom
+		Sohrab
+		Cyrus
+		Darius
+		Xerxes
+		Ardeshir
+		Hormazd
+		Behram
+		Noshir
+		Feroze
+		Phiroze
+		Adil
+		Farhad
+		Kaizad
+		Zubin
+		Jehangir
+		Aspi
+		Aspandiar
+		Dinshaw
+		Ervad
+		Khurshed
+	}
+	female_common_first_names = {
+		Avan
+		Roshni
+		Mehroo
+		Mehru
+		Perin
+		Freny
+		Bapsy
+		Homai
+		Tehmina
+		Dilshad
+		Farida
+		Roshan
+		Gool
+		Gul
+		Shirin
+		Zarine
+		Zarin
+		Zareen
+		Yasmin
+		Meher
+		Nargis
+		Tanaz
+		Veera
+	}
+	noble_last_names = {
+		Tata
+		Manekshaw
+		Dastur
+		Irani
+		Contractor #Arey mai sirf ek baar baman hu
+	}
+	common_last_names = {
+		Singh Sodhi #Oye papa ji
+		Godrej
+		Wadia
+		Mistry
+		Engineer
+		Patel
+		Doctor
+		Commissariat
+		Mehta
+		Dalal
+		Reporter
+		Batliwala
+		Daruwala
+		Sodawaterwala
+		Anklesaria
+		Pavri
+		Madon
+		Marker
+		Kanga
+	}
+	male_regal_first_names = {
+		Jamshed	#in honour
+		Nusserwan #in honour
+		Ratan #in honour
+		Naval #in honour
+		Hormus
+		Fram
+		Sam Bahadur #in honour
+		Sam
+		Baman
+		Boman
+		Ek bar Baman #Elite ball knowledge required
+		Nari #Another elite ball drop
+		Dastur
+	}
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+saraiki = {
+	color = rgb{ 35 65 75 }
+	religion = sunni
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Ahmed
+		Ali
+		Hassan
+		Hussain
+		Muhammad
+		Mustafa
+		Imran
+		Rashid
+		Javed
+		Khalid
+		Tariq
+		Shabbir
+		Yousaf
+		Farooq
+		Akram
+		Bashir
+		Rafiq
+		Latif
+		Sajid
+		Nadeem
+	}
+	
+	female_common_first_names = {
+		Ayesha
+		Fatima
+		Zainab
+		Khadija
+		Shazia
+		Nasreen
+		Yasmeen
+		Rukhsana
+		Parveen
+		Shabana
+		Samina
+		Farzana
+		Rubina
+		Najma
+		Sultana
+		Tahira
+		Nargis
+		Uzma
+		Saima
+		Lubna
+	}
+	
+	male_regal_first_names = {
+		Bahadur
+		Nawaz
+		Shahbaz
+		Ghulam Mustafa
+		Ghulam Hussain
+		Ghulam Ali
+		Mirza
+		Khan Bahadur
+		Sultan Ahmed
+		Fakharuddin
+	}
+	
+	common_last_names = {
+	    Baloch
+		Khosa
+		Leghari
+		Mazari
+		Lund
+		Gopang
+		Chandio
+		Jatoi
+		Qureshi
+		Ansari
+		Siddiqui
+		Shaikh
+		Malik
+		Mughal
+		Abbasi
+		Rajput
+		Pathan
+		Soomro
+		Kalhoro
+		Sandila
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+dardic = {
+	color = rgb{ 210 35 55 }
+	religion = shiite
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Afaq
+		Shafiq
+		Yasin
+		Imran
+		Tariq
+		Bashir
+		Nazir
+		Javed
+		Farooq
+		Rafiq
+		Zubair
+		Ashraf
+		Iqbal
+		Shabbir
+		Latif
+		Ghulam
+		Parvez
+		Sajjad
+		Qasim
+		Rashid
+	}
+	
+	female_common_first_names = {
+		Shazia
+		Yasmeen
+		Farzana
+		Rukhsana
+		Parveen
+		Shabnam
+		Nazia
+		Tahira
+		Zareena
+		Khalida
+		Rubina
+		Sakeena
+		Nusrat
+		Shaista
+		Hameeda
+		Mehnaz
+		Ghazala
+		Rafia
+		Nargis
+		Dilshad
+	}
+	
+	male_regal_first_names = {
+		Sultan Shah
+		Ali Sher Khan
+		Ghazi Khan
+		Nasiruddin Shah
+		Shamsuddin
+		Jalal Khan
+		Fakhruddin Shah
+		Karimdad Khan
+		Zain-ul-Abidin
+		Muzaffar Shah
+	}
+	
+	common_last_names = {
+	    Bhat
+	    Dar
+	    Lone
+	    Wani
+	    Mir
+	    Sheikh
+	    Khan
+	    Malik
+	    Shah
+	    Butt
+	    Magray
+	    Andrabi
+	    Qadri
+	    Gilani
+	    Sofi
+	    Baig
+	    Raina
+	    Khanday
+	    Parray
+	    Zargar
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+balti = {
+	color = rgb{ 195 45 65 }
+	religion = shiite
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Ali
+		Hussain
+		Mehdi
+		Abbas
+		Kazim
+		Raza
+		Baqir
+		Jafar
+		Taqi
+		Askari
+		Yaqoob
+		Ibrahim
+		Musa
+		Hassan
+		Sajjad
+		Murtaza
+		Shabbir
+		Ghulam
+		Karim
+		Ismail
+	}
+	
+	female_common_first_names = {
+		Fatima
+		Zahra
+		Zainab
+		Sakina
+		Khadija
+		Ruqaiya
+		Kubra
+		Sugra
+		Yasmin
+		Batool
+		Tahira
+		Shireen
+		Parveen
+		Raziya
+		Nargis
+		Dilruba
+		Mehrunisa
+		Shaheena
+		Farida
+		Nazima
+	}
+	
+	male_regal_first_names = {
+		Ali Sher Khan Anchan
+		Yabgo Raja
+		Sultan Abbas Khan
+		Mirza Ali Khan
+		Raja Ghazanfar Ali
+		Sultan Mehdi Khan
+		Shah Murad
+		Ali Khan of Skardu
+		Raja Ismail Khan
+		Sultan Raza Khan
+	}
+	
+	common_last_names = {
+	    Khan
+		Ali
+		Abbas
+		Hussain
+		Raza
+		Baig
+		Sheikh
+		Syed
+		Shah
+		Naqvi
+		Kazmi
+		Rizvi
+		Askari
+		Baltistani
+		Skardui
+		Shigarvi
+		Khapluvi
+		Yabgo
+		Barcha
+		Gondal
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+dogra = {
+	color = rgb{ 28 65 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Ranbir
+		Gulab
+		Dhian
+		Amar
+		Raghunath
+		Hari
+		Krishan
+		Baldev
+		Rajinder
+		Surinder
+		Joginder
+		Kuldeep
+		Devinder
+		Bishan
+		Mohan
+		Chaman
+		Prem
+		Omkar
+		Vijay
+		Ajit
+	}
+	
+	female_common_first_names = {
+		Shanta
+		Kamla
+		Vimla
+		Sushma
+		Rajni
+		Sunita
+		Kiran
+		Neelam
+		Poonam
+		Meena
+		Rekha
+		Usha
+		Asha
+		Saroj
+		Anita
+		Madhu
+		Veena
+		Indira
+		Savitri
+		Geeta
+	}
+	
+	male_regal_first_names = {
+		Gulab Singh
+		Ranbir Singh
+		Pratap Singh
+		Hari Singh
+		Dhian Singh
+		Suchet Singh
+		Amar Singh
+		Ranjit Dev
+		Ajit Singh
+		Vikram Singh
+	}
+	
+	common_last_names = {
+	    Jamwal
+	    Singh
+	    Chib
+	    Slathia
+	    Pathania
+	    Katoch
+	    Manhas
+	    Sambyal
+	    Langeh
+	    Charak
+	    Billoria
+	    Kotwal
+	    Rathore
+	    Thakur
+	    Parihar
+	    Jasrotia
+	    Mankotia
+	    Raina
+	    Mahajan
+	    Gupta
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+brahui = {
+	color = rgb{ 185 50 60 }
+	religion = sunni
+	heritage = heritage_iranian
+	language = language_baluchi
+	traditions = { tradition_persianate }
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Ali
+		Hussain
+		Mehdi
+		Abbas
+		Kazim
+		Raza
+		Baqir
+		Jafar
+		Taqi
+		Askari
+		Yaqoob
+		Ibrahim
+		Musa
+		Hassan
+		Sajjad
+		Murtaza
+		Shabbir
+		Ghulam
+		Karim
+		Ismail
+	}
+	
+	female_common_first_names = {
+		Fatima
+		Zahra
+		Zainab
+		Sakina
+		Khadija
+		Ruqaiya
+		Kubra
+		Sugra
+		Yasmin
+		Batool
+		Tahira
+		Shireen
+		Parveen
+		Raziya
+		Nargis
+		Dilruba
+		Mehrunisa
+		Shaheena
+		Farida
+		Nazima
+	}
+	
+	male_regal_first_names = {
+		Ali Sher Khan Anchan
+		Yabgo Raja
+		Sultan Abbas Khan
+		Mirza Ali Khan
+		Raja Ghazanfar Ali
+		Sultan Mehdi Khan
+		Shah Murad
+		Ali Khan of Skardu
+		Raja Ismail Khan
+		Sultan Raza Khan
+	}
+	
+	common_last_names = {
+	    Khan
+		Ali
+		Abbas
+		Hussain
+		Raza
+		Baig
+		Sheikh
+		Syed
+		Shah
+		Naqvi
+		Kazmi
+		Rizvi
+		Askari
+		Baltistani
+		Skardui
+		Shigarvi
+		Khapluvi
+		Yabgo
+		Barcha
+		Gondal
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+rajbongshi = {
+	color = rgb{ 105 55 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	obsessions = {
+		tea
+		opium
+	}
+	
+	male_common_first_names = {
+		Birendra
+		Dhirendra
+		Upendra
+		Narendra
+		Bhupen
+		Naren
+		Gopal
+		Harendra
+		Jiten
+		Tapan
+		Pradip
+		Nirmal
+		Ratan
+		Khagen
+		Bhaben
+		Mohan
+		Dinesh
+		Kailash
+		Rajen
+		Shyam
+	}
+	
+	female_common_first_names = {
+		Malati
+		Purnima
+		Bina
+		Gita
+		Sita
+		Laxmi
+		Rina
+		Mina
+		Protima
+		Anima
+		Karuna
+		Manju
+		Rekha
+		Basanti
+		Champa
+		Parul
+		Niva
+		Kabita
+		Sandhya
+		Arati
+	}
+	
+	male_regal_first_names = {
+		Nara Narayan
+		Biswa Singha
+		Lakshmi Narayan
+		Bir Narayan
+		Dharma Narayan
+		Pran Narayan
+		Mod Narayan
+		Harendra Narayan
+		Shivendra Narayan
+		Upendra Narayan
+	}
+	
+	common_last_names = {
+	    Ray
+		Roy
+		Barman
+		Barhaman
+		Sarkar
+		Das
+		Pramanik
+		Adhikari
+		Ray
+		Singha
+		Debnath
+		Nath
+		Mandal
+		Biswas
+		Dutta
+		Choudhury
+		Sutradhar
+		Paul
+		Sen
+		Saha
+		Karmakar
+		Malakar
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+garo = {
+	color = rgb{ 125 55 60 }
+	religion = protestant
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Malseng
+		Rikman
+		Jakseng
+		Dilseng
+		Rangsa
+		Chalseng
+		Maraksa
+		Bolseng
+		Sangma
+		Nokseng
+		Rikjak
+		Momin
+		Areng
+		Chisik
+		Rengman
+		Jakgitcham
+		Chiram
+		Rongram
+		Mekman
+		Saljong		
+	}
+	female_common_first_names = {
+		Rikme
+		Nengminza
+		Sengchi
+		Dalbeng
+		Chisikme
+		Rimsa
+		Nengseng
+		Bimang
+		Raksam
+		Melchi
+		Rangme
+		Chiramme
+		Mikseng
+		Dilmika
+		Bolsim
+		Rengchi
+		Noksim
+		Chisak
+		Arengme
+		Salbina	
+	}
+	male_regal_first_names = {
+		Saljong
+		Nokma
+		Malseng
+		Rikman
+		Rangsa
+		Chalseng
+		Dilseng
+		Bolseng
+		Rengman
+		Maraksa	
+	}
+	common_last_names = {
+		Sangma
+		Marak
+		Momin
+		Shira
+		A Sangma
+		Rikman
+		Chisik
+		Areng
+		Rengma
+		Nengminza
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian	
+}
+
+khasi = {
+	color = rgb{ 150 50 65 }
+	religion = protestant
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Kynsai
+		Kyrshan
+		Rishot
+		Banri
+		Phrangki
+		Kmen
+		Iohbor
+		Ryntathiang
+		Synshar
+		Kharshiing
+		Banshan
+		Rishan
+		Kyrsoibor
+		Pynshai
+		Lurshai
+		Meban
+		Rynjah
+		Iamonlang
+		Kyrmen
+		Phrangsngi	
+	}
+	female_common_first_names = {
+		Kyntiew
+		Iamon
+		Pynhun
+		Rida
+		Iabamon
+		Kongsha
+		Pynshngain
+		Rishibha
+		Kmenlang
+		Iohi
+		Ryntihun
+		Pynbiang
+		Kynpham
+		Iashisha
+		Ridaia
+		Pynkmen
+		Iarisa
+		Kyntiewdor
+		Iabani
+		Pynsuk	
+	}
+	male_regal_first_names = {
+		Tirot
+		U
+		Syiem
+		Blei
+		Rishot
+		Kyrshan
+		Kmen
+		Ryntathiang
+		Phrang
+		Synshar	
+	}
+	common_last_names = {
+		Kharkongor
+		Nongrum
+		Myrboh
+		Ryntathiang
+		Nongkynrih
+		Kharbani
+		Nongbri
+		Kharshiing
+		Nongkhlaw
+		Diengdoh	
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian	
+}
+
+jaintia = {
+	color = rgb{ 165 45 60 }
+	religion = protestant
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+
+	male_common_first_names = {
+		Ksan
+		Dapmon
+		Phervan
+		Suting
+		Lamare
+		Suchen
+		Pynkhraw
+		Talang
+		Rymbai
+		Sumer
+		Iathen
+		Kynpham
+		Dkhar
+		Lapasam
+		Phrangsngi
+		Iamonlang
+		Sutingkha
+		Raliang
+		Bamon
+		Pynhun
+	}
+	female_common_first_names = {
+		Iamon
+		Kyntiew
+		Pynhun
+		Suting
+		Rida
+		Iabamon
+		Pynbiang
+		Talang
+		Kynpham
+		Rymbai
+		Sumeri
+		Iathiang
+		Pynsuk
+		Kyntiewdor
+		Iarisa
+		Pynkmen
+		Raliang
+		Sutingchi
+		Iabani
+		Lamare		
+	}
+	male_regal_first_names = {
+		Behdienkhlam
+		Dhan
+		Manik
+		Ksan
+		Suting
+		Rymbai
+		Talang
+		Sumer
+		Pynkhraw
+		Lamare
+	}
+	common_last_names = {
+		Suting
+		Rymbai
+		Talang
+		Lamare
+		Sumer
+		Dkhar
+		Lapasam
+		Phervan
+		Bamon
+		Pynhun		
+	}
+
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+tipra = {
+	color = rgb{ 45 65 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+
+	male_common_first_names = {
+		Bimal
+		Gobinda
+		Ratan
+		Mohan
+		Nanda
+		Dhiren
+		Jitendra
+		Samar
+		Kiran
+		Chandra
+		Bijoy
+		Ramesh
+		Kamal
+		Prabhat
+		Sushil
+		Haripada
+		Dulal
+		Tapan
+		Nirmal
+		Subal	
+	}
+	female_common_first_names = {
+		Malati
+		Purnima
+		Bina
+		Gita
+		Sita
+		Laxmi
+		Rina
+		Mina
+		Protima
+		Anima
+		Karuna
+		Manju
+		Rekha
+		Basanti
+		Champa
+		Parul
+		Niva
+		Kabita
+		Sandhya
+		Arati	
+	}
+	male_regal_first_names = {
+		Dharma
+		Ratna
+		Amar
+		Chandra
+		Bir
+		Krishna
+		Govinda
+		Narendra
+		Mahendra
+		Indra	
+	}
+	common_last_names = {
+		Debbarma
+		Tripura
+		Reang
+		Jamatia
+		Noatia
+		Halam
+		Rupini
+		Koloi
+		Murasing
+		Chakma	
+	}
+
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+kuki = {
+	color = rgb{ 10 60 65 }
+	religion = protestant
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+
+	male_common_first_names = {
+		Thangboi
+		Lunkim
+		Haokip
+		Paokam
+		Khaimang
+		Thangkhosei
+		Seilen
+		Doungel
+		Ginmuan
+		Kamkhenthang
+		Letkhosei
+		Mangboi
+		Thanglian
+		Khupkhenthang
+		Paokholun
+		Khamlian
+		Thangneilun
+		Lianboi
+		Chongkhohen
+		Thangminlen	
+	}
+	female_common_first_names = {
+		Nemneikim
+		Tingneilam
+		Lhingneilam
+		Khamneilam
+		Chingneilam
+		Nengneikim
+		Lunneikim
+		Thangneikim
+		Kimneilam
+		Ngaineikim
+		Lhingkim
+		Neikhom
+		Tinglam
+		Chingkim
+		Nemlam
+		Lunlam
+		Khamkim
+		Ngailam
+		Thanglam
+		Lhingneikim
+	}
+	male_regal_first_names = {
+		Thangboi
+		Haokip
+		Doungel
+		Paokam
+		Khaimang
+		Thanglian
+		Kamkhenthang
+		Khupkhenthang
+		Chongkhohen
+		Thangminlen
+	}
+	common_last_names = {
+		Haokip
+		Doungel
+		Kipgen
+		Sitlhou
+		Guite
+		Singson
+		Lhungdim
+		Baite
+		Gangte
+		Hmar
+	}
+
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+nyishi = {
+	color = rgb{ 85 50 60 }
+	religion = animist #donyi polo
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Tado
+		Nido
+		Yapa
+		Tani
+		Pado
+		Nyari
+		Tadoi
+		Nara
+		Yalo
+		Pani
+		Rido
+		Tapo
+		Nidoi
+		Yapae
+		Taniyo
+		Padoi
+		Nyalo
+		Taro
+		Nidoe
+		Yaro
+	}
+	
+	female_common_first_names = {
+		Yami
+		Nani
+		Pami
+		Rami
+		Tani
+		Nyami
+		Yani
+		Nari
+		Pani
+		Rani
+		Yamo
+		Namo
+		Pamo
+		Ramo
+		Nyari
+		Yalo
+		Nalo
+		Palo
+		Ralo
+		Nyamo
+	}
+	
+	male_regal_first_names = {
+		Tani
+		Tado
+		Nido
+		Yapa
+		Pado
+		Tapo
+		Nyari
+		Taro
+		Yaro
+		Nara
+	}
+	
+	common_last_names = {
+		Tani
+		Nido
+		Yapa
+		Pado
+		Nyari
+		Tado
+		Nara
+		Yalo
+		Pani
+		Rido
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+lepcha = {
+	color = rgb{ 135 45 65 }
+	religion = animist
+	heritage = heritage_indusine
+	language = language_tibetan
+	
+	male_common_first_names = {
+		Tamsang
+		Namsong
+		Ryang
+		Sondong
+		Tenzing
+		Fudong
+		Mangsong
+		Rapsong
+		Tadong
+		Namsal
+		Lyangsong
+		Ryangdong
+		Tamsal
+		Norsong
+		Sondal
+		Mangsong
+		Rapsal
+		Tadongbo
+		Namsongbo
+		Lyangbo
+	}
+	
+	female_common_first_names = {
+		Namsel
+		Sondel
+		Tamsel
+		Ryangel
+		Lyangel
+		Mangel
+		Rapel
+		Norsel
+		Tadongel
+		Namseli
+		Sondeli
+		Tamseli
+		Ryangeli
+		Lyangeli
+		Mangeli
+		Rapeli
+		Norseli
+		Tadongeli
+		Namsongel
+		Sondongel
+	}
+	
+	male_regal_first_names = {
+		Tamsang
+		Namsong
+		Ryang
+		Sondong
+		Tenzing
+		Mangsong
+		Rapsong
+		Tadong
+		Norsong
+		Lyangsong
+	}
+	
+	common_last_names = {
+		Lepcha
+		Rong
+		Tamsang
+		Namsong
+		Ryang
+		Sondong
+		Mangsong
+		Rapsong
+		Tadong
+		Norsong
+	}
+
+	ethnicities = {
+		1 = indian
+		2 = asian
+	}
+	graphics = south_asian
+}
+
+bhutia = {
+	color = rgb{ 210 40 70 }
+	religion = theravada
+	heritage = heritage_indusine
+	language = language_tibetan
+	
+	male_common_first_names = {
+		Tashi
+		Norbu
+		Dorje
+		Karma
+		Sonam
+		Pemba
+		Nawang
+		Lobsang
+		Phurba
+		Gyatso
+		Tenzin
+		Wangchuk
+		Jigme
+		Thinley
+		Ugyen
+		Choden
+		Sangay
+		Dawa
+		Passang
+		Sherab
+	}
+	
+	female_common_first_names = {
+		Pema
+		Dolma
+		Yangchen
+		Choden
+		Deki
+		Lhamo
+		Wangmo
+		Sonam
+		Choki
+		Dechen
+		Zangmo
+		Tsering
+		Drolma
+		Paldon
+		Yuden
+		Chokyi
+		Sangmo
+		Pemzom
+		Khandro
+		Dema
+	}
+	
+	male_regal_first_names = {
+		Tashi
+		Norbu
+		Dorje
+		Karma
+		Sonam
+		Tenzin
+		Wangchuk
+		Jigme
+		Ugyen
+		Gyatso
+	}
+	
+	common_last_names = {
+		Bhutia
+		Sherpa
+		Lepcha
+		Chogyal
+		Wangchuk
+		Norbu
+		Tashi
+		Dorje
+		Karma
+		Gyatso
+	}
+
+	ethnicities = {
+		1 = indian
+		2 = asian
+	}
+	graphics = south_asian
+}
+
+drukpa = {
+	color = rgb{ 220 45 75 }
+	religion = theravada
+	heritage = heritage_indusine
+	language = language_tibetan
+	
+	male_common_first_names = {
+		Tashi
+		Jigme
+		Ugyen
+		Wangchuk
+		Dorji
+		Sonam
+		Pema
+		Thinley
+		Karma
+		Sangay
+		Namgyal
+		Norbu
+		Phuntsho
+		Lhendup
+		Tshering
+		Dawa
+		Kinley
+		Tobgay
+		Gyeltshen
+		Sherab
+	}
+	
+	female_common_first_names = {
+		Pema
+		Choden
+		Dechen
+		Yangchen
+		Dolma
+		Lhamo
+		Wangmo
+		Choki
+		Deki
+		Zangmo
+		Tsering
+		Drolma
+		Paldon
+		Yuden
+		Chokyi
+		Sangmo
+		Pemzom
+		Khandro
+		Dema
+		Chozom
+	}
+	
+	male_regal_first_names = {
+		Jigme
+		Wangchuk
+		Ugyen
+		Namgyal
+		Dorji
+		Sonam
+		Thinley
+		Karma
+		Tshering
+		Gyeltshen
+	}
+	
+	common_last_names = {
+		Wangchuk
+		Dorji
+		Namgyal
+		Norbu
+		Tashi
+		Dorje
+		Karma
+		Gyeltshen
+		Lhendup
+		Tshering
+	}
+
+	ethnicities = {
+		1 = indian
+		2 = asian
+	}
+	graphics = south_asian
+}
+
+doya = {
+	color = rgb{ 160 55 60 }
+	religion = donyipolo
+	heritage = heritage_indusine
+	language = language_tibetan
+	
+	male_common_first_names = {
+		Padam
+		Rikam
+		Tayang
+		Megu
+		Donyi
+		Sigo
+		Takar
+		Yirang
+		Panyang
+		Ringu
+		Tado
+		Sibo
+		Nyodu
+		Mipo
+		Tangu
+		Rigu
+		Sigu
+		Yapa
+		Taram
+		Pegu
+	}
+	
+	female_common_first_names = {
+		Yami
+		Nani
+		Pami
+		Rami
+		Doyi
+		Simi
+		Tami
+		Yari
+		Pani
+		Rani
+		Yamo
+		Namo
+		Pamo
+		Ramo
+		Nyami
+		Simiya
+		Tamiya
+		Yariya
+		Paniya
+		Raniya
+	}
+	
+	male_regal_first_names = {
+		Donyi
+		Padam
+		Rikam
+		Tayang
+		Megu
+		Takar
+		Yirang
+		Panyang
+		Ringu
+		Taram
+	}
+	
+	common_last_names = {
+		Padam
+		Rikam
+		Tayang
+		Megu
+		Takar
+		Yirang
+		Panyang
+		Ringu
+		Sigo
+		Nyodu
+	}
+
+	ethnicities = {
+		1 = indian
+		2 = asian
+	}
+	graphics = south_asian
+}
+
+bodo = {
+	color = rgb{ 85 60 70 }
+	religion = donyipolo
+	heritage = heritage_indusine
+	language = language_tibetan
+	
+	male_common_first_names = {
+		Bineswar
+		Rupnath
+		Hagrama
+		Biswajit
+		Birendra
+		Rajen
+		Dhaneswar
+		Gobinda
+		Mohan
+		Ranjit
+		Pradip
+		Naren
+		Khagen
+		Bhaben
+		Dhiren
+		Upen
+		Gojen
+		Ramen
+		Tapan
+		Jiten
+	}
+	
+	female_common_first_names = {
+		Malati
+		Purnima
+		Bina
+		Gita
+		Sita
+		Laxmi
+		Rina
+		Mina
+		Protima
+		Anima
+		Karuna
+		Manju
+		Rekha
+		Basanti
+		Champa
+		Parul
+		Niva
+		Kabita
+		Sandhya
+		Arati
+	}
+	
+	male_regal_first_names = {
+		Bineswar
+		Rupnath
+		Hagrama
+		Birendra
+		Rajen
+		Dhaneswar
+		Ranjit
+		Pradip
+		Naren
+		Dhiren
+	}
+	
+	common_last_names = {
+		Basumatary
+		Daimary
+		Narzary
+		Mushahary
+		Goyary
+		Khakhlary
+		Brahma
+		Boro
+		Barman
+		Hazarika
+	}
+
+	ethnicities = {
+		1 = indian
+		2 = asian
+	}
+	graphics = south_asian
+}
+
+munda = {
+	color = { 280 55 65 }
+	religion = sarna
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+
+	male_common_first_names = {
+		Birsa
+		Lako
+		Soma
+		Kora
+		Birsu
+		Horo
+		Sido
+		Kisku
+		Tiru
+		Pahan
+		Mangal
+		Buru
+		Lita
+		Kanu
+		Jatra
+		Goma
+		Tana
+		Sagen
+		Hembrom
+		Lodra
+	}
+	
+	female_common_first_names = {
+		Phulo
+		Jhano
+		Soma
+		Lita
+		Rupi
+		Karmi
+		Bindi
+		Jema
+		Dulari
+		Puti
+		Sari
+		Gangi
+		Tiri
+		Kuni
+		Manki
+		Hembi
+		Sugi
+		Lopa
+		Rami
+		Buri
+	}
+	
+	male_regal_first_names = {
+		Birsa
+		Sido
+		Kanu
+		Jatra
+		Mangal
+		Buru
+		Pahan
+		Horo
+		Tana
+		Soma
+	}
+	
+	common_last_names = {
+		Munda
+		Horo
+		Kisku
+		Hembrom
+		Soren
+		Tudu
+		Hansda
+		Baskey
+		Murmu
+		Pahan
+	}	
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+kurukh = {
+	color = { 290 50 60 }
+	religion = sarna
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Lakra
+		Tirkey
+		Kujur
+		Minz
+		Ekka
+		Toppo
+		Kerketta
+		Xalxo
+		Kachhap
+		Bara
+		Tigga
+		Dungdung
+		Kujra
+		Lakda
+		Oraon
+		Ekram
+		Topno
+		Minj
+		Kerke
+		Tiggaia
+	}
+	
+	female_common_first_names = {
+		Sushila
+		Mariam
+		Anita
+		Sunita
+		Karmi
+		Phulo
+		Laxmi
+		Rina
+		Mina
+		Jema
+		Dulari
+		Bindi
+		Kiran
+		Rita
+		Malti
+		Soma
+		Purnima
+		Gangi
+		Tiri
+		Rupi
+	}
+	
+	male_regal_first_names = {
+		Lakra
+		Tirkey
+		Kujur
+		Minz
+		Ekka
+		Toppo
+		Kerketta
+		Xalxo
+		Tigga
+		Dungdung
+	}
+	
+	common_last_names = {
+		Lakra
+		Tirkey
+		Kujur
+		Minz
+		Ekka
+		Toppo
+		Kerketta
+		Xalxo
+		Tigga
+		Dungdung
+	}	
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+santal = {
+	color = { 305 45 70 }
+	religion = sarna
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Sidhu
+		Kanhu
+		Chand
+		Bhairav
+		Raghu
+		Madho
+		Soma
+		Lakhiram
+		Bodu
+		Tudu
+		Murmu
+		Hansda
+		Baskey
+		Hembrom
+		Soren
+		Kisku
+		Marandi
+		Pauria
+		Besra
+		Taram
+	}
+	
+	female_common_first_names = {
+		Phulo
+		Jhano
+		Rupi
+		Sari
+		Karmi
+		Bindi
+		Dulari
+		Soma
+		Lita
+		Puti
+		Gangi
+		Tiri
+		Kuni
+		Rami
+		Buri
+		Hembi
+		Sugi
+		Lopa
+		Rupi
+		Jema
+	}
+	
+	male_regal_first_names = {
+		Sidhu
+		Kanhu
+		Chand
+		Bhairav
+		Raghu
+		Madho
+		Lakhiram
+		Soma
+		Taram
+		Bodu
+	}
+	
+	common_last_names = {
+		Murmu
+		Soren
+		Hansda
+		Tudu
+		Baskey
+		Hembrom
+		Kisku
+		Marandi
+		Pauria
+		Besra
+	}	
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+khortha = {
+	color = { 270 60 60 }
+	religion = sarna
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Rajesh
+		Ramesh
+		Suresh
+		Dinesh
+		Mukesh
+		Naresh
+		Mahesh
+		Ajay
+		Vijay
+		Sanjay
+		Manoj
+		Pankaj
+		Deepak
+		Ashok
+		Prakash
+		Umesh
+		Rakesh
+		Sunil
+		Anil
+		Vinod
+	}
+	
+	female_common_first_names = {
+		Sunita
+		Anita
+		Kavita
+		Rekha
+		Poonam
+		Neelam
+		Sushma
+		Asha
+		Usha
+		Kiran
+		Meena
+		Rina
+		Geeta
+		Seema
+		Babita
+		Lata
+		Sarita
+		Shanti
+		Savitri
+		Indira
+	}
+	
+	male_regal_first_names = {
+		Rajendra
+		Narendra
+		Mahendra
+		Vikram
+		Pratap
+		Ajit
+		Devendra
+		Surendra
+		Chandrakant
+		Shashank
+	}
+	
+	common_last_names = {
+		Yadav
+		Mahto
+		Singh
+		Sharma
+		Prasad
+		Gupta
+		Thakur
+		Rai
+		Pandey
+		Verma
+	}	
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+bhojpuri = {
+	color = { 32 70 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Ramprasad
+		Shivnath
+		Raghunath
+		Mahendra
+		Rajendra
+		Dinesh
+		Suresh
+		Mukesh
+		Naresh
+		Ramesh
+		Vijay
+		Ajay
+		Sanjay
+		Manoj
+		Pankaj
+		Deepak
+		Ashok
+		Prakash
+		Umesh
+		Vinod
+	}
+	
+	female_common_first_names = {
+		Sita
+		Gita
+		Laxmi
+		Saraswati
+		Sunita
+		Anita
+		Kavita
+		Rekha
+		Poonam
+		Neelam
+		Sushma
+		Asha
+		Usha
+		Kiran
+		Meena
+		Rina
+		Sarita
+		Shanti
+		Savitri
+		Indira
+	}
+	
+	male_regal_first_names = {
+		Rajendra
+		Mahendra
+		Vikram
+		Pratap
+		Ajit
+		Devendra
+		Surendra
+		Chandrakant
+		Shashank
+		Raghunath
+	}
+	
+	common_last_names = {
+		Yadav
+		Singh
+		Sharma
+		Mishra
+		Tiwari
+		Pandey
+		Dubey
+		Chaudhary
+		Rai
+		Thakur
+		Gupta
+		Verma
+		Prasad
+		Sinha
+		Srivastava
+		Kushwaha
+		Maurya
+		Paswan
+		Chaurasia
+		Nishad
+	}	
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+kumaoni = {
+	color = { 200 40 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Harish
+		Mohan
+		Keshav
+		Bhupal
+		Jagat
+		Devendra
+		Mahesh
+		Narayan
+		Trilok
+		Chandra
+		Girish
+		Puran
+		Dinesh
+		Ramesh
+		Suresh
+		Kailash
+		Umesh
+		Govind
+		Madan
+	}
+	
+	female_common_first_names = {
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Sarita
+		Kiran
+		Hema
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Sunita
+		Anita
+		Madhu
+	}
+	
+	male_regal_first_names = {
+		Narayan
+		Devendra
+		Mahendra
+		Trilok
+		Bhupal
+		Jagat
+		Keshav
+		Kailash
+		Govind
+		Girish
+	}
+	
+	common_last_names = {
+		Joshi
+		Pant
+		Pande
+		Tiwari
+		Upadhyay
+		Bisht
+		Rawat
+		Negi
+		Bora
+		Karki
+		Mehra
+		Dhami
+		Bhandari
+		Upreti
+		Kandpal
+		Lohani
+		Fartyal
+		Danu
+		Belwal
+		Kapri
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+braj = {
+	color = { 95 55 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Surajmal
+		Ranjit
+		Baldev
+		Hukum
+		Charan
+		Dharam
+		Ranbir
+		Kuldeep
+		Devinder
+		Joginder
+		Mahavir
+		Pratap
+		Ajit
+		Vikram
+		Tejpal
+		Sukhbir
+		Jasbir
+		Ranveer
+		Hardeep
+		Inder
+	}
+	
+	female_common_first_names = {
+		Rajni
+		Sunita
+		Kamla
+		Krishna
+		Shanti
+		Savitri
+		Kiran
+		Poonam
+		Neelam
+		Asha
+		Usha
+		Rekha
+		Saroj
+		Indira
+		Geeta
+		Anita
+		Meena
+		Sushma
+		Veena
+		Lata
+	}
+	
+	male_regal_first_names = {
+		Surajmal
+		Ranjit Singh
+		Jawahar Singh
+		Nahar Singh
+		Baldev Singh
+		Pratap Singh
+		Ajit Singh
+		Vikram Singh
+		Mahavir Singh
+		Tejpal Singh
+	}
+	
+	common_last_names = {
+		Singh
+		Malik
+		Dahiya
+		Hooda
+		Sangwan
+		Ahlawat
+		Phogat
+		Dalal
+		Sihag
+		Punia
+		Jakhar
+		Deswal
+		Godara
+		Nain
+		Tokas
+		Balhara
+		Chahar
+		Kadian
+		Mor
+		Tewatia
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+maithili = {
+	color = { 15 65 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Ramcharan
+		Shivcharan
+		Raghunath
+		Mahendra
+		Rajendra
+		Dinesh
+		Suresh
+		Mukesh
+		Naresh
+		Ramesh
+		Vijay
+		Ajay
+		Sanjay
+		Manoj
+		Pankaj
+		Deepak
+		Ashok
+		Prakash
+		Umesh
+		Vinod
+	}
+	
+	female_common_first_names = {
+		Sita
+		Gita
+		Laxmi
+		Saraswati
+		Sunita
+		Anita
+		Kavita
+		Rekha
+		Poonam
+		Neelam
+		Sushma
+		Asha
+		Usha
+		Kiran
+		Meena
+		Rina
+		Sarita
+		Shanti
+		Savitri
+		Indira
+	}
+	
+	male_regal_first_names = {
+		Maharaj Singh
+		Vir Singh
+		Chhatrasal
+		Raghunath Singh
+		Mahendra Singh
+		Vikram Singh
+		Pratap Singh
+		Ajit Singh
+		Devendra Singh
+		Surendra Singh
+	}
+	
+	common_last_names = {
+		Singh
+		Kumar
+		Chandel
+		Pathak
+		Kushwaha
+		Yadav
+		Tiwari
+		Pandey
+		Mishra
+		Dubey
+		Ahirwar
+		Rajput
+		Sengar
+		Parihar
+		Pal
+		Verma
+		Gupta
+		Prajapati
+		Kurmi
+		Kachhi
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+magahi = {
+	color = { 40 65 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Ramnath
+		Shivnath
+		Raghunath
+		Mahendra
+		Rajendra
+		Dinesh
+		Suresh
+		Mukesh
+		Naresh
+		Ramesh
+		Vijay
+		Ajay
+		Sanjay
+		Manoj
+		Pankaj
+		Deepak
+		Ashok
+		Prakash
+		Umesh
+		Vinod
+	}
+	
+	female_common_first_names = {
+		Sita
+		Gita
+		Laxmi
+		Saraswati
+		Sunita
+		Anita
+		Kavita
+		Rekha
+		Poonam
+		Neelam
+		Sushma
+		Asha
+		Usha
+		Kiran
+		Meena
+		Rina
+		Sarita
+		Shanti
+		Savitri
+		Indira
+	}
+	
+	male_regal_first_names = {
+		Rajendra
+		Mahendra
+		Vikram
+		Pratap
+		Ajit
+		Devendra
+		Surendra
+		Chandrakant
+		Shashank
+		Raghunath
+	}
+	
+	common_last_names = {
+		Yadav
+		Singh
+		Sharma
+		Mishra
+		Tiwari
+		Pandey
+		Dubey
+		Chaudhary
+		Rai
+		Thakur
+		Gupta
+		Verma
+		Prasad
+		Sinha
+		Srivastava
+		Kushwaha
+		Maurya
+		Paswan
+		Chaurasia
+		Nishad
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+marwari = {
+	color = { 30 75 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+bagri = {
+	color = { 40 65 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+mewati = {
+	color = { 55 60 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+dhundhari = {
+	color = { 20 70 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+harauti = {
+	color = { 15 65 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+malvi = {
+	color = { 60 55 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+mewari = {
+	color = { 10 70 70 }
+	religion = hindu
+	heritage = heritage_rajasthani
+	language = language_western_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+wagri = {
+	color = { 75 60 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Gopal
+		Mohan
+		Kanhaiya
+		Ramlal
+		Shyamlal
+		Bhanwar
+		Kalyan
+		Jagdish
+		Ratan
+		Chandan
+		Omprakash
+		Ghanshyam
+		Madan
+		Nandlal
+		Bheru
+		Tejmal
+		Kesar
+		Laxman
+		Puran
+		Hanuman
+	}
+	
+	female_common_first_names = {
+		Ganga
+		Jamuna
+		Laxmi
+		Saraswati
+		Kamla
+		Vimla
+		Shanti
+		Basanti
+		Lata
+		Meena
+		Kiran
+		Rekha
+		Poonam
+		Neelam
+		Savitri
+		Indira
+		Usha
+		Asha
+		Geeta
+		Rukma
+	}
+	
+	male_regal_first_names = {
+		Pratap
+		Udai Singh
+		Amar Singh
+		Ajit Singh
+		Kalyan Singh
+		Ratan Singh
+		Bhim Singh
+		Jai Singh
+		Madho Singh
+		Surajmal
+	}
+	
+	common_last_names = {
+		Singh
+		Rathore
+		Sisodia
+		Chauhan
+		Solanki
+		Parmar
+		Tanwar
+		Bhati
+		Charan
+		Meghwal
+		Jat
+		Yadav
+		Gujar
+		Mali
+		Bairwa
+		Kumhar
+		Suthar
+		Prajapat
+		Khatik
+		Nai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+sambalpuriya = {
+	color = { 70 55 70 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Damodar
+		Jagannath
+		Bansidhar
+		Raghunath
+		Gopinath
+		Loknath
+		Mahendra
+		Rajendra
+		Daitari
+		Chaitanya
+		Balaram
+		Dinabandhu
+		Krushna
+		Gobinda
+		Nilakantha
+		Madhab
+		Prasanna
+		Upendra
+		Ramesh
+		Suresh
+	}
+	
+	female_common_first_names = {
+		Laxmi
+		Saraswati
+		Gouri
+		Sabitri
+		Kausalya
+		Kamala
+		Basanti
+		Malati
+		Padmini
+		Kanchan
+		Pramila
+		Anita
+		Sunita
+		Rekha
+		Purnima
+		Meena
+		Gita
+		Rina
+		Sarita
+		Sushma
+	}
+	
+	male_regal_first_names = {
+		Jagannath
+		Bansidhar
+		Raghunath
+		Gopinath
+		Loknath
+		Balaram
+		Nilakantha
+		Madhab
+		Damodar
+		Krushna
+	}
+	
+	common_last_names = {
+		Naik
+		Sahu
+		Pradhan
+		Behera
+		Meher
+		Nayak
+		Rout
+		Padhan
+		Bhoi
+		Kisan
+		Bag
+		Bariha
+		Majhi
+		Tandi
+		Oram
+		Hota
+		Acharya
+		Mishra
+		Pujari
+		Das
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+bhil = {
+	color = { 95 50 55 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Kalu
+		Bheema
+		Rupa
+		Mangu
+		Soma
+		Laxman
+		Ratan
+		Goma
+		Pema
+		Dhela
+		Natha
+		Hira
+		Joga
+		Kesa
+		Rupaia
+		Bhura
+		Dunga
+		Lala
+		Bhera
+		Kana
+	}
+	
+	female_common_first_names = {
+		Rami
+		Sita
+		Kanku
+		Lila
+		Soma
+		Pema
+		Rupa
+		Dhani
+		Ganga
+		Bili
+		Mangi
+		Kali
+		Jivi
+		Hira
+		Ladi
+		Rupi
+		Nani
+		Pali
+		Tani
+		Kani
+	}
+	
+	male_regal_first_names = {
+		Bheema
+		Kalu
+		Ratan
+		Soma
+		Laxman
+		Hira
+		Joga
+		Mangu
+		Dunga
+		Kana
+	}
+	
+	common_last_names = {
+		Bhil
+		Bheel
+		Damor
+		Vasava
+		Ninama
+		Tadvi
+		Bariya
+		Rathwa
+		Pawra
+		Gamit
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+kutchi = {
+	color = { 48 65 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Devji
+		Keshav
+		Lakhamshi
+		Ramji
+		Bhimji
+		Velji
+		Meghji
+		Pragji
+		Naran
+		Harji
+		Kanji
+		Jetha
+		Vira
+		Soma
+		Karsan
+		Govind
+		Lakhman
+		Premji
+		Dhanji
+		Ratan
+	}
+	
+	female_common_first_names = {
+		Ratanben
+		Deviben
+		Jiviben
+		Kesarben
+		Laxmiben
+		Hansaben
+		Gangaben
+		Maniben
+		Sonalben
+		Poonamben
+		Kantaben
+		Jashiben
+		Shantaben
+		Vejiben
+		Ramben
+		Dhariben
+		Premiben
+		Savitaben
+		Lilaben
+		Hiraben
+	}
+	
+	male_regal_first_names = {
+		Lakhamshi
+		Pragji
+		Meghji
+		Devji
+		Bhimji
+		Velji
+		Karsan
+		Govindji
+		Ratanji
+		Harji
+	}
+	
+	common_last_names = {
+		Patel
+		Rabari
+		Jadeja
+		Sodha
+		Ahir
+		Meghwal
+		Khatri
+		Lohana
+		Bhanushali
+		Mistry
+		Gadhvi
+		Charan
+		Bharwad
+		Thakkar
+		Vora
+		Sanghvi
+		Shah
+		Kothari
+		Bhimani
+		Chavda
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+tulu = {
+	color = { 160 60 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Udaya
+		Raghavendra
+		Venkatesh
+		Ganesh
+		Mahabala
+		Keshava
+		Narayana
+		Achyuta
+		Krishna
+		Govinda
+		Devadas
+		Bhaskar
+		Shankara
+		Madhava
+		Rama
+		Subrahmanya
+		Manjunath
+		Harish
+		Suresh
+		Dinesh
+	}
+	
+	female_common_first_names = {
+		Lakshmi
+		Saraswati
+		Parvati
+		Kamala
+		Savitri
+		Padma
+		Shobha
+		Usha
+		Asha
+		Meena
+		Rekha
+		Padmini
+		Lalitha
+		Geeta
+		Radha
+		Rukmini
+		Sushila
+		Kaveri
+		Nirmala
+		Devaki
+	}
+	
+	male_regal_first_names = {
+		Krishnadevaraya
+		Udaya
+		Vira
+		Achyuta
+		Narayana
+		Venkatesh
+		Mahabala
+		Madhava
+		Govinda
+		Rama
+	}
+	
+	common_last_names = {
+		Shetty
+		Rai
+		Bhandari
+		Hegde
+		Alva
+		Poojary
+		Naik
+		Karkera
+		Kotian
+		Shetty
+		Suvarna
+		Salian
+		Mendon
+		Dsouza
+		Pinto
+		Fernandes
+		Nayak
+		Acharya
+		Kamath
+		Pai
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+chin = {
+	color = { 160 60 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Thang
+		Lian
+		Mang
+		Hrang
+		Kam
+		Sung
+		Khup
+		Pau
+		Cin
+		Vum
+		Thanglian
+		Lianmang
+		Mangthang
+		Hrangkhup
+		Kamcin
+		Sungmang
+		Khupthang
+		Paulian
+		Cinthang
+		Vumlian
+	}
+	
+	female_common_first_names = {
+		Nem
+		Kim
+		Lian
+		Mang
+		Hnem
+		Vung
+		Ching
+		Nu
+		Ting
+		Dim
+		Nemkim
+		Lianvung
+		Mangnu
+		Hnemkim
+		Vunglian
+		Chingnu
+		Tingkim
+		Dimnu
+		Lianchim
+		Mangkim
+	}
+	
+	male_regal_first_names = {
+		Thanglian
+		Mangthang
+		Hrangkhup
+		Khupthang
+		Lianmang
+		Kamcin
+		Sungmang
+		Paulian
+		Cinthang
+		Vumlian
+	}
+	
+	common_last_names = {
+		Haokip
+		Kipgen
+		Doungel
+		Guite
+		Singson
+		Lhungdim
+		Sitlhou
+		Gangte
+		Baite
+		Hmar
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+wa = {
+	color = { 160 60 65 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Awa
+		Nyi
+		Hso
+		Kham
+		Lawa
+		Pao
+		Htun
+		Nge
+		Lwe
+		Hkam
+		Awn
+		Nyihtun
+		Hsopa
+		Khamla
+		Lawang
+		Paong
+		Htunge
+		Ngelaw
+		Lwehso
+		Hkampa
+	}
+	
+	female_common_first_names = {
+		Aye
+		Nyi
+		Hsai
+		Kham
+		Lawa
+		Pao
+		Hnin
+		Nge
+		Lwe
+		Hkam
+		Awni
+		Nyihnin
+		Hsaipa
+		Khamnu
+		Lawani
+		Paoni
+		Hninnge
+		Ngelwe
+		Lwehsa
+		Hkamnu
+	}
+	
+	male_regal_first_names = {
+		Awa
+		Nyihtun
+		Hsopa
+		Khamla
+		Lawang
+		Paong
+		Htunge
+		Ngelaw
+		Lwehso
+		Hkampa
+	}
+	
+	common_last_names = {
+		Wa
+		Awa
+		Nyi
+		Hso
+		Kham
+		Lawa
+		Pao
+		Htun
+		Nge
+		Lwe
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+rakhine = {
+	color = { 200 55 70 }
+	religion = theravada
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Maung
+		Kyaw
+		Htun
+		Aung
+		Win
+		Soe
+		Tun
+		Naing
+		Lwin
+		Than
+		Zaw
+		Myint
+		Phyo
+		Lin
+		Thant
+		Min
+		Hlaing
+		Khaing
+		Nyein
+		Oo
+	}
+	
+	female_common_first_names = {
+		Mya
+		Hla
+		Khin
+		Su
+		May
+		Hnin
+		Thandar
+		Yin
+		Shwe
+		Phyu
+		Cho
+		Mon
+		Ei
+		Kay
+		Nwe
+		Htwe
+		Aye
+		Nyein
+		Pwint
+		Thida
+	}
+	
+	male_regal_first_names = {
+		Min
+		Thiri
+		Maha
+		Sanda
+		Nanda
+		Vijaya
+		Chandra
+		Thura
+		Zeya
+		Dhamma
+	}
+	
+	common_last_names = {
+		Rakhine
+		Arakan
+		Khaing
+		Tun
+		Aung
+		Hlaing
+		Win
+		Soe
+		Naing
+		Oo
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+kongu = {
+	color = { 18 65 75 }
+	religion = hindu
+	heritage = heritage_indusine
+	language = language_northwestern_indic
+	
+	male_common_first_names = {
+		Palanisamy
+		Ramasamy
+		Muthusamy
+		Periyasamy
+		Chinnasamy
+		Karuppasamy
+		Subramani
+		Gounder
+		Ranganathan
+		Natarajan
+		Kandasamy
+		Marimuthu
+		Velusamy
+		Shanmugam
+		Arumugam
+		Perumal
+		Thangavel
+		Selvaraj
+		Manickam
+		Duraisamy
+	}
+	
+	female_common_first_names = {
+		Lakshmi
+		Meenakshi
+		Andal
+		Kaveri
+		Ponnammal
+		Angammal
+		Muthammal
+		Chinnammal
+		Periyammal
+		Selvi
+		Saraswati
+		Kamatchi
+		Valli
+		Malliga
+		Rani
+		Kala
+		Jaya
+		Radha
+		Devi
+		Parvathi
+	}
+	
+	male_regal_first_names = {
+		Ramasamy
+		Muthusamy
+		Periyasamy
+		Karuppasamy
+		Subramani
+		Kandasamy
+		Shanmugam
+		Arumugam
+		Perumal
+		Thangavel
+	}
+	
+	common_last_names = {
+		Gounder
+		Kongu
+		Naicker
+		Chettiar
+		Pillai
+		Mudaliar
+		Servai
+		Udayar
+		Thevar
+		Nadar
+		Vanniyar
+		Reddiar
+		Goundan
+		Kallar
+		Agamudayar
+		Vellalar
+		Naidu
+		Achari
+		Konar
+		Kurumba
+	}
+	
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+mahri = {
+	color = { 35 55 70 }
+	religion = sunni
+	heritage = heritage_arab
+	language = language_arabic
+	
+	male_common_first_names = {
+		Saad
+		Hamed
+		Salim
+		Mubarak
+		Rashid
+		Awad
+		Mahdi
+		Khalfan
+		Nasser
+		Said
+		Barak
+		Hamdan
+		Juma
+		Faraj
+		Talib
+		Mansoor
+		Khalid
+		Yaqoob
+		Marhoon
+		Zayed
+	}
+	
+	female_common_first_names = {
+		Aisha
+		Fatima
+		Salma
+		Khadija
+		Mariam
+		Zahra
+		Halima
+		Rukiya
+		Safiya
+		Zainab
+		Huda
+		Najma
+		Asma
+		Jamila
+		Ruqaiya
+		Noura
+		Yasmin
+		Samira
+		Latifa
+		Shamsa
+	}
+	
+	male_regal_first_names = {
+		Mubarak
+		Rashid
+		Nasser
+		Mansoor
+		Khalid
+		Saad
+		Hamdan
+		Zayed
+		Faraj
+		Talib
+	}
+	
+	common_last_names = {
+		Al-Mahri
+		Al-Hakli
+		Al-Kathiri
+		Al-Amri
+		Al-Qumairi
+		Al-Yamani
+		Al-Shaqsi
+		Al-Harthi
+		Al-Rashdi
+		Al-Badri
+	}
+	
+	obsessions = {
+		coffee
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+soqotri = {
+	color = { 185 50 70 }
+	religion = sunni
+	heritage = heritage_arab
+	language = language_arabic
+	
+	male_common_first_names = {
+		Saeed
+		Salim
+		Hamid
+		Mubarak
+		Rashid
+		Awad
+		Mahdi
+		Nasser
+		Said
+		Barak
+		Juma
+		Faraj
+		Talib
+		Mansoor
+		Khalid
+		Yaqoob
+		Marhoon
+		Zayed
+		Hadi
+		Qasim
+	}
+	
+	female_common_first_names = {
+		Aisha
+		Fatima
+		Salma
+		Khadija
+		Mariam
+		Zahra
+		Halima
+		Rukiya
+		Safiya
+		Zainab
+		Huda
+		Najma
+		Asma
+		Jamila
+		Ruqaiya
+		Noura
+		Yasmin
+		Samira
+		Latifa
+		Shamsa
+	}
+	
+	male_regal_first_names = {
+		Mubarak
+		Rashid
+		Nasser
+		Mansoor
+		Khalid
+		Saeed
+		Hamid
+		Zayed
+		Faraj
+		Talib
+	}
+	
+	common_last_names = {
+		Soqotri
+		Al-Saqatri
+		Al-Socotri
+		Al-Yamani
+		Al-Hadrami
+		Al-Mahri
+		Al-Qasimi
+		Al-Harthi
+		Al-Rashdi
+		Al-Badri
+	}
+	
+	obsessions = {
+		coffee
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+arab = {
+	color = { 30 60 65 }
+	religion = sunni
+	heritage = heritage_arab
+	language = language_arabic
+
+	male_common_first_names = {
+		Muhammad
+		Ahmed
+		Ali
+		Hassan
+		Hussain
+		Abdullah
+		Khalid
+		Omar
+		Yusuf
+		Ibrahim
+		Mahmoud
+		Mustafa
+		Tariq
+		Rashid
+		Hamza
+		Nasser
+		Karim
+		Faisal
+		Saeed
+		Zayd
+	}
+	
+	female_common_first_names = {
+		Fatima
+		Aisha
+		Khadija
+		Zainab
+		Mariam
+		Layla
+		Noor
+		Huda
+		Amal
+		Salma
+		Yasmin
+		Samira
+		Rania
+		Dalia
+		Noura
+		Zahra
+		Hana
+		Iman
+		Safiya
+		Asma
+	}
+	
+	male_regal_first_names = {
+		Abdullah
+		Faisal
+		Khalid
+		Nasser
+		Saud
+		Salman
+		Hamad
+		Tariq
+		Zayd
+		Omar
+	}
+	
+	common_last_names = {
+		Al-Saud
+		Al-Rashid
+		Al-Hashimi
+		Al-Qasimi
+		Al-Thani
+		Al-Sabah
+		Al-Nahyan
+		Al-Fulan
+		Al-Harbi
+		Al-Qahtani
+		Al-Otaibi
+		Al-Dosari
+		Al-Shammari
+		Al-Mutairi
+		Al-Zahrani
+		Al-Ghamdi
+		Al-Ajmi
+		Al-Amri
+		Al-Harthi
+		Al-Anzi
+	}
+	
+	obsessions = {
+		coffee
+	}
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+yezidi = {
+	color= { 300 55 70 }
+	religion = yezdism
+	heritage = heritage_iranian
+	language = language_kurdish
+	traditions = { tradition_persianate }
+	
+	male_common_first_names = {
+		Khider
+		Jaso
+		Kherto
+		Silo
+		Dilo
+		Tamo
+		Namo
+		Koro
+		Hamo
+		Jindo
+		Sido
+		Shamo
+		Haji
+		Mirza
+		Khalaf
+		Barakat
+		Rasho
+		Qasim
+		Salim
+		Aziz
+	}
+	
+	female_common_first_names = {
+		Khana
+		Silo
+		Dilo
+		Nazo
+		Rasho
+		Shamo
+		Hajiya
+		Zina
+		Rojin
+		Avin
+		Lalin
+		Narin
+		Dilan
+		Berfin
+		Hevi
+		Ronahi
+		Shirin
+		Nazdar
+		Gulistan
+		Delal
+	}
+	
+	male_regal_first_names = {
+		Mirza
+		Khider
+		Khalaf
+		Barakat
+		Aziz
+		Qasim
+		Salim
+		Haji
+		Rasho
+		Jaso
+	}
+	
+	common_last_names = {
+		Yezidi
+		Mir
+		Sheikh
+		Pir
+		Beg
+		Rasho
+		Jaso
+		Khider
+		Barakat
+		Khalaf
+	}
+	
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+laz = {
+	color= { 185 50 65 }
+	religion = sunni
+	heritage = heritage_georgian
+	language = language_oghuz
+	
+	obsessions = {
+		wine
+	}
+	
+	traditions = { tradition_rumelian tradition_caucasian }
+	
+	male_common_first_names = {
+		Mehmet
+		Hasan
+		Ali
+		Yusuf
+		Mustafa
+		Osman
+		Ahmet
+		Hüseyin
+		İsmail
+		Recep
+		Cemal
+		Kemal
+		Salih
+		Orhan
+		Murat
+		Yakup
+		Şaban
+		Halil
+		Emin
+		İbrahim
+	}
+	
+	female_common_first_names = {
+		Ayşe
+		Fatma
+		Emine
+		Hatice
+		Zeynep
+		Elif
+		Meryem
+		Rabia
+		Hacer
+		Sevgi
+		Aysel
+		Fadime
+		Gülsüm
+		Nermin
+		Sema
+		Yıldız
+		Derya
+		Bahar
+		Nevin
+		Perihan
+	}
+	
+	male_regal_first_names = {
+		Osman
+		Mehmet
+		Mustafa
+		Orhan
+		Murat
+		Kemal
+		Ali
+		Hasan
+		Yusuf
+		İbrahim
+	}
+	
+	common_last_names = {
+		Laz
+		Lazoglu
+		Kadioglu
+		Yilmaz
+		Kaya
+		Demir
+		Sahin
+		Celik
+		Aydin
+		Karadeniz
+	}
+	
+	ethnicities = {
+		2 = north_caucasian
+		1 = slavic
+	}
+	graphics = european
+}
+
+hadhrami = {
+	color= { 28 55 70 }
+	religion = sunni
+	heritage = heritage_arab
+	language = language_arabic
+	traditions = { }
+	
+	male_common_first_names = {
+		Ahmed
+		Ali
+		Abdullah
+		Hassan
+		Hussain
+		Salim
+		Saeed
+		Omar
+		Yusuf
+		Ibrahim
+		Mahfoudh
+		Baqir
+		Barak
+		Awad
+		Khalfan
+		Nasser
+		Hamdan
+		Faraj
+		Talib
+		Zayed
+	}
+	
+	female_common_first_names = {
+		Aisha
+		Fatima
+		Khadija
+		Zainab
+		Mariam
+		Salma
+		Huda
+		Amal
+		Yasmin
+		Samira
+		Noura
+		Zahra
+		Hana
+		Iman
+		Safiya
+		Asma
+		Jamila
+		Ruqaiya
+		Latifa
+		Shamsa
+	}
+	
+	male_regal_first_names = {
+		Abdullah
+		Nasser
+		Khalid
+		Mansoor
+		Hamdan
+		Zayed
+		Faraj
+		Talib
+		Saeed
+		Omar
+	}
+	
+	common_last_names = {
+		Al-Hadhrami
+		Al-Attas
+		Al-Haddad
+		Al-Jufri
+		Al-Kaf
+		Al-Saqqaf
+		Al-Amudi
+		Al-BaFadl
+		Al-BaWazir
+		Al-BaHarun
+		Al-BaJunaid
+		Al-BaHassan
+		Al-BaSindi
+		Al-BaSharahil
+		Al-BaAbbad
+		Al-BaSaad
+		Al-BaKaramah
+		Al-BaHumaid
+		Al-BaMasoud
+		Al-BaObaid
+	}
+
+	obsessions = {
+		coffee
+	}
+	
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+american= {
+	color=rgb{ 220 65 75 }
+	religion = protestant
+	heritage = heritage_north_american_settler
+	language = language_anglophone
+
+	obsessions = {
+		tobacco
+		small_arms
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Andrew Alexander Atticus Alpheus Alfred Allen Arthur Augustus Archibald Algernon Ambrose Asa Arthur Angus Abner Auburn Archer Adam Arnold Amos Alben Alwyn
+		Braxton Basil Birkett Bushrod Benedict
+		Charles Chester Chiswell Cleland Clifton Cornelius Christopher Christian Cullen Clement Colin Carter Catesby
+		David Daniel Donald Drury Dabney Danville
+		Edward Ezekiel Eustace Eppa Eli Elbert Ebenezer Evander Edmund Eugene_2 Earl
+		Franklin Frederick Francis
+		George Gordon Gideon Gregory Gilbert Gustavus Gabriel
+		Horace Henry Hunter Hugh Howell
+		Isaac Isham
+		Jubal Jefferson Judah John Julius James Josiah Job Jedediah Jeremiah Joel Joseph Jabez Jeptha
+		Kenton
+		Leonidas Lewis Lemuel Lloyd Lunsford Levi Lucius Lester Lula Lafayette Luther
+		Matthew Montgomery Moses Mason Marshall Marcus Michael Mansfield Martin
+		Norborne Norvell Nathaniel Nicholas Needham
+		Peter Paul Patrick Philip Perry Pinckney Phineas
+		Richard Robert Raleigh Reuben Rufus Raphael
+		Samuel Seth Stapleton Sterling Sylvester
+		Thomas Turner Telfair Tilghman
+		Woodrow William Wilfred Willis Willoughby Wyndham Walter Westel Wilkinson Willard
+		Zebulon Zachariah Zabdiel
+	}
+	female_common_first_names = {
+		Annulet Alva Anna Antonia Adelaide Annabelle Amabel
+		Belle Burnelle Bulah
+		Clarissa Caroline Cynthia Catherine Constance Cornelia Charlotte
+		Gertrude Georgia
+		Evangeline Eliza Eugenia Emma Emeline Eveline Ernestine
+		Flora Florida Frances
+		Hetty
+		Izora Isabella
+		Lepha Lettice Lillie Louisa Lydia Loreta Louetta
+		Mary Margaret Monimia
+		Nancy Nora
+		Olivia Otelia
+		Pauline Phoebe Penelope
+		Rose Reutelia
+		Susannah Sarah Scarlett Sophia Silena Sallie
+		Virginia Varina Viola
+		Zerelda Zelda
+	}
+	noble_last_names = {
+		Allerton Ashe Abbott Ancrum Alma
+		Byrd Baskerville Berkeley Beverly Billingsley Bolling Buckner Bowie Beauregard
+		Custis Cary Chiles Calvert Chase Compton Crossland
+		Dandridge Dudley Duke Duvall Drayton Davis
+		Eldridge Eden
+		Fairfax Farrar Fitzhugh Fendall
+		Gooch Greenberry
+		Hopkins Harrison Hammond Hollis Hampton Harbert
+		Jenings
+		Key
+		Ladson Lee
+		Mathews Maupin
+		Nash
+		Ogle
+		Page Peale
+		Rolfe Randolph Riggin Ravenel Rutledge Russell
+		Saunders Selden Spencer Sewall Smallwood Stafford Sprigg
+		Taliaferro Taloe Taylor Tasker
+		Vallette
+		Wythe Waller Washington West Warfield Worland Worthington
+	}
+	common_last_names = {
+		Ashby Ammen Anderson Armistead Alford Allison Asboth
+		Bulloch Benjamin Barbour Battelle Barton Bell Beall Boggs Botts Borst Bragg Brockenbrough Brown Buchanan Baker Bankhead Brantley Badger Bland Branscomb Burgess Baxley Boyanton Benefield
+		Crutchfield Crump Cutshaw Chambliss Cobb Checote Clay Cruikshank Curry Clopton Call Coles Claiborne Craig Cary Chiles Cargile Caudle Chancellor Cliett
+		Dargan Dawson Dickinson Donelson Deas DeBardeleben Deshley Dowdell Dromgoole
+		Early Eggborn Epes Evans Ewell Edmondson Echols Elmore Eldrige
+		Foster Forrest Forney Fry Finegan Featherston Fiser Friley Fitzgerald Flournoy
+		Grattan Grigsby Grimsley Gray Gildersleeve Gilham Glassel Garnett Gantt Garrott Goodwyn Gracie Guild Galbraith Gettis Gholson Govan Graves Goggin Gridley Goggans
+		Hawxhurst Hendren Hubbard Hunter Hunton Holtzclaw Hagan Hannon Haughey Hays Henson Hicks Hotze Hyman Harris Hamby
+		Jemison Johnston Jones
+		Kemper Kershaw Kelly Keyes Knight Killough
+		Longstreet Langhorn Lanier Law Leadbetter Lowe Loyall Lamar Ligon
+		Mayo McCausland Maury Magruder Marmaduke McKinstry McRae Moody Moore Moren Morgan Mercer McComas Morgan Maupin Mahurin Mixon
+		Norris Neblett
+		Oates O_Neal Ogletree
+		Pickett Pierce Patton Pember Pegram Pilcher Phlegar Pridemore Parsons Pettus Phillips Pyron Phelan Posey Partington Piggot Pennington Pruet
+		Radford Ratcliffe Reynolds Rosser Rodes Rowland Ruggles Rust Ralls Rapier Robinson Roddey Roane Revels Rainwater Ramage
+		Slemp Slaughter Simms Snead Starke Sutherlin Sweeney Stringfellow Stribling Semmes Scott Sherrod Shorter Sketoe Sanders Sansom Sasnett Shelley Singleton Sirrine Sprayberry Stonecypher Spradley Suttle
+		Terrill Tanner Thompson Toy Trimble Thorton Toulin Tracy Turnispeed Trueheart
+		Upshur Upton
+		Venable Vaughan Van_Dorn Voinard Van_Vranken Veazey
+		Wilson Wise Wallace Walker Watts Wheeler White Wilcox Withers Wood Woodruff Wyeth Welch Wofford Wickle
+		Yelverton Yager Yancey
+		Zinn
+	}
+	male_regal_first_names = {
+		Alexander
+		Benjamin
+		Charles
+		Franklin
+		George
+		Henry Hamilton
+		James Jefferson
+		Thomas
+		William Washington
+	}
+	female_regal_first_names = {
+		Caroline
+		Flora
+		Georgia
+		Martha Mary
+		Virginia
+	}
+
+
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+#Indonesian
+aceh= {
+	color= hsv{ 145 55 65 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Abdullah
+		Daud
+		Hasan
+		Ibrahim
+		Ismail
+		Muhammad
+		Ahmad
+		Yusuf
+		Usman
+		Ali
+		Faisal
+		Hamzah
+		Nasir
+		Ridwan
+		Zulkifli
+		Teuku
+		Jamaluddin
+		Mahmud
+		Farhan
+		Akmal
+	}
+
+	female_common_first_names = {
+		Aisyah
+		Fatimah
+		Khadijah
+		Zainab
+		Mariam
+		Nuraini
+		Roslina
+		Safiah
+		Rahmah
+		Zulaiha
+		Salma
+		Halimah
+		Yasmin
+		Nabila
+		Amira
+		Siti
+		Ramlah
+		Faridah
+		Nurul
+		Kartika
+	}
+
+	noble_last_names = {
+		Teuku
+		Cut
+		Jamalullail
+		Syah
+	}
+
+	common_last_names = {
+		Abdullah
+		Daud
+		Hasan
+		Ibrahim
+		Ismail
+		Rahman
+		Syahputra
+		Nasution
+		Siregar
+		Pane
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+bugis= {
+	color= hsv{ 170 55 65 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Andi
+		Daeng
+		Arung
+		Jusuf
+		Hasanuddin
+		Ilham
+		Fadli
+		Ramli
+		Sudirman
+		Amir
+		Mappanyukki
+		Baharuddin
+		Syahrul
+		Akbar
+		Rizal
+		Kamaruddin
+		Haruna
+		Saleh
+		Nurdin
+		Laode
+	}
+
+	female_common_first_names = {
+		Andi
+		Tenri
+		Stifah
+		Nurhayati
+		Ramlah
+		Fatimah
+		Aisyah
+		Sitti
+		Kartini
+		Hartina
+		Muliati
+		Rukmini
+		Indah
+		Paramita
+		Dewi
+		Yuliana
+		Sulastri
+		Nuraini
+		Hasriani
+		Rosdiana
+	}
+
+	noble_last_names = {
+		Mappanyukki
+		Mallarangeng
+		Palaguna
+		Daeng
+	}
+
+	common_last_names = {
+		Daeng
+		Mallarangeng
+		Palaguna
+		Tenri
+		Saleh
+		Baharuddin
+		Nurdin
+		Laode
+		Jusuf
+		Haruna
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+javanese= {
+	color= hsv{ 95 50 70 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Sukarno
+		Suharto
+		Joko
+		Slamet
+		Suparman
+		Bambang
+		Sudirman
+		Wijaya
+		Kusuma
+		Hartono
+		Santoso
+		Prabowo
+		Suryadi
+		Haryanto
+		Gunawan
+		Agung
+		Wibowo
+		Setiawan
+		Nugroho
+		Bagus
+		Aditya
+		Wisnu
+		Bima
+		Arjuna
+		Yudhistira
+		Gatotkaca
+	}
+
+	female_common_first_names = {
+		Kartini
+		Sri
+		Dewi
+		Sulastri
+		Ratna
+		Wulandari
+		Lestari
+		Ayu
+		Kusuma
+		Rahayu
+		Indah
+		Melati
+		Sekar
+		Paramita
+		Savitri
+		Sinta
+		Larasati
+		Puspita
+		Rukmini
+		Saraswati
+	}
+
+	noble_last_names = {
+		Wijaya
+		Kusuma
+		Ningrat
+		Adiningrat
+	}
+
+	common_last_names = {
+		Santoso
+		Prabowo
+		Nugroho
+		Setiawan
+		Wibowo
+		Haryanto
+		Gunawan
+		Suryadi
+		Hartono
+		Kusuma
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+madurese= {
+	color= hsv{ 45 65 70 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Ahmad
+		Hasan
+		Hamid
+		Soleh
+		Mahmud
+		Jamal
+		Karim
+		Rahman
+		Samsul
+		Rasid
+		Sulaiman
+		Nuruddin
+		Latif
+		Farid
+		Mukhtar
+		Sudirman
+		Ilham
+		Akbar
+		Aditya
+		Wisnu
+	}
+
+	female_common_first_names = {
+		Aisyah
+		Fatimah
+		Khadijah
+		Ramlah
+		Halimah
+		Salma
+		Nuraini
+		Yasmin
+		Siti
+		Rukmini
+		Dewi
+		Kartika
+		Indah
+		Sri
+		Ayu
+		Melati
+		Sulastri
+		Ratna
+		Lestari
+		Paramita
+	}
+
+	noble_last_names = {
+		Cakraningrat
+		Sumenep
+		Pamekasan
+	}
+
+	common_last_names = {
+		Rahman
+		Soleh
+		Samsul
+		Rasid
+		Sulaiman
+		Latif
+		Mahmud
+		Hasan
+		Karim
+		Nuruddin
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+minang= {
+	color= hsv{ 120 55 65 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Rizal
+		Faisal
+		Zulkifli
+		Nasir
+		Ilham
+		Amir
+		Syahrir
+		Hatta
+		Nurdin
+		Baharuddin
+		Jamaluddin
+		Harun
+		Salim
+		Akbar
+		Arifin
+		Aditya
+		Bima
+		Wisnu
+		Arjuna
+		Yudhistira
+	}
+
+	female_common_first_names = {
+		Rosma
+		Nuraini
+		Aisyah
+		Fatimah
+		Yasmin
+		Indah
+		Ayu
+		Sri
+		Dewi
+		Melati
+		Ratna
+		Sekar
+		Paramita
+		Rukmini
+		Saraswati
+		Sinta
+		Lestari
+		Puspita
+		Salma
+		Ramlah
+	}
+
+	noble_last_names = {
+		Datuk
+		Chaniago
+		Piliang
+		Koto
+	}
+
+	common_last_names = {
+		Chaniago
+		Piliang
+		Koto
+		Lubis
+		Nasution
+		Siregar
+		Harahap
+		Rangkuti
+		Dalimunthe
+		Batubara
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+papuan= {
+	color= hsv{ 280 50 60 }
+	religion = protestant
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Yonas
+		Yohanis
+		Petrus
+		Markus
+		Lukas
+		Samuel
+		Paulus
+		Andreas
+		Mikael
+		Daniel
+		Yan
+		Boaz
+		Efraim
+		Natanael
+		Obed
+		Elia
+		Isak
+		Yakob
+		Mesak
+		Yefta
+		Wenda
+		Rumbiak
+		Yoman
+		Mandacan
+		Waker
+	}
+
+	female_common_first_names = {
+		Maria
+		Marta
+		Ruth
+		Esther
+		Naomi
+		Sarah
+		Rebeka
+		Hanna
+		Debora
+		Rahel
+		Kristina
+		Paulina
+		Eunike
+		Martha
+		Lidia
+		Magdalena
+		Dorcas
+		Yohana
+		Mirna
+		Tabita
+	}
+
+	noble_last_names = {
+		Wenda
+		Rumbiak
+		Yoman
+		Mandacan
+		Waker
+	}
+
+	common_last_names = {
+		Wenda
+		Rumbiak
+		Yoman
+		Mandacan
+		Waker
+		Murib
+		Waromi
+		Awom
+		Mote
+		Bonay
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+sundanese= {
+	color= hsv{ 110 45 70 }
+	religion = sunni
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Asep
+		Dadang
+		Ujang
+		Usep
+		Euis
+		Dede
+		Rusdi
+		Suryana
+		Hidayat
+		Kusnadi
+		Sutisna
+		Kartiwa
+		Rahmat
+		Fauzan
+		Ilham
+		Agung
+		Aditya
+		Wisnu
+		Bima
+		Arjuna
+		Somantri
+		Yudi
+		Rudi
+		Saepul
+	}
+
+	female_common_first_names = {
+		Neni
+		Teti
+		Yayah
+		Enok
+		Ayu
+		Dewi
+		Ratna
+		Sri
+		Indah
+		Melati
+		Lestari
+		Puspita
+		Sekar
+		Rukmini
+		Saraswati
+		Sinta
+		Paramita
+		Kartika
+		Rina
+		Yuliana
+		Salma
+		Aisyah
+		Nuraini
+	}
+
+	noble_last_names = {
+		Kusuma
+		Wijaya
+		Somantri
+		Kartadipura
+	}
+
+	common_last_names = {
+		Sutisna
+		Kartiwa
+		Hidayat
+		Kusuma
+		Somantri
+		Suryana
+		Rahmat
+		Kusnadi
+		Saepudin
+		Gunawan
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+toraja= {
+	color= hsv{ 20 50 65 }
+	religion = protestant
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Pong
+		Lembang
+		Rante
+		Buntu
+		Sampe
+		Lolo
+		Tanduk
+		Palimbong
+		Marthen
+		Yakobus
+		Petrus
+		Paulus
+		Samuel
+		Daniel
+		Yohanis
+		Mikael
+		Andarias
+		Natanael
+		Elia
+		Yefta
+		Aditya
+		Bima
+		Wisnu
+		Arjuna
+	}
+
+	female_common_first_names = {
+		Maria
+		Marta
+		Ruth
+		Esther
+		Naomi
+		Sarah
+		Rebeka
+		Hanna
+		Debora
+		Rahel
+		Kristina
+		Paulina
+		Eunike
+		Martha
+		Lidia
+		Magdalena
+		Dorcas
+		Yohana
+		Mirna
+		Tabita
+		Dewi
+		Ayu
+		Ratna
+		Sri
+	}
+
+	noble_last_names = {
+		Pong
+		Lembang
+		Rante
+		Palimbong
+	}
+
+	common_last_names = {
+		Pong
+		Lembang
+		Rante
+		Palimbong
+		Buntu
+		Sampe
+		Lolo
+		Tanduk
+		Batua
+		Marampa
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+timorese= {
+	color= hsv{ 15 45 65 }
+	religion = catholic
+	heritage = heritage_insulindian
+	language = language_malay
+	traditions = { }
+	male_common_first_names = {
+		Joao
+		Domingos
+		Manuel
+		Francisco
+		Antonio
+		Jose
+		Miguel
+		Paulo
+		Pedro
+		Luis
+		Mateus
+		Gabriel
+		Raimundo
+		Alberto
+		Carlos
+		Tomas
+		Marcos
+		Andre
+		Vicente
+		Sebastiao
+		Xanana
+		Kayrala
+		Maukoli
+		Lere
+		Maukuru
+	}
+
+	female_common_first_names = {
+		Maria
+		Ana
+		Isabel
+		Rosa
+		Teresa
+		Catarina
+		Helena
+		Paula
+		Lucia
+		Joana
+		Gabriela
+		Claudia
+		Filomena
+		Emilia
+		Celestina
+		Veronica
+		Delfina
+		Augusta
+		Madalena
+		Susana
+	}
+
+	noble_last_names = {
+		Gusmao
+		Horta
+		Belo
+		Hornay
+		Costa
+	}
+
+	common_last_names = {
+		Gusmao
+		Horta
+		Belo
+		Costa
+		Soares
+		Fernandes
+		Da Silva
+		Pereira
+		Martins
+		Mendonca
+		Barros
+		Ximenes
+		Lay
+		Hornay
+		Guterres
+	}
+
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+#Central Asian
+pamiri= {
+	color= { 250 45 65 }
+	religion = shiite
+	heritage = heritage_iranian
+	language = language_persian
+	traditions = { tradition_persianate }
+	male_common_first_names = {
+		Ali
+		Hassan
+		Hussain
+		Nasir
+		Karim
+		Akbar
+		Zaman
+		Rahim
+		Shodmon
+		Farhod
+		Davlat
+		Iskandar
+		Jamshid
+		Rustam
+		Bahrom
+		Parviz
+		Khudoyor
+		Yodgor
+		Sherali
+		Muborak
+	}
+
+	female_common_first_names = {
+		Gulnora
+		Mehrina
+		Zarina
+		Fotima
+		Nigina
+		Parvina
+		Madina
+		Rano
+		Shahnoza
+		Dilrabo
+		Mohira
+		Sitora
+		Malika
+		Firuza
+		Zebo
+		Nilufar
+		Gulchehra
+		Lola
+		Munira
+		Rukhshona
+	}
+
+	noble_last_names = {
+		Shah
+		Beg
+		Mir
+		Iskandari
+		Badakhshi
+	}
+
+	common_last_names = {
+		Badakhshi
+		Iskandari
+		Shah
+		Mir
+		Beg
+		Rahimov
+		Karimov
+		Davlatov
+		Nazarov
+		Parviz
+	}
+
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = east_asian
+}
+
+karakalpak= {
+	color= { 190 50 65 }
+	religion = sunni
+	heritage = heritage_uzbek
+	language = language_karluk
+	traditions = { tradition_persianate }
+	male_common_first_names = {
+		Nurjan
+		Bekzat
+		Erkin
+		Janibek
+		Murat
+		Temir
+		Sapar
+		Daulet
+		Kairat
+		Rustem
+		Azamat
+		Bauyrzhan
+		Serik
+		Yerlan
+		Talgat
+		Islam
+		Nurlan
+		Marat
+		Batyr
+		Kanat
+	}
+
+	female_common_first_names = {
+		Aigul
+		Gulzada
+		Saule
+		Zarina
+		Aruzhan
+		Madina
+		Gulnar
+		Ainur
+		Sholpan
+		Dinara
+		Meruyert
+		Aliya
+		Bibigul
+		Kamshat
+		Raushan
+		Perizat
+		Nazgul
+		Aizada
+		Gaukhar
+		Saltanat
+	}
+
+	noble_last_names = {
+		Batyr
+		Bek
+		Khan
+		Tore
+		Biy
+	}
+
+	common_last_names = {
+		Karimov
+		Nurjanov
+		Beketov
+		Saparov
+		Temirov
+		Dauletov
+		Muratov
+		Kurbanov
+		Ismailov
+		Bazarbayev
+		Tulegenov
+		Khojanov
+		Yusupov
+		Akhmetov
+		Bekchanov
+		Turdibayev
+		Kurbanbayev
+		Janibekov
+		Rustemov
+		Batyrbekov
+	}
+
+	ethnicities = {
+		1 = central_asian
+	}
+	graphics = east_asian
+}
+
+#Chinese
+hui= {
+	color= rgb{ 140 45 65 }
+	religion = sunni
+	heritage = heritage_han
+	language = language_mandarin
+	traditions = { tradition_sinosphere }
+	name_format = last_first
+	obsessions = {
+		opium
+	}
+	male_common_first_names = {
+		Ma
+		Muhammad
+		Ahmad
+		Yusuf
+		Ibrahim
+		Hassan
+		Hussain
+		Karim
+		Ali
+		Omar
+		Salim
+		Rashid
+		Jamal
+		Khalid
+		Abdullah
+		Yunus
+		Mustafa
+		Nuruddin
+		Shafi
+		Hamid
+	}
+
+	female_common_first_names = {
+		Aisha
+		Fatima
+		Khadija
+		Zainab
+		Mariam
+		Yasmin
+		Salma
+		Huda
+		Noor
+		Safiya
+		Jamila
+		Ruqaiya
+		Latifa
+		Amal
+		Najma
+		Halima
+		Zahra
+		Samira
+		Iman
+		Noura
+	}
+
+	noble_last_names = {
+		Ma
+		Ding
+		Na
+		Ha
+		Zhang
+	}
+
+	common_last_names = {
+		Ma
+		Ding
+		Na
+		Ha
+		Zhang
+		Wang
+		Li
+		Yang
+		Chen
+		Liu
+		Zhao
+		Guo
+		Mahey
+		Shen
+		Sun
+	}
+
+	ethnicities = {
+		1 = asian
+	}
+	graphics = east_asian
+}
+
+#African
+nubian= {
+	color= rgb{ 35 50 60 }
+	religion = sunni
+	heritage = heritage_berber
+	language = language_berber
+	traditions = { }
+
+	obsessions = {
+		coffee
+	}
+	male_common_first_names = {
+		Hassan
+		Idris
+		Omer
+		Musa
+		Salih
+		Mahmud
+		Abdelrahman
+		Yahya
+		Ismail
+		Daoud
+		Hamid
+		Nasir
+		Khalil
+		Bashir
+		Ahmed
+		Ali
+		Yusuf
+		Sabir
+		Faraj
+		Hassanain
+	}
+
+	female_common_first_names = {
+		Fatima
+		Aisha
+		Khadija
+		Zeinab
+		Mariam
+		Halima
+		Salma
+		Amna
+		Samira
+		Nafisa
+		Rabha
+		Hawa
+		Asma
+		Zahra
+		Safiya
+		Noura
+		Yasmin
+		Iman
+		Lubna
+		Huda
+	}
+
+	noble_last_names = {
+		Kanzi
+		Mek
+		Shaykh
+		Ababda
+	}
+
+	common_last_names = {
+		Hassan
+		Idris
+		Omer
+		Musa
+		Salih
+		Daoud
+		Khalil
+		Bashir
+		Nasir
+		Ahmed
+		Ali
+		Yusuf
+		Faraj
+		Kanzi
+		Abkar
+	}
+
+
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+jola= {
+	color= rgb{ 125 50 60 }
+	religion = animist
+	heritage = heritage_guinean
+	language = language_akan
+	traditions = { }
+	
+	male_common_first_names = {
+		Bakary
+		Lamin
+		Ousmane
+		Mamadou
+		Saliou
+		Demba
+		Fodé
+		Yoro
+		Boubacar
+		Ibrahima
+		Ansoumana
+		Moussa
+		Cherno
+		Samba
+		Alioune
+		Badara
+		Kemo
+		Sidya
+		Amadou
+		Elimane
+	}
+
+	female_common_first_names = {
+		Awa
+		Fatou
+		Khady
+		Mariama
+		Aminata
+		Binta
+		Rokhaya
+		Yacine
+		Ndeye
+		Sokhna
+		Astou
+		Kadiatou
+		Coumba
+		Hawa
+		Nafissatou
+		Seynabou
+		Ramatoulaye
+		Adama
+		Fatimata
+		Diemba
+	}
+
+	noble_last_names = {
+		Diatta
+		Sagna
+		Coly
+		Badji
+		Faye
+	}
+
+	common_last_names = {
+		Diatta
+		Sagna
+		Coly
+		Badji
+		Faye
+		Mane
+		Sambou
+		Sonko
+		Sane
+		Goudiaby
+		Bassene
+		Diédhiou
+		Manjang
+		Sagna
+		Camara
+	}
+
+
+
+	ethnicities = {
+		1 = arab
+	}
+	graphics = arabic
+}
+
+afrikaner= {
+	color= { 25 45 70 }
+	religion = protestant
+	heritage = heritage_african_settler
+	language = language_anglophone
+
+	obsessions = {
+		tea
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Jan
+		Pieter
+		Johannes
+		Hendrik
+		Willem
+		Andries
+		Jacobus
+		Stephanus
+		Francois
+		Christiaan
+		Daniel
+		Paul
+		Gerrit
+		Petrus
+		Marthinus
+		Adriaan
+		Koos
+		Sarel
+		Nicolaas
+		Carel
+	}
+
+	female_common_first_names = {
+		Anna
+		Maria
+		Susanna
+		Catharina
+		Elizabeth
+		Johanna
+		Jacoba
+		Margaretha
+		Hester
+		Magdalena
+		Sarie
+		Engela
+		Helena
+		Cornelia
+		Alida
+		Wilhelmina
+		Aletta
+		Frances
+		Rosina
+		Petronella
+	}
+
+	noble_last_names = {
+		Van Riebeeck
+		Botha
+		Kruger
+		Smuts
+		Malan
+	}
+
+	common_last_names = {
+		Van der Merwe
+		Botha
+		Kruger
+		Pretorius
+		Steyn
+		Botha
+		De Klerk
+		Visser
+		Van Wyk
+		Du Toit
+		Nel
+		Smit
+		Joubert
+		Coetzee
+		Viljoen
+		Boshoff
+		Fourie
+		Marais
+		Pienaar
+		Grobler
+	}
+
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+nama= {
+	color= rgb{ 40 45 60 }
+	religion = protestant
+	heritage = heritage_southern_bantu
+	language = language_sotho
+	traditions = { }
+	male_common_first_names = {
+		Johannes
+		Hendrik
+		Jakob
+		Petrus
+		Dawid
+		Isaak
+		Frederik
+		Andries
+		Cornelius
+		Paulus
+		Abraham
+		Moses
+		Samuel
+		David
+		Willem
+		Joseph
+		Daniel
+		Elia
+		Stephanus
+		Nicolaas
+	}
+
+	female_common_first_names = {
+		Anna
+		Maria
+		Susanna
+		Johanna
+		Elizabeth
+		Catharina
+		Sara
+		Hester
+		Magdalena
+		Rachel
+		Martha
+		Hanna
+		Cornelia
+		Alida
+		Selma
+		Helena
+		Petronella
+		Wilhelmina
+		Rosina
+		Rebecca
+	}
+
+	noble_last_names = {
+		Witbooi
+		Afrikaner
+		Isaaks
+		Boois
+		Klaasen
+	}
+
+	common_last_names = {
+		Witbooi
+		Afrikaner
+		Isaaks
+		Boois
+		Klaasen
+		Fredericks
+		Hendricks
+		Jacobs
+		Petrus
+		Abrahams
+		Jantjies
+		Coetzee
+		Cornelius
+		Dawids
+		Moses
+	}
+
+	ethnicities = {
+		1 = african
+	}
+	graphics = african
+}
+
+baster= {
+	color= rgb{ 168 132 92 }
+	religion = protestant
+	heritage = heritage_african_settler
+	language = language_dutch
+	traditions = { }
+	
+	male_common_first_names = {
+		Jan
+		Johannes
+		Pieter
+		Hendrik
+		Willem
+		Andries
+		Jacobus
+		Frans
+		Daniel
+		Paul
+		Gerrit
+		Petrus
+		Abraham
+		Nicolaas
+		Carel
+		Dawid
+		Frederik
+		Koos
+		Stephanus
+		Sarel
+	}
+
+	female_common_first_names = {
+		Anna
+		Maria
+		Susanna
+		Catharina
+		Elizabeth
+		Johanna
+		Margaretha
+		Hester
+		Magdalena
+		Sarie
+		Helena
+		Cornelia
+		Alida
+		Wilhelmina
+		Aletta
+		Rosina
+		Petronella
+		Rachel
+		Martha
+		Hanna
+	}
+
+	noble_last_names = {
+		Van Wyk
+		De Klerk
+		Beukes
+		Morris
+		McNab
+	}
+
+	common_last_names = {
+		Van Wyk
+		Beukes
+		De Klerk
+		Morris
+		McNab
+		Mouton
+		Louw
+		Visagie
+		Basson
+		Coetzee
+		Jacobs
+		Isaacs
+		Jansen
+		Pieters
+		Hendricks
+	}
+
+	ethnicities = {
+		1 = african
+	}
+	graphics = african
+}
+
+bemba= {
+	color= rgb{ 96 140 82 }
+	religion = animist
+	heritage = heritage_southern_bantu
+	language = language_sotho
+	traditions = { }
+	
+	male_common_first_names = {
+		Chanda
+		Bwalya
+		Mwamba
+		Tembo
+		Mutale
+		Lubinda
+		Chileshe
+		Kapasa
+		Mukuka
+		Mulenga
+		Kalaba
+		Mwamba
+		Kapembwa
+		Mwamba
+		Chibesa
+		Kasongo
+		Lungu
+		Musonda
+		Kunda
+		Mwewa
+	}
+
+	female_common_first_names = {
+		Mulenga
+		Bwalya
+		Chanda
+		Mwamba
+		Mutinta
+		Mumbi
+		Lombe
+		Kabwe
+		Namwamba
+		Banda
+		Chishimba
+		Mukupa
+		Kapwepwe
+		Mutale
+		Kasongo
+		Nasilele
+		Mwelwa
+		Bupe
+		Tamara
+		Mwaka
+	}
+
+	noble_last_names = {
+		Chitimukulu
+		Mwamba
+		Tembo
+		Mutale
+		Lubemba
+	}
+
+	common_last_names = {
+		Bwalya
+		Tembo
+		Mwamba
+		Mutale
+		Chileshe
+		Musonda
+		Mulenga
+		Lungu
+		Kunda
+		Mwewa
+		Banda
+		Kalaba
+		Kapasa
+		Chanda
+		Kasongo
+	}
+
+
+	ethnicities = {
+		1 = african
+	}
+	graphics = african
+}
+
+tumbuka= {
+	color= rgb{ 122 156 96 }
+	religion = animist
+	heritage = heritage_southern_bantu
+	language = language_sotho
+	traditions = { }
+	
+	male_common_first_names = {
+		Mphatso
+		Chikondi
+		Yamikani
+		Dalitso
+		Kondwani
+		Chisomo
+		Madalo
+		Mwayi
+		Tamandani
+		Blessings
+		Moffat
+		Lameck
+		Davie
+		Chaweza
+		Mbwana
+		Kasambara
+		Gondwe
+		Kanyama
+		Mwale
+		Kampira
+	}
+
+	female_common_first_names = {
+		Thokozani
+		Chikondi
+		Tiwonge
+		Chisomo
+		Dalitso
+		Mwayi
+		Tamala
+		Madala
+		Memory
+		Grace
+		Agnes
+		Martha
+		Loveness
+		Esnart
+		Annie
+		Yamiko
+		Tadala
+		Mphatso
+		Kondwani
+		Mphatso
+	}
+
+	noble_last_names = {
+		Gondwe
+		Kasambara
+		Mwale
+		Kanyama
+		Mphande
+	}
+
+	common_last_names = {
+		Gondwe
+		Kasambara
+		Mwale
+		Kanyama
+		Mphande
+		Kampira
+		Tembo
+		Zimba
+		Nyirenda
+		Banda
+		Phiri
+		Nkhoma
+		Kaunda
+		Simwaka
+		Mbale
+	}
+
+
+
+	ethnicities = {
+		1 = african
+	}
+	graphics = african
+}
+
+roma= {
+	color= rgb{ 118 76 140 }
+	religion = orthodox
+	heritage = heritage_rajasthani
+	language = language_western_indic
+
+	obsessions = {
+		tea
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Nikola
+		Stefan
+		Jovan
+		Milan
+		Dragan
+		Petar
+		Ivan
+		Marko
+		Zoran
+		Sasa
+		Rajko
+		Miroslav
+		Slobodan
+		Vlado
+		Bogdan
+		Risto
+		Toma
+		Dimitri
+		Aleksa
+		Viktor
+	}
+
+	female_common_first_names = {
+		Esma
+		Ramiza
+		Sladjana
+		Milena
+		Jelena
+		Zorica
+		Dragica
+		Suzana
+		Marija
+		Nadja
+		Gordana
+		Ruzica
+		Stana
+		Vesna
+		Ljiljana
+		Danica
+		Kristina
+		Anica
+		Biljana
+		Tatjana
+	}
+
+	noble_last_names = {
+		Petrovic
+		Jovanovic
+		Markovic
+		Stojanovic
+		Nikolic
+	}
+
+	common_last_names = {
+		Petrovic
+		Jovanovic
+		Markovic
+		Nikolic
+		Stojanovic
+		Djordjevic
+		Ilic
+		Pavlovic
+		Stevanovic
+		Mitrovic
+		Savic
+		Todorovic
+		Mihajlovic
+		Popovic
+		Ristic
+	}
+
+	ethnicities = {
+		1 = indian
+	}
+	graphics = south_asian
+}
+
+chueta= {
+	color= rgb{ 128 92 140 }
+	religion = jewish
+	heritage = heritage_ashkenazi
+	language = language_yiddish
+	traditions = { tradition_israelite }
+	
+		male_common_first_names = {
+		Abraham
+		Isaac
+		Jacob
+		David
+		Solomon
+		Moses
+		Samuel
+		Joseph
+		Benjamin
+		Rafael
+		Gabriel
+		Daniel
+		Elias
+		Levi
+		Aaron
+		Salomon
+		Mordecai
+		Judah
+		Nissim
+		Jonah
+	}
+
+	female_common_first_names = {
+		Sarah
+		Rebecca
+		Rachel
+		Leah
+		Esther
+		Miriam
+		Hannah
+		Deborah
+		Ruth
+		Judith
+		Raquel
+		Sol
+		Gracia
+		Luna
+		Beatriz
+		Clara
+		Ester
+		Noemi
+		Adela
+		Sefora
+	}
+
+	noble_last_names = {
+		Aguilo
+		Bonnin
+		Fuster
+		Marti
+		Miro
+	}
+
+	common_last_names = {
+		Aguilo
+		Bonnin
+		Fuster
+		Marti
+		Miro
+		Pico
+		Segura
+		Tarongi
+		Valenti
+		Valls
+		Cortes
+		Forteza
+		Pomarell
+		Pinya
+	}
+
+	ethnicities = {
+		1 = caucasian
+	}
+	graphics = european
+}
+
+mallorquin = {
+	color = rgb{ 210 180 110 }
+	religion = catholic
+	heritage = heritage_iberian
+	language = language_occitano_romance
+	
+	obsessions = {
+		wine
+	}
+
+	male_common_first_names = {
+		Joan
+		Miquel
+		Antoni
+		Francesc
+		Gabriel
+		Jaume
+		Pere
+		Rafel
+		Sebastia
+		Llorenc
+		Bartomeu
+		Guillem
+		Mateu
+		Tomeu
+		Bernat
+		Josep
+		Salvador
+		Andreu
+		Damian
+		Cristofol
+	}
+
+	female_common_first_names = {
+		Maria
+		Catalina
+		Francisca
+		Margalida
+		Joana
+		Magdalena
+		Antonia
+		Barbara
+		Esperanca
+		Aina
+		Llucia
+		Roser
+		Miquela
+		Isabel
+		Teresa
+		Magali
+		Neus
+		Carme
+		Pilar
+		Cristina
+	}
+
+	noble_last_names = {
+		Despuig
+		Veri
+		Montaner
+		Zaforteza
+		Vivot
+	}
+
+	common_last_names = {
+		Ferrer
+		Riera
+		Salas
+		Serra
+		Pons
+		Vidal
+		Ramon
+		Alcover
+		Crespi
+		Mas
+		Amengual
+		Bauza
+		Oliver
+		Nadal
+		Rossello
+	}
+	
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+everypony = {
+	color = rgb{ 255 182 240 }
+	religion = friendship
+	heritage = heritage_iberian
+	language = language_occitano_romance
+	
+	obsessions = {
+		
+	}
+
+	male_common_first_names = {
+		Fluffhooves
+		Snugglemane
+		Comfywomfy
+		Puddinghoof
+		Marshmallow
+		Sunnyboop
+		Cuddlewink
+		Muffinsprout
+		Bubbleberry
+		Fuzzywhisk
+		Sugarplop
+		Happyhoof
+		Twinklenose
+		Cozytail
+		Toastyfluff
+		Wobblebean
+		Peepypaws
+		Cloudsnuggle
+		Honeybloom
+		Gigglesocks
+	}
+
+	female_common_first_names = {
+		Fluffykins
+		Snugglebug
+		Comfylily
+		Puddingpop
+		Sparklewump
+		Bubblebelle
+		Fuzzywuzzy
+		Cupcakehoof
+		Honeydrop
+		Pastelwink
+		Muffinmallow
+		Cuddlemint
+		Twinklepuff
+		Cozyberry
+		Sugarcloud
+		Wigglywoo
+		Dreamysocks
+		Peepypony
+		Lavenderboop
+		Gigglefloof
+	}
+
+	noble_last_names = {
+		Moonwhisper
+		Starhoof
+		Fluffington
+		Snuggleworth
+		Sparklebloom
+	}
+
+	common_last_names = {
+		Hoofsnuggle
+		Flufftail
+		Bubblehoof
+		Cuddleberry
+		Sugarmane
+		Wobblepuff
+		Twinkletrot
+		Marshmallowhoof
+		Cloudfloof
+		Honeywhiskers
+		Fuzzybean
+		Cozywool
+		Snugglepaws
+		Gigglehoof
+		Pastelpuff
+	}
+
+	
+	graphics = european
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+ossetian = {
+	color = rgb{ 185 105 85 }
+	religion = orthodox
+	heritage = heritage_iranian
+	language = language_iranian
+	
+	obsessions = {
+		wine
+	}
+
+	male_common_first_names = {
+		Aslan
+		Alan
+		Soslan
+		Batraz
+		Taimuraz
+		Akhsar
+		Zaur
+		Ruslan
+		Kazbek
+		Arsen
+		Valery
+		Atsamaz
+		Georgy
+		Chermen
+		Khetag
+		Inal
+		Aleksey
+		Boris
+		Vitaly
+		Artur
+	}
+
+	female_common_first_names = {
+		Zarema
+		Madina
+		Zarina
+		Fatima
+		Alana
+		Zalina
+		Bella
+		Elena
+		Svetlana
+		Aza
+		Irina
+		Tamara
+		Marina
+		Marianna
+		Diana
+		Milena
+		Dzerassa
+		Agunda
+		Fari
+		Liza
+	}
+
+	noble_last_names = {
+		Tuganov
+		Kundukhov
+		Kaloev
+		Dudarov
+		Khetagurov
+	}
+
+	common_last_names = {
+		Dzhioev
+		Kokiev
+		Pliev
+		Gagloev
+		Tedeev
+		Tskhovrebov
+		Kudzaev
+		Gabaraev
+		Tokoev
+		Bitarov
+		Gutsiev
+		Khugaev
+		Dzutsev
+		Bokoev
+		Tsariiti
+	}
+	
+	graphics = arabic
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+kabardian = {
+	color = rgb{ 70 120 160 }
+	religion = sunni
+	heritage = heritage_caucasian
+	language = language_adyghe
+	
+	obsessions = {
+		meat
+	}
+
+	male_common_first_names = {
+		Aslan
+		Kazbek
+		Zaur
+		Arsen
+		Inal
+		Murat
+		Timur
+		Ruslan
+		Beslan
+		Anzor
+		Astemir
+		Islam
+		Khasan
+		Adalbi
+		Valery
+		Boris
+		Kantal
+		Akhmed
+		Zalim
+		Magomed
+	}
+
+	female_common_first_names = {
+		Madina
+		Zalina
+		Fatima
+		Zarema
+		Bella
+		Milana
+		Dana
+		Zarina
+		Marianna
+		Svetlana
+		Asiyat
+		Lyudmila
+		Larisa
+		Albina
+		Elena
+		Mariam
+		Karina
+		Aida
+		Ruzanna
+		Liana
+	}
+
+	noble_last_names = {
+		Atazhukin
+		Misostov
+		Kudenetov
+		Anzorov
+		Kambiev
+	}
+
+	common_last_names = {
+		Kanoev
+		Shogenov
+		Kardanov
+		Tukov
+		Kumykov
+		Khasanov
+		Kerefov
+		Zhukov
+		Gukov
+		Bersekav
+		Dyshekav
+		 Ivanov
+		Khuranov
+		Afashagov
+		Tkhagalegov
+	}
+	
+	graphics = arabic
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+karachay = {
+	color = rgb{ 150 110 70 }
+	religion = sunni
+	heritage = heritage_turkmen
+	language = language_oghuz
+	
+	obsessions = {
+		meat
+	}
+
+	male_common_first_names = {
+		Islam
+		Aslan
+		Murat
+		Ruslan
+		Alim
+		Azamat
+		Rasul
+		Albert
+		Magomed
+		Akhmat
+		Anuar
+		Zaur
+		Timur
+		Khasan
+		Kamil
+		Arthur
+		Boris
+		Rashid
+		Magomet
+		Eldar
+	}
+
+	female_common_first_names = {
+		Fatima
+		Madina
+		Zalina
+		Zarema
+		Aminat
+		Asiyat
+		Bella
+		Svetlana
+		Mariam
+		Albina
+		Milana
+		Aisha
+		Leila
+		Zarina
+		Dana
+		Diana
+		Alana
+		Elena
+		Tamara
+		Liana
+	}
+
+	noble_last_names = {
+		Krymshamkhalov
+		Ursubiev
+		Dudov
+		Karabaev
+		Abaev
+	}
+
+	common_last_names = {
+		Batchaev
+		Uzdenov
+		Totorkulov
+		Bairamukov
+		Chotchaev
+		Salpagarov
+		Hubiev
+		Kipkeev
+		Urtenov
+		Ebzeev
+		Laypanov
+		Kochkarov
+		Bostanov
+		Semeynov
+		Kortev
+	}
+	
+	graphics = east_asian
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+balkar = {
+	color = rgb{ 160 130 90 }
+	religion = sunni
+	heritage = heritage_turkmen
+	language = language_oghuz
+	
+	obsessions = {
+		meat
+	}
+
+	male_common_first_names = {
+		Akhmat
+		Aslan
+		Murat
+		Alim
+		Azamat
+		Ruslan
+		Rasul
+		Magomed
+		Khasan
+		Timur
+		Islam
+		Anuar
+		Zaur
+		Albert
+		Arthur
+		Boris
+		Ibragim
+		Eldar
+		Kamil
+		Valery
+	}
+
+	female_common_first_names = {
+		Fatima
+		Madina
+		Asiyat
+		Aminat
+		Zalina
+		Zarema
+		Bella
+		Mariam
+		Svetlana
+		Albina
+		Milana
+		Aisha
+		Leila
+		Zarina
+		Diana
+		Elena
+		Tamara
+		Dana
+		Liana
+		Larisa
+	}
+
+	noble_last_names = {
+		Abaev
+		Aydobolov
+		Shahanov
+		Misakov
+		Zhankhotov
+	}
+
+	common_last_names = {
+		Bezhiyev
+		Zhulabov
+		Attaev
+		Gegaev
+		Zalihanov
+		Enezov
+		Gurtuev
+		Tokaev
+		Budaev
+		Kulaev
+		Mokaev
+		Zumaev
+		Tabakov
+		Tepiev
+		Chechenov
+	}
+	
+	graphics = east_asian
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+cherkes = {
+	color = rgb{ 80 135 150 }
+	religion = sunni
+	heritage = heritage_north_caucasian
+	language = language_adyghe
+	
+	obsessions = {
+		meat
+	}
+
+	male_common_first_names = {
+		Aslan
+		Murat
+		Zaur
+		Arsen
+		Inal
+		Ruslan
+		Timur
+		Beslan
+		Anzor
+		Astemir
+		Islam
+		Khasan
+		Kazbek
+		Valery
+		Boris
+		Akhmed
+		Zalim
+		Magomed
+		Arthur
+		Albert
+	}
+
+	female_common_first_names = {
+		Madina
+		Zalina
+		Fatima
+		Zarema
+		Bella
+		Milana
+		Dana
+		Zarina
+		Marianna
+		Svetlana
+		Asiyat
+		Lyudmila
+		Larisa
+		Albina
+		Elena
+		Mariam
+		Karina
+		Aida
+		Ruzanna
+		Liana
+	}
+
+	noble_last_names = {
+		Adzinov
+		Kardanov
+		Sidakov
+		Loov
+		Biberdov
+	}
+
+	common_last_names = {
+		Apshev
+		Khafizov
+		Abazov
+		Tukov
+		Gukov
+		Dumanov
+		Kshakhov
+		Makhov
+		Agirbov
+		Tarkhanov
+		Tsekov
+		Khasanov
+		Nagoev
+		Berov
+		Shovgenov
+	}
+	
+	graphics = east_asian
+	ethnicities = {
+		1 = caucasian
+	}
+}
+
+vepsian = {
+	color = rgb{ 70 145 130 }
+	religion = animist
+	heritage = heritage_nordic
+	language = language_finnic
+
+	obsessions = {
+		fish
+	}
+
+	male_common_first_names = {
+		Matti
+		Pekka
+		Juhani
+		Toivo
+		Ilmari
+		Kaleva
+		Lemmitty
+		Unto
+		Väinö
+		Esko
+		Kari
+		Lauri
+		Heikki
+		Arvo
+		Olli
+		Vilho
+		Kauko
+		Reijo
+		Yrjö
+		Asko
+	}
+
+	female_common_first_names = {
+		Aino
+		Anni
+		Marja
+		Ilma
+		Tuulikki
+		Satu
+		Kerttu
+		Helmi
+		Lahja
+		Rauha
+		Sisko
+		Tyyne
+		Elli
+		Suvi
+		Kaisa
+		Maija
+		Lempi
+		Kyllikki
+		Päivi
+		Eeva
+	}
+
+	noble_last_names = {
+		Vepsäläinen
+		Ääninen
+		Suntio
+		Kuittinen
+		Mironov
+	}
+
+	common_last_names = {
+		Toivonen
+		Koski
+		Laine
+		Niemi
+		Ranta
+		Järvinen
+		Mäkinen
+		Salonen
+		Kari
+		Heikkinen
+		Peltonen
+		Ilmonen
+		Kallio
+		Rissanen
+		Salo
+	}
+
+	ethnicities = {
+		1 = circumpolar
+	}
+	graphics = european
+}
+
+kven = {
+	color = rgb{ 95 160 175 }
+	religion = animist
+	heritage = heritage_nordic
+	language = language_finnic
+
+	male_common_first_names = {
+		Faravid
+		Kylri
+		Sampo
+		Ahti
+		Kauko
+		Tapio
+		Matti
+		Pekka
+		Jouni
+		Antero
+		Olavi
+		Hannu
+		Nils
+		Mikkel
+		Aslak
+		Pentti
+		Eero
+		Paavo
+		Heikki
+		Jouko
+	}
+
+	female_common_first_names = {
+		Louhi
+		Tellervo
+		Mielikki
+		Aino
+		Sinikka
+		Marjatta
+		Kaisa
+		Inkeri
+		Anni
+		Eliisa
+		Kerttu
+		Sanni
+		Tuula
+		Pirjo
+		Ritva
+		Seija
+		Sirpa
+		Arja
+		Merja
+		Hannele
+	}
+
+	noble_last_names = {
+		Kainulainen
+		Tornensis
+		Halvari
+		Räisänen
+		Karvonen
+	}
+
+	common_last_names = {
+		Knutsen
+		Johansen
+		Olsen
+		Hansen
+		Nilsen
+		Larssen
+		Ulich
+		Ballo
+		Palovaara
+		Kitti
+		Seppola
+		Huru
+		Frantzen
+		Mikkaelsen
+		Eira
+	}
+
+	ethnicities = {
+		1 = circumpolar
+	}
+	graphics = european
+}
+
+llanero = {
+	color = hsv{ 0.12 0.45 0.55 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_hispanophone
+
+	obsessions = {
+		meat
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Antonio Alejandro Bonifacio Camilo Carlos Cipriano Celestino Diego Domingo 
+		Eloy Eduardo Emilio Faustino Federico Fernando Florentino Francisco Gabriel 
+		Gregorio Guillermo Gustavo Hilario Ignacio Jacinto Jeronimo Joaquin Jorge 
+		Jose Jose_Antonio Jose_Manuel Jose_Maria Juan Juan_Jose Julio Julian Leon 
+		Lorenzo Manuel Miguel Nestor Pedro Placido Rafael Raimundo Ramon Ricardo 
+		Rodolfo Santiago Santos Tadeo Tomas Vicente Victor
+	}
+	female_common_first_names = {
+		Ana Angela Antonia Carmen Casilda Cecilia Clara Dolores Elena Felisa 
+		Gabriela Ines Francisca Juana Luisa Magdalena Manuela Margarita Maria 
+		Mariana Mercedes Micaela Paula Ramona Rita Rosa Ramona Teresa Zoila
+	}
+	noble_last_names = {
+		de_Herrera de_Mosquera de_Obaldia de_Olmedo de_Veintemilla de_Villamil de_la_Santa_Cruz
+	}
+	common_last_names = {
+		Andueza Arango Arvelo Araujo Blanco Bonnet Briceno Boyd Caamano Carreno 
+		Carrion Castro Crespo Daza Falcon Flores Garcia Gonzalez Gual Gutierrez 
+		Gomez Herran Hurtado Lopez Mallarino Manjarres Marino Melo Monagas Moreno 
+		Nunez Obando Porras Paez Pulido Reyes Robles Rojas Salgar Santander 
+		Soublette Urbina Vargas Villegas Zaldua
+	}
+	ethnicities = {
+		1 = south_american
+	}
+	graphics = european
+}
+
+tukano = {
+	color = hsv{ 0.28 0.50 0.40 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_tukanoan
+
+	traditions = { }
+	male_common_first_names = {
+		Bihpa Bushi Diro Doiri Gabe Gami Gore Heno Hiba Ihka Kobe Kore Kumi 
+		Mahu Meno Mori Pehi Pino Riba Riro Sabe Saho Seme Sibo Sio Tano Tobe 
+		Tore Tumi WaU_pi Weho Wihi Wira Yohe Yoki
+	}
+	female_common_first_names = {
+		Aha Bahe Biho Buhi Dahe Dehori Dihi DoO_ri GaU_pe Gari Heho HiO_ka Iho 
+		Kahe KoO_re KuU_mi Mahe Mehori Mihi Ohori Pahe Pehori Pihi RaU_pe Rehori 
+		Rihi Sahe Sehori Sihi Tahe Tehori Tihi Wahe Wehori Wihori Yahe YoO_ri
+	}
+	common_last_names = {
+		Ahuya Barasana Desana Eduria Karapanana Kubeo Makuna Miriti 
+		Piratapuyo Pisamira Siriano Taiwano Tatuyo Tuyuka Yuruti
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+guahibo = {
+	color = hsv{ 0.08 0.55 0.45 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_guahiban
+
+	traditions = { }
+	male_common_first_names = {
+		Atsil BaO_ba Bito Boli Boro CaU_ra Cobi Cora Cuma DaU_li Dito Doba Elia 
+		Gabi Gara Goba Hali Hiba Hora Iba Ira Jali Jari Joba KaU_ri Kito Koba 
+		Mali Mara Moba Nali Nari Noba Pali Para Poba Sali Sara Soba Tali Tara
+	}
+	female_common_first_names = {
+		Ami Bali Bira BoO_ra CaU_mi Coba Cori CuU_ma DaU_mi Dira DoO_ba Elia 
+		Gami Gora GoO_ba Hali Hira HoO_ra Imi Ira Jami Jora JoO_ba Kami Kora 
+		KoO_ba Mami Mora MoO_ba Nami Nora NoO_ba Pami Pora PoO_ba Sami Sora SoO_ba
+	}
+	common_last_names = {
+		Amorua Chiricoa Cuiba Guahibo Hiwi Macaguane Masiguare Playero 
+		Sikuani Siripu Tsiripu Yamalero
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+yanomami = {
+	color = hsv{ 0.18 0.65 0.35 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_yanomaman
+
+	traditions = { }
+	male_common_first_names = {
+		Arari Ashi Bore BuU_si CaU_ra Cobi Cora Cuma DaU_li Dito Doba Elia 
+		Gabi Gara Goba Hali Hiba Hora Iba Ira Jali Jari Joba KaU_ri Kito Koba 
+		Mali Mara Moba Nali Nari Noba Pali Para Poba Sali Sara Soba Tali Tara
+	}
+	female_common_first_names = {
+		Ararima Ashimi Borehe Bushimi Cami Coba Cori Cuma Dami Dira Doba Elia 
+		Gami Gora Goba Hali Hira Hora Imi Ira Jami Jora Joba Kami Kora Koba 
+		Mami Mora Moba Nami Nora Noba Pami Pora Poba Sami Sora Soba Tali Tara
+	}
+	common_last_names = {
+		Aramamisateri Hewenahiteri Hokototeri Karawatari Kasrapai Kasrapateri 
+		Mahekoto Namohiteri Parahiteri Shamatari Shirianari Toototobi Wakatateri 
+		Xamatawa Yanomam Yanomami Yanoama Yekuana
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+nasa = {
+	color = hsv{ 0.05 0.65 0.42 }
+	religion = catholic
+	heritage = heritage_andean
+	language = language_paezan
+
+	traditions = { }
+	male_common_first_names = {
+		Alvaro Angel Alfonso Antonio Belisario Camilo Carlos Cristobal Daniel 
+		Domingo Eduardo Efraín Elias Emilio Fabio Felix Francisco Gabriel 
+		Gonzalo Guillermo Gustavo Humberto Ismael Jacinto Jaime Jesus Jorge 
+		Jose Juan Julio Leonidas Lorenzo Luis Manuel Marcos Mario Miguel 
+		Nelson Nestor Orlando Pablo Pedro Rafael Ramon Ricardo Roberto Rodrigo 
+		Samuel Santiago Santos Victor
+	}
+	female_common_first_names = {
+		Alicia Ana Angela Blanca Carmen Cecilia Clara Claudia Dolores Elena 
+		Elvia Esperanza Esther Fabiana Flor Gloria Ines Isabel Josefina Juana 
+		Julia Laura Leonor Lilia Luz Magdalena Maria Martha Mercedes Micaela 
+		Nancy Olga Patricia Ramona Rosa Rosalba Sandra Silvia Teresa Victoria 
+		Yolanda
+	}
+	common_last_names = {
+		Almendras Calambas Campo Chate Coicue Cuetia Dagua Dicue Findo 
+		Ipia Jambo Mulcue Musse Pacho Pechene Perdomo Pavi Ramos Secue 
+		Toconas Tumbo Ulcue Vitonco Yule Yatacue
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+guambiano = {
+	color = hsv{ 0.62 0.70 0.38 }
+	religion = catholic
+	heritage = heritage_andean
+	language = language_barbacoan
+
+	traditions = { }
+	male_common_first_names = {
+		Abelardo Alberto Alejandro Alonso Alvaro Andrés Antonio Benjamin Carlos 
+		Cesar Daniel David Diego Domingo Eduardo Enrique Fabio Francisco Gabriel 
+		Gerardo Gonzalo Guillermo Gustavo Hernando Hugo Jaime Javier Jesus Jorge 
+		Jose Juan Julio Luis Manuel Mario Miguel Morano Orlando Pablo Pedro 
+		Rafael Ramiro Ramon Ricardo Roberto Rodrigo Samuel Santiago Victor
+	}
+	female_common_first_names = {
+		Aida Alba Alicia Ana Beatriz Blanca Carmen Cecilia Clara Constanza 
+		Dora Elena Elvia Esperanza Estela Flor Gloria Ines Isabel Josefina 
+		Julia Laura Leticia Ligia Luz Magdalena Marina Maria Martha Mercedes 
+		Myriam Nancy Nelly Olga Patricia Rosa Rosalba Ruth Silvia Sonia 
+		Teresa Victoria Yolanda
+	}
+	common_last_names = {
+		Almendra Aranda Calambas Chalmecan Hurtado Lame Muelas Morales 
+		Pillimue TombE_ TrO_chez TumiO_ TunubalA_ Yalanda
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+embera = {
+	color = hsv{ 0.35 0.55 0.38 }
+	religion = catholic
+	heritage = heritage_amazonian
+	language = language_chocoan
+
+	traditions = { }
+	male_common_first_names = {
+		Alfonso Alvaro Andrés Angel Antonio Augusto Baltasar Benjamín Camilo Carlos 
+		Ciro Daniel David Diego Domingo Eduardo Efraín Elías Emilio Fabio Felipe 
+		Fernando Francisco Gabriel Gerardo Gonzalo Guillermo Gustavo Hernán Hugo Humberto 
+		Ignacio Jaime Javier Jesús Jorge José Juan Julio Leonardo Luis Manuel 
+		Marcos Mario Miguel Nelson Néstor Orlando Osvaldo Pablo Pedro Rafael 
+		Ramiro Ramón Ricardo Roberto Rodrigo Samuel Santiago Tomás Víctor
+	}
+	female_common_first_names = {
+		Aída Alba Alicia Amalia Ana Beatriz Blanca Carmen Cecilia Clara Claudia 
+		Dora Elena Elvia Esperanza Estela Fabiola Flor Gloria Inés Isabel Josefina 
+		Juana Julia Laura Leonor Leticia Ligia Luz Magdalena Marina María Martha 
+		Mercedes Myriam Nancy Nelly Olga Patricia Ramona Rosa Rosalba Ruth 
+		Silvia Sonia Teresa Victoria Yolanda
+	}
+	common_last_names = {
+		Abadía Achito Agampia Bailarín Carupia Casama Catani Chami Chirimía 
+		Conchave Dogirama Domico Forastero Guasiruma Isarama Ismare Karupia Majore 
+		Mem bache Murillo Pernía Queragama Saimi Sinigui Suescún Synthetic Tascón 
+		Velasco Zarco
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+zenu = {
+	color = hsv{ 0.04 0.50 0.52 }
+	religion = catholic
+	heritage = heritage_andean
+	language = language_hispanophone
+
+	traditions = { }
+	male_common_first_names = {
+		Alejandro Alfonso Andrés Angel Antonio Bonifacio Camilo Carlos Celestino Diego 
+		Domingo Eduardo Emilio Faustino Federico Fernando Florentino Francisco Gabriel Gerardo 
+		Gonzalo Gregorio Guillermo Gustavo Hilario Ignacio Jacinto Jaime Javier Jerónimo 
+		Joaquín Jorge José Juan Julio Julián León Lorenzo Luis Manuel 
+		Marcos Mario Miguel Néstor Orlando Pablo Pedro Rafael Ramón Ricardo 
+		Roberto Rodolfo Santiago Santos Tadeo Tomás Vicente Víctor
+	}
+	female_common_first_names = {
+		Aída Alicia Ana Angela Antonia Beatriz Blanca Carmen Casilda Cecilia 
+		Clara Dolores Dora Elena Elvia Esperanza Felisa Flor Francisca Gabriela 
+		Gloria Inés Isabel Josefina Juana Julia Laura Leonor Luisa Magdalena 
+		Manuela Margarita Marina María Mariana Mercedes Micaela Myriam Nancy Olga 
+		Patricia Paula Ramona Rita Rosa Rosalba Ruth Silvia Teresa Victoria 
+		Yolanda Zoila
+	}
+	common_last_names = {
+		Almanza Avila Babilonia Bailón Ballesta Barragán Berrio Canchila Casarrubia 
+		Castillo Causil Chima Cogollo Cordero Cuadrado Feria Flórez Humánez Jaramillo 
+		Lázaro Llorente Madera Marchena Matos Mercado Negrete Nisperuza Ortega Paternina 
+		Pestana Petro Pico Ramos Salgado Serna Sibaja Sinsajo Suárez Talleres 
+		Tirado TO_var Urango Yances
+	}
+	ethnicities = {
+		1 = south_american
+	}
+	graphics = european
+}
+
+wayuu = {
+	color = hsv{ 0.10 0.70 0.45 }
+	religion = catholic
+	heritage = heritage_amazonian
+	language = language_arawak_carib
+
+	traditions = { }
+	male_common_first_names = {
+		Alfonso Angel Antonio Camilo Carlos Daniel David Diego Domingo Eduardo 
+		Efraín Elías Emilio Eneas Fabio Felipe Fernando Francisco Gabriel Gerardo 
+		Guillermo Gustavo Hilario Ignacio Jaime Javier Jesús Jorge José Juan 
+		Julio Lorenzo Luis Manuel Marcos Mario Miguel Néstor Orlando Pablo 
+		Pedro Rafael Ramiro Ramón Ricardo Roberto Rodrigo Samuel Santiago Tomás 
+		Víctor Vicente
+	}
+	female_common_first_names = {
+		Alba Alicia Ana Angela Antonia Beatriz Blanca Carmen Cecilia Clara 
+		Claudia Dolores Dora Elena Elvia Esperanza Estela Fabiola Flor Gloria 
+		Inés Isabel Josefina Juana Julia Laura Leonor Leticia Ligia Luz 
+		Magdalena Marina María Martha Mercedes Myriam Nancy Nelly Olga Patricia 
+		Ramona Rosa Rosalba Ruth Silvia Sonia Teresa Victoria Yolanda
+	}
+	common_last_names = {
+		Arpushana Ballesteros Barros Pushaina Uriana Ipuana Epinayu Jusayu Jayariyu 
+		Urariyu Uliana Wouriyu Semprún Palmar Gouriyu Guariyu Fuenmayor Henríquez 
+		Paz Echeverría González Redondo Chinchilla Mansilla Amaya Lindao Urieta 
+		Díaz Romero
+	}
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+costeno = {
+	color = hsv{ 0.58 0.40 0.60 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_hispanophone
+
+	obsessions = {
+		coffee
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Adolfo Alberto Alejandro Alfonso Alfredo Alvaro Andrés Angel Antonio Augusto 
+		Benjamín Carlos César Daniel David Diego Domingo Eduardo Efraín Elías 
+		Emilio Enrique Ernesto Fabio Felipe Fernando Francisco Gabriel Gerardo Gonzalo 
+		Gregorio Guillermo Gustavo Hernán Hugo Humberto Ignacio Jaime Jairo Javier 
+		Jesús Jorge José Juan Julio Leonardo Luis Manuel Marcos Mario 
+		Miguel Nelson Néstor Orlando Osvaldo Pablo Pedro Rafael Ramiro Ramón 
+		Ricardo Roberto Rodrigo Samuel Santiago Tomás Víctor Vicente
+	}
+	female_common_first_names = {
+		Aída Alba Alicia Amalia Ana Angela Beatriz Blanca Carmen Cecilia 
+		Clara Claudia Consuelo Diana Dora Elena Elvia Esperanza Estela Fabiola 
+		Flor Gloria Inés Isabel Josefina Juana Julia Laura Leonor Leticia 
+		Ligia Luz Magdalena Margarita Marina María Martha Mercedes Myriam Nancy 
+		Nelly Olga Patricia Ramona Rosa Rosalba Ruth Sandra Silvia Sonia 
+		Teresa Victoria Yolanda
+	}
+	noble_last_names = {
+		de_la_Espriella de_la_Rosa de_Vivero de_Castro de_Mier de_Andreis de_la_Ossa
+	}
+	common_last_names = {
+		Acosta Aguilar Alarcón Alvarez Amador Anaya Arango Araújo Arévalo Ariza 
+		Avila Baena Ballestas Barbosa Barón Barrera Barros Bastidas Becerra Benítez 
+		Bermúdez Berrio Blanco Bolaño Borrero Buelvas Burgos Caballero Cabrales Caicedo 
+		Caldon Calle Calvo Camargo Campo Campos Cano Cantillo Caraballo Cárdenas 
+		Cardona Carmona Caro Carranza Carrasco Carreño Carrillo Carvajal Casado Casas 
+		Castañeda Castaño Castillo Castro Cepeda Céspedes Chamorro Chaves Chica Collazos 
+		Conde Contreras Córdoba Correa Cortés Corrales CO_sme Crespo Cruz Cuadrado 
+		Cuello Cuervo Daza Delgado Díaz Domínguez Duarte Du_que Durán Echeverría 
+		Echeverri Elías Escobar Espitia Estrada Fajardo Falcón Farfán Fandiño Fe_bles 
+		Fernández Flórez Fonseca Fontalvo Forero Franco Fuentes Fuenmayor Gaitan Galán 
+		Galeano Galindo Gallardo Galvis Garay Garcés García Garzón Ga_viria Gil 
+		Giraldo Giral Gómez Gongora Gonzáles González Gracia Granados Grajales Gual 
+		Guardiola Guerra Guerrero Gutiérrez Guzmán Henríquez He_nao Hermida Hernández 
+		Herrera Herrón Holguín Hoyos Hurtado Ibarra Iglesias Infante Isaza Izquierdo 
+		Jaimes Jaramillo Jauregui Jiménez Jordán Jova Ju_árez Jurtado Laborde Lacouture 
+		Ladino Lafaurie Lagos Lamy Lara Larrota Laza Lázaro Leal Leguizamo 
+		Lemus Le_on Leal Leyva Linares Lindao Lizcano Londoño Lo_pes López 
+		Lora Lozano Lozada Lucena Lu_go Luján Luna Ma_chado Macías Madera 
+		Madrid Maestre Maldonado Malo Manotas Manrique Mansilla Manzanilla Marchena Marín 
+		Marino Mariño Marmolejo Márquez Marroquín Martes Martínez Marulanda Mas_mela Mata 
+		Mateus Matiz Matos Mattos Maury Maya Mayorga Maza Medina Me_jia Mejía 
+		Meléndez Melo Men_dez Mendoza Meneses Mercado Me_ra Merino Mesa Meza 
+		Mier Mina Miranda Mo_jica Mo_lina Mon_roy Monagas Moncada Mo_ndragon Monroy Monsalve 
+		Montalvo Montaña Montañez Montaño Montejo Montenegro Montero Montes Montoya Mora 
+		Morales Morán Morantes More_no Morelos Morón Mos_quera Moya Muelas Mu_nera Mu_ñoz 
+		Murcia Murillo Mus_se Mutis Naranjo Narváez Nava Navarrete Na_varro Negrete Neira 
+		Nieto Niño Nisperuza No_brega No_bre Nóbrega Noguera Noriega Novoa Nu_ñez O_bando 
+		Ocampo Ochoa Ojeda Olarte Olaya Olivares Olivera Oliveros Olmedo Ordóñez Orellana 
+		Orozco Ortega Ortiz Ospina Ossa Ostos Otero Oviedo Pabón Pacheco Pacho 
+		Pa_ez Palacio Palacios Palencia Palma Palmar Palomino Pantoja Parada Pardo Paredes 
+		Parra Pas_os Paternina Patiño Patrón Pavi Paz Pechene Pedraza Pedroza 
+		Peláez Pe_na Penagos Peña Penso Perea Perdomo Perea_za Peregrino Pereira Pereiro 
+		Peres Pérez Pertuz Pes_tana Petro Pico Piedad Pila Pilla Pillimue Pineda 
+		Pinilla Pinillo Pinzón Pión Pitalua Pizarro Plata Plazas Po_mbo Porras 
+		Portela Portero Portilla Portillo Posada Poveda Pozo Prada Prado Prasca Pres_telt 
+		Prieto Puche Puello Puente Puentes Pu_lido Pumarejo Purizaga Quiceno Quijano Quintero 
+		Quiñones Quiroga Quiros Radillo Rama Ramires Ramírez Ramón Ramos Rangel Ravelo 
+		Real Re_atiga Rebolledo Re_condo Redondo Rego Reina Rendón Rentería Restrepo 
+		Re_yes Reyna Riaño Riascos Ribera Ricardo Rico Rincón Ríos Ri_vas Rivera 
+		Rivero Ro_a Robledo Robles Ro_ca Rocha Rodelo Rodri_gues Rodríguez Ro_jas Roldán 
+		Roma_n Romero Ro_ncallo Roque Ro_sa Rosado Rosalba Rosales Rosario Rosas Rovira 
+		Ru_ales Ruano Ru_bio Rueda Rufino Ru_iz Sabogal Sa_enz Saenz Sa_gredo Salamanca 
+		Salas Salaza Salazar Salcedo Saldaña Salgado Salgar Salinas Samper San_abria Sanabria 
+		Sánchez Sandino Sandoval Sanjuan Santa Santamaría Santander Santiago Santis Santodomingo 
+		Santos Sanz Saravia Sarmiento Segovia Segura Sepúlveda Ser_pa Serna Severiche 
+		Sevilla Sguerra Sibaja Sierra Silva Simanca Simancas Sinsajo So_sa Solano Soler 
+		Solis Solórzano Solsona Sonia Sossa Sotomayor Soto Soublette S_uarez Suárez Taborda 
+		Taborde Tadeo Tafur Talleres Ta_mara Tamayo Tangarife Tapia Tapias Tarazona Tascón 
+		Tavera Tejada Tejeda Te_llez Tello Tenorio Terán Ternera Te_stad Tibaquirá Tirado 
+		Tobar TO_var TO_bon TO_conas TO_mbe TO_rO_chez TO_rres Tovar Triana Tro_chez Trujillo 
+		Tumbo Tunubala Turbay Tu_yna U_bando U_che U_crO_s Ul_cue Umana Umaña Urango 
+		Ureña Uribe Urriago Urrunaga Hurtado Urrueta Hurtado Hurtado Urueta Usme Uzca_tegui Uzme 
+		Valderrama Valdés Valdes_pino Valdez Valencia Valenzuela Valera Valero Valle Vallejo 
+		Vallenilla Vallo Va_n_egas Vargas Varona Vas_quez Vásquez Vega Ve_lazco Velandia Velásquez 
+		Velasco Veliz Vélez Venegas Vera Vergara Vergel Vi_afara Vi_ana Vi_vanco Vi_veros 
+		Vicente Vidal Viecco Vieira Viera Vigil Vila Villa Villaba Villabon Villafañe 
+		Villalobos Villalba Villamizar Villamil Villanueva Villar Villarreal Villarraga Villazón Villegas 
+		Villota Viñas Visbal Viteri Vitonco Vivas Vivero Viveros Vizcaíno Vol_mar Yances 
+		Yatacue Ye_pes Yepes Yo_is Yu_le Yu_nez Zabala Zabaleta Za_ldua Zam_brano Zambrano 
+		Zamora Zapata Zarate Zárate Zu_leta Zu_ñiga Zúñiga
+	}
+	ethnicities = {
+		1 = south_american
+	}
+	graphics = european
+}
+
+raizal = {
+	color = hsv{ 0.55 0.50 0.45 }
+	religion = protestant
+	heritage = heritage_african
+	language = language_anglophone
+
+	obsessions = {
+		fish
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Albert Alexander Alfred Andrew Anthony Arthur Augustus Benjamin Charles Christopher 
+		Daniel David Donald Edgar Edward Edwin Elías Emmanuel Eric Ernest 
+		George Gilbert Hamilton Henry Hubert Isaac Jackson Jacob James Jeremiah 
+		John Jonathan Joseph Joshua Josiah Kenneth Lawrence Leonard Leopold Lionel 
+		Louis Marcus Matthew Maurice Michael Nathaniel Norman Oliver Patrick Peter 
+		Philip Ralph Raymond Richard Robert Ronald Samuel Simon Solomon Stephen 
+		Thomas Timothy Victor Walter William Zachariah
+	}
+	female_common_first_names = {
+		Abigail Agatha Agnes Alice Amelia Amy Angela Ann Anna Augusta 
+		Beatrice Bertha Caroline Catherine Cecilia Charlotte Clara Constance Daisy Deborah 
+		Doris Dorothea Edith Edna Eleanor Elizabeth Ellen Emily Emma Esther 
+		Evelyn Florence Frances Georgeanna Gertrude Gladys Grace Hannah Harriet Helen 
+		Ida Inez Irene Isabel Jane Janet Jean Josephine Julia Katherine 
+		Laura Lillian Louisa Lucy Mabel Margaret Martha Mary Maud May 
+		Mildred Millicent Miriam Nancy Nellie Nora Olive Patricia Rachel Rebecca 
+		Rose Ruth Sarah Sophia Susan Theresa Victoria Violet Winifred
+	}
+	common_last_names = {
+		Archbold Barker Bent Bernard Bryan Bush Christopher Corpus Dawkins Duffis 
+		Duncan Forbes Francis G_reen Hawkins Henry Howard Huffington James Joseph 
+		Livingston Manuel May Mc_Lean Mitchell Newball O_Neill Palmer Pusey 
+		Robinson Ross Sa_ms Smith Stephens Taylor Thomas Thompson Walters 
+		Webster Whi_te Williams Wright
+	}
+	ethnicities = {
+		1 = african_american
+	}
+	graphics = african
+}
+
+shipibo = {
+	color = rgb{ 110 84 54 }
+	religion = animist
+	heritage = heritage_indigenous
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Alonso Alvaro Amadeo Amando Anastasio Andres Angel AnI_bal Anselmo AntolI_n Antonino Antonio Apolinar ArcA_ngel Arcadio Arsenio Artemio Arturo AsdrU_bal Atilano Augusto Aureliano Aurelio Avencio Avelino AzarI_as Abel Abelardo Abilio Abundio Acacio Adalberto AdA_n Adelaido Adelardo Adelmo Adolfo Adolfo_MarI_a Adonai AdO_n Adrian Adriano Agapito Agapito_MarI_a AgatO_n Aguedo AgustI_n Alano Alberto Albino AlcibI_ades Alejandro Alejo Alejo_MarI_a Alexander Alexis Alfonso Alfredo AlI_pio Alipio
+	}
+	female_common_first_names = {
+		Antonia Aurora Amelia Abigail Adela Adelaida Adelaida_MarI_a Adelina Adelina_MarI_a Adelmira Adolfina Adriana AG_ueda Agustina AlI_cia Alba Alberta Albertina Albina Alcira Alejandra Alejandra_MarI_a Alejandrina AlerI_a Alexandra Alfonsa Alfreda Alicia Alicia_MarI_a Alida Alma Altagracia Alva Amada Amalia Amalia_MarI_a Amanda Amara Amarante Amaranta Amparo Amparo_MarI_a Ana Ana_BelE_n Ana_Carina Ana_Carolina Ana_Cecilia Ana_Cristina Ana_Dolores Ana_Elena Ana_GabrI_ela Ana_Isabel Ana_LucI_a Ana_Luisa Ana_MarI_a Ana_Patricia Ana_Paula Ana_Rosa Ana_SofI_a Anabel Anabela Anastacia AndrE_a Andrea Angela Angela_MarI_a Angelica AngE_lica Angelina Angeles Angustias Ani Ania Anita Anna Annabella Anselma Antonia_MarI_a Antonina Araceli Aracelis Arantxa Arantzazu Arcangelina Ariadna Ariana Ariane Arleen Arlene AscensiO_n AsunciO_n AsunciO_n_MarI_a Atanasia Aurelia Aurelia_MarI_a Aurora_MarI_a Auxiliadora Azucena
+	}
+	common_last_names = {
+		Arias AllyO_n Angulo Albizuri Aliaga Bacigalupo Boza Bedoya Canevaro Castilla Castillo de_Candamo Cuba Cardenas_2 Correa CA_ceres Chacaltana Calderon Dasso Denegri Echenique Eguiguren Escudero Fiestas Flecha Filiberto Forero Grau Godoy Gutierrez Iraola Labarthe Lavalle Llerena Morales Marcerano Murguira Mathey Mares Malpartida Olaechea OrE_ Pardo Penaranda Porras PinzA_s Ruiz Rada_y_Gamio Saavedra Seminario Tovar Toda Tejeda Torrico Valega Valdivieso Valdez Vera del_Valle Vilchez Yrigoyen_DI_ez-Canseco
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = south_american
+}
+
+aguaruna = {
+	color = rgb{ 153 103 44 }
+	religion = animist
+	heritage = heritage_indigenous
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Alonso Alvaro Amadeo Amando Anastasio Andres Angel AnI_bal Anselmo AntolI_n Antonino Antonio Apolinar ArcA_ngel Arcadio Arsenio Artemio Arturo AsdrU_bal Atilano Augusto Aureliano Aurelio Avencio Avelino AzarI_as Abel Abelardo Abilio Abundio Acacio Adalberto AdA_n Adelaido Adelardo Adelmo Adolfo Adolfo_MarI_a Adonai AdO_n Adrian Adriano Agapito Agapito_MarI_a AgatO_n Aguedo AgustI_n Alano Alberto Albino AlcibI_ades Alejandro Alejo Alejo_MarI_a Alexander Alexis Alfonso Alfredo AlI_pio Alipio
+	}
+	female_common_first_names = {
+		Antonia Aurora Amelia Abigail Adela Adelaida Adelaida_MarI_a Adelina Adelina_MarI_a Adelmira Adolfina Adriana AG_ueda Agustina AlI_cia Alba Alberta Albertina Albina Alcira Alejandra Alejandra_MarI_a Alejandrina AlerI_a Alexandra Alfonsa Alfreda Alicia Alicia_MarI_a Alida Alma Altagracia Alva Amada Amalia Amalia_MarI_a Amanda Amara Amarante Amaranta Amparo Amparo_MarI_a Ana Ana_BelE_n Ana_Carina Ana_Carolina Ana_Cecilia Ana_Cristina Ana_Dolores Ana_Elena Ana_GabrI_ela Ana_Isabel Ana_LucI_a Ana_Luisa Ana_MarI_a Ana_Patricia Ana_Paula Ana_Rosa Ana_SofI_a Anabel Anabela Anastacia AndrE_a Andrea Angela Angela_MarI_a Angelica AngE_lica Angelina Angeles Angustias Ani Ania Anita Anna Annabella Anselma Antonia_MarI_a Antonina Araceli Aracelis Arantxa Arantzazu Arcangelina Ariadna Ariana Ariane Arleen Arlene AscensiO_n AsunciO_n AsunciO_n_MarI_a Atanasia Aurelia Aurelia_MarI_a Aurora_MarI_a Auxiliadora Azucena
+	}
+	common_last_names = {
+		Arias AllyO_n Angulo Albizuri Aliaga Bacigalupo Boza Bedoya Canevaro Castilla Castillo de_Candamo Cuba Cardenas_2 Correa CA_ceres Chacaltana Calderon Dasso Denegri Echenique Eguiguren Escudero Fiestas Flecha Filiberto Forero Grau Godoy Gutierrez Iraola Labarthe Lavalle Llerena Morales Marcerano Murguira Mathey Mares Malpartida Olaechea OrE_ Pardo Penaranda Porras PinzA_s Ruiz Rada_y_Gamio Saavedra Seminario Tovar Toda Tejeda Torrico Valega Valdivieso Valdez Vera del_Valle Vilchez Yrigoyen_DI_ez-Canseco
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = south_american
+}
+
+chiquitano = {
+	color = rgb{ 142 98 62 }
+	religion = catholic
+	heritage = heritage_indigenous
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Alonso Alvaro Amadeo Amando Anastasio Andres Angel AnI_bal Anselmo AntolI_n Antonino Antonio Apolinar ArcA_ngel Arcadio Arsenio Artemio Arturo AsdrU_bal Atilano Augusto Aureliano Aurelio Avencio Avelino AzarI_as Abel Abelardo Abilio Abundio Acacio Adalberto AdA_n Adelaido Adelardo Adelmo Adolfo Adolfo_MarI_a Adonai AdO_n Adrian Adriano Agapito Agapito_MarI_a AgatO_n Aguedo AgustI_n Alano Alberto Albino AlcibI_ades Alejandro Alejo Alejo_MarI_a Alexander Alexis Alfonso Alfredo AlI_pio Alipio
+	}
+	female_common_first_names = {
+		Antonia Aurora Amelia Abigail Adela Adelaida Adelaida_MarI_a Adelina Adelina_MarI_a Adelmira Adolfina Adriana AG_ueda Agustina AlI_cia Alba Alberta Albertina Albina Alcira Alejandra Alejandra_MarI_a Alejandrina AlerI_a Alexandra Alfonsa Alfreda Alicia Alicia_MarI_a Alida Alma Altagracia Alva Amada Amalia Amalia_MarI_a Amanda Amara Amarante Amaranta Amparo Amparo_MarI_a Ana Ana_BelE_n Ana_Carina Ana_Carolina Ana_Cecilia Ana_Cristina Ana_Dolores Ana_Elena Ana_GabrI_ela Ana_Isabel Ana_LucI_a Ana_Luisa Ana_MarI_a Ana_Patricia Ana_Paula Ana_Rosa Ana_SofI_a Anabel Anabela Anastacia AndrE_a Andrea Angela Angela_MarI_a Angelica AngE_lica Angelina Angeles Angustias Ani Ania Anita Anna Annabella Anselma Antonia_MarI_a Antonina Araceli Aracelis Arantxa Arantzazu Arcangelina Ariadna Ariana Ariane Arleen Arlene AscensiO_n AsunciO_n AsunciO_n_MarI_a Atanasia Aurelia Aurelia_MarI_a Aurora_MarI_a Auxiliadora Azucena
+	}
+	common_last_names = {
+		Arias AllyO_n Angulo Albizuri Aliaga Bacigalupo Boza Bedoya Canevaro Castilla Castillo de_Candamo Cuba Cardenas_2 Correa CA_ceres Chacaltana Calderon Dasso Denegri Echenique Eguiguren Escudero Fiestas Flecha Filiberto Forero Grau Godoy Gutierrez Iraola Labarthe Lavalle Llerena Morales Marcerano Murguira Mathey Mares Malpartida Olaechea OrE_ Pardo Penaranda Porras PinzA_s Ruiz Rada_y_Gamio Saavedra Seminario Tovar Toda Tejeda Torrico Valega Valdivieso Valdez Vera del_Valle Vilchez Yrigoyen_DI_ez-Canseco
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = south_american
+}
+
+moxos = {
+	color = rgb{ 156 122 84 }
+	religion = catholic
+	heritage = heritage_indigenous
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Alonso Alvaro Amadeo Amando Anastasio Andres Angel AnI_bal Anselmo AntolI_n Antonino Antonio Apolinar ArcA_ngel Arcadio Arsenio Artemio Arturo AsdrU_bal Atilano Augusto Aureliano Aurelio Avencio Avelino AzarI_as Abel Abelardo Abilio Abundio Acacio Adalberto AdA_n Adelaido Adelardo Adelmo Adolfo Adolfo_MarI_a Adonai AdO_n Adrian Adriano Agapito Agapito_MarI_a AgatO_n Aguedo AgustI_n Alano Alberto Albino AlcibI_ades Alejandro Alejo Alejo_MarI_a Alexander Alexis Alfonso Alfredo AlI_pio Alipio
+	}
+	female_common_first_names = {
+		Antonia Aurora Amelia Abigail Adela Adelaida Adelaida_MarI_a Adelina Adelina_MarI_a Adelmira Adolfina Adriana AG_ueda Agustina AlI_cia Alba Alberta Albertina Albina Alcira Alejandra Alejandra_MarI_a Alejandrina AlerI_a Alexandra Alfonsa Alfreda Alicia Alicia_MarI_a Alida Alma Altagracia Alva Amada Amalia Amalia_MarI_a Amanda Amara Amarante Amaranta Amparo Amparo_MarI_a Ana_BelE_n Ana_Carina Ana_Carolina Ana_Cecilia Ana_Cristina Ana_Dolores Ana_Elena Ana_GabrI_ela Ana_Isabel Ana_LucI_a Ana_Luisa Ana_MarI_a Ana_Patricia Ana_Paula Ana_Rosa Ana_SofI_a Anabel Anabela Anastacia AndrE_a Andrea Angela Angela_MarI_a Angelica AngE_lica Angelina Angeles Angustias Ani Ania Anita Anna Annabella Anselma Antonia_MarI_a Antonina Araceli Aracelis Arantxa Arantzazu Arcangelina Ariadna Ariana Ariane Arleen Arlene AscensiO_n AsunciO_n AsunciO_n_MarI_a Atanasia Aurelia Aurelia_MarI_a Aurora_MarI_a Auxiliadora Azucena
+	}
+	common_last_names = {
+		Arias AllyO_n Angulo Albizuri Aliaga Bacigalupo Boza Bedoya Canevaro Castilla Castillo de_Candamo Cuba Cardenas_2 Correa CA_ceres Chacaltana Calderon Dasso Denegri Echenique Eguiguren Escudero Fiestas Flecha Filiberto Forero Grau Godoy Gutierrez Iraola Labarthe Lavalle Llerena Morales Marcerano Murguira Mathey Mares Malpartida Olaechea OrE_ Pardo Penaranda Porras PinzA_s Ruiz Rada_y_Gamio Saavedra Seminario Tovar Toda Tejeda Torrico Valega Valdivieso Valdez Vera del_Valle Vilchez Yrigoyen_DI_ez-Canseco
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = south_american
+}
+
+toba = {
+	color = hsv{ 0.10 0.50 0.35 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_patagonian
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+wichi = {
+	color = hsv{ 0.12 0.42 0.38 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_patagonian
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+lengua = {
+	color = hsv{ 0.14 0.40 0.42 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_patagonian
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+diaguita = {
+	color = hsv{ 0.16 0.32 0.55 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_chonan
+	traditions = { }
+
+	male_common_first_names = {
+		Agustin Antonio Aquiles Arturo Aucan Aurelio Bernardo Carlos 
+		Claudio Diego Facundo Fernando Francisco Felix Gerardo Gregorio 
+		Hugo Ignacio JosE_ Juan Luis Manuel Marcos Martin_2 Melchor 
+		Maximo Pedro Ramon Raul_2 Santiago VI_ctor
+	}
+	female_common_first_names = {
+		Emilia Janequeo Juana Maria Rosario Ximena
+	}
+	noble_last_names = {
+		Calfucura Colipi Conoepan Melin Namuncura Paillalef Quilapan
+	}
+	common_last_names = {
+		Aliwen Amuylifko Aukan Ayllapan Bravo Chiguay Cumin Curumilla 
+		Epulewfu Foyelkay Guaiquil Huichaman Ilwen Kayupi Kumlafken 
+		Kvlapi Levinanco Lincoman Marifil Melifilu Millakoyam Millapani 
+		Nahuel Paillacar Pillancar Quelin Remultray Unquen Waikimill 
+		Yankvleufu Nanku
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+mapuche = {
+	color = hsv{ 0.14 0.44 0.40 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_chonan
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_ Aucan
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo Conoepan
+		Epumer
+		Foyelkay
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke Melin
+		Namuncura Nahuel
+		Pillan Panguilef PincE_n
+		Quilapan Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Aliwen Amuylifko Antimil Antinao Aukan Ayllapan
+		Chiguay Cumin Curamil Curanao Curumilla Cayuqueo Cayunao
+		Epulewfu
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Ilwen
+		Kayupi Kumlafken Kvlapi
+		Llanquileo Llanquinao Levio Lefian Levinanco Lincoman
+		Marifil Marileo Mariluan Melifilu Melinao Meliman Millakoyam Millaleo Millaman Millapani
+		Nahuel Nanku
+		Painemal Paillacar Paillalef Paillaman Purran Pillancar
+		Quelin Quintriqueo Quintreman Quilaqueo Quilaman
+		Remultray
+		Unquen
+		Waikimill Yankvleufu
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+tehuelche = {
+	color = hsv{ 0.11 0.47 0.33 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_patagonian
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+selk_nam = {
+	color = hsv{ 0.08 0.52 0.30 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_chonan
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+atacameno = {
+	color = hsv{ 0.07 0.42 0.58 }
+	religion = animist
+	heritage = heritage_andean
+	language = language_aymaran
+	traditions = { }
+
+	male_common_first_names = {
+		Agustin Alejandro Antauro Antonio Basilio Carlos Daniel David Diego Eduardo 
+		Enrique Eugenio_2 Evo Facundo Felipe Francisco Gregorio Gustavo Hilario Hugo 
+		Inca Isaac JosE_ Juan Juan_Jose Julio Lorenzo Manuel Marcos Mariano Martin_2 
+		Maximo Melchor Nicolas_2 Osvaldo Ramon RenE_ Roberto Santiago Simon_2 Tupac 
+		Ulises Vicente VI_ctor Victor_Hugo
+	}
+	female_common_first_names = {
+		Adela Angelica Bartolina Blanca Carola Casimira Celsa Claudia Eliza Emilia 
+		Ermelina Felicita Gregoria Hercilia Janequeo Juana Lindaura Luzmila Maria 
+		Maxima Mercedes Micael Modesta Nilda Rosario Sara Savina Silvia Ubalda 
+		Veronica Ximena
+	}
+	noble_last_names = {
+		Apaza Collahuazo Cusicanqui Duchicela Katari Poma Quispe Santa_Cruz Sisa Vargas
+	}
+	common_last_names = {
+		Arguedas Ayme Barrientos Cajahuanca Calisaya Canchata Cardenas Castilla 
+		Chambi Chihuan Chino Choquehuanca Condori Corahua Cusurichi Espejo 
+		Frisancho Gamarra Guaman Guayasamin Gutierrez Heredia Hoffmann Huachua 
+		Huallpa Humala Iturri Larico Lazarte Luduena Machaca Mamani Melgarejo 
+		Morales Noguera Palacios Paredes Patino Penaranda Puma Quilca Quispe 
+		Rivera Rodriguez Roncaglia Sisa Sosa Sumac Tamayo Taquiri Toledo 
+		Torres Vargas Wallparrimachi Yllanes Yucra
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+huilliche = {
+	color = hsv{ 0.15 0.48 0.36 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_chonan
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_ Aucan
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo Conoepan
+		Epumer
+		Foyelkay
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke Melin
+		Namuncura Nahuel
+		Pillan Panguilef PincE_n
+		Quilapan Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Aliwen Amuylifko Antimil Antinao Aukan Ayllapan
+		Chiguay Cumin Curamil Curanao Curumilla Cayuqueo Cayunao
+		Epulewfu
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Ilwen
+		Kayupi Kumlafken Kvlapi
+		Llanquileo Llanquinao Levio Lefian Levinanco Lincoman
+		Marifil Marileo Mariluan Melifilu Melinao Meliman Millakoyam Millaleo Millaman Millapani
+		Nahuel Nanku
+		Painemal Paillacar Paillalef Paillaman Purran Pillancar
+		Quelin Quintriqueo Quintreman Quilaqueo Quilaman
+		Remultray
+		Unquen
+		Waikimill Yankvleufu
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+yaghan = {
+	color = hsv{ 0.05 0.55 0.28 }
+	religion = animist
+	heritage = heritage_patagonian
+	language = language_chonan
+	traditions = { }
+
+	male_common_first_names = {
+		AimE_ Alonko AntU_
+		CalfucurA_ Catriel Catru_ CafulcurA_ Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		Mariano_Rosas Mañke
+		Nahuel
+		Pillan Panguilef PincE_n
+		Quintriqueo
+		RenE_
+		Sayhueque Shaihueque
+		Tehuelche
+		Yancamil
+	}
+	female_common_first_names = {
+		Ailin AntU_
+		Janekeo
+		KalfU_
+		MaitE_ Malen Millaray
+		Nahiara Nahuel
+		Rayen
+		Sayen
+	}
+	noble_last_names = {
+		CalfucurA_ Catriel Coliqueo
+		Epumer
+		Incayal
+		Llanquetruz
+		PincE_n
+		Sayhueque
+		Yancamil
+	}
+	common_last_names = {
+		Antimil Antinao Curamil Curanao Cayuqueo Cayunao
+		Huenchual Huenchuman Huenuqueo Huenuñanco
+		Llanquileo Llanquinao Levio Lefian
+		Marileo Mariluan Melinao Meliman Millaleo Millaman
+		Painemal Paillalef Paillaman Purran
+		Quintriqueo Quintreman Quilaqueo Quilaman
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+ticuna = {
+	color = hsv{ 0.35 0.52 0.55 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+kaxinawa = {
+	color = hsv{ 0.42 0.60 0.52 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+terena = {
+	color = hsv{ 0.36 0.48 0.52 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+bororo = {
+	color = hsv{ 0.39 0.54 0.48 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+kaingang = {
+	color = hsv{ 0.33 0.62 0.45 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+gaucho = {
+	color = hsv{ 0.04 0.55 0.45 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_hispanophone
+
+	obsessions = {
+		meat
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Agustin Antonio Atanasio Baltasar Bartolome Bernardino Bernardo 
+		Carlos Cecilio Cirilo Claudio Clemente Candido_2 Domingo 
+		Emiliano Esteban Eugenio_2 Evaristo Facundo Faustino Feliciano 
+		Francisco Fructuoso Felix Gabriel Gaspar Guillermo Hipolito 
+		Ignacio JosE_ Juan_Jose Juan_Manuel Juan_Ramon Julio Justo 
+		Lorenzo Luis Manuel Marcial Miguel Maximo Nicolas_2 Patricio 
+		Pedro Prudencio Ramon Roberto Roque Salvador Santiago Torcuato 
+		Venancio
+	}
+	female_common_first_names = {
+		Agustina Ana Bernardina Catalina Constancia Carmen Dolores 
+		Encarnacion Eva Isidora Isabel Juana Manuela Maria Martina 
+		Magdalena Petrona Robustiana Ramona Sara Tomasa
+	}
+	noble_last_names = {
+		de_Alvear de_A_lzaga de_AzcuE_naga de_Basavilbaso Cordero 
+		de_Castro_de_Herrero CorvalA_n Esquivel Ferrerari_de_OlazA_bal 
+		de_Goyeneche de_Ibarrola de_Lamadrid de_Lezica de_LagraN_a 
+		Molina_de_Balaguer de_OtA_lora de_Orma de_Pueyrredon de_la_Plaza 
+		Prats_de_Huisi de_la_Quintana de_la_Quintanilla Rodriguez_de_Francia 
+		de_Rosas Rivadavia del_Ribero de_Santa_Coloma de_la_Torre 
+		de_Urquiza de_Vedoya Warnes
+	}
+	common_last_names = {
+		Aguirre Avellaneda Albizuri Balcarce Bareiro Berro Brown Baez 
+		Bramajo Caballero CorvalA_n Cruz Con
+	}
+
+	ethnicities = {
+		5 = south_american
+		1 = native_american
+	}
+	graphics = european
+}
+
+kayapo = {
+	color = hsv{ 0.31 0.65 0.42 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+mineiro = {
+	color = hsv{ 0.60 0.52 0.55 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_lusophone
+
+	obsessions = {
+		coffee
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Afonso Ademar Agripino Agostinho Amador Antonio_3 AmE_rico Artur 
+		Augusto Aurelio_2 Bento Bernardo Bartolomeu Balthazar Benjamin 
+		Candido Carlos Celso Claudio Clemente Custodio Delfim Deodoro 
+		Diogo Diogo_AntO_nio Delfino Eduardo EmI_dio Emilio_2 Epaminondas 
+		Epitacio Ernesto Estevao EufrA_sio Federico Fernando Filipe 
+		FlamI_nio Floriano Francisco Francisco_Xavier Francisco_de_Paula 
+		Fabio_2 Gaspar Gastao Geraldo Getulio Gabriel Henrique Hermes 
+		Humberto Hipolito Ildefonso Inacio Isaias JesuI_no Joaquim JosE_ 
+		Jaime JoA_o Juscelino Julio_2 Jose_Manuel Jacinto JoA_o_ChrisO_stomo 
+		Luis_2 Manuel Mariano Marcelino Martim Marco_Antonio_2 Miguel 
+		Mario_2 Nereu Nicolau Nilo OrI_genes Paulo Pedro Paulino Quintino 
+		Rodrigo Rafael Raimundo Sebastiao Silviano Tancredo Teodoro Tobias 
+		TristA_o Urbano Vicente Vitoriano Venceslau Vital Xavier
+	}
+	female_common_first_names = {
+		Adelia Amalia_2 Ana Ana_Maria Beatriz BA_rbara Carmen Catharina 
+		Carlota CA_ndida Cristina Domitila Edite Eufrosina Emilia Felizarda 
+		Frederica Francisca Gertrudes Gabriella Henriqueta Herculana Imelda 
+		Isabel Joaquina Josefina Julia Leonor Maria Mariana Narcisa Rafaela 
+		Teresa Veridiana Violanta
+	}
+	noble_last_names = {
+		Boaventura de_Beaurepaire-Rohan de_Braganca de_Carvalho de_Lima_e_Silva 
+		da_Camara da_Costa da_Fonseca de_Aguiar de_Barros de_Itapevi de_Melo 
+		de_Noronha de_Oliveira de_Orleans de_Souza_Neto de_Suruf de_Cast
+	}
+	common_last_names = {
+		Alves de_Almeida_Leme de_Aguiar Aires Alves_dos_Santos do_Amaral_Gurgel 
+		Ayres_de_Aguirra Alvares de_Almeida_Machado de_AssumpC_A_o Brasiliense 
+		de_Barros Chaves_de_Alvarenga da_Costa_Carvalho da_Costa_e_Almeida 
+		da_Cunha_
+	}
+
+	ethnicities = {
+		5 = south_american
+		1 = native_american
+	}
+	graphics = european
+}
+
+fluminense = {
+	color = hsv{ 0.54 0.58 0.45 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_lusophone
+
+	obsessions = {
+		coffee
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Afonso Antonio_3 Artur Augusto Aurelio_2 Benjamin Carlos Celso 
+		Custodio Candido Delfim Deodoro Eduardo Emilio_2 Epitacio Ernesto 
+		Federico Fernando Filipe Floriano Francisco_Xavier Francisco_de_Paula 
+		Fabio_2 Gaspar Gastao Getulio Henrique Hermes Humberto Isaias 
+		JesuI_no Joaquim JosE_ JoA_o Juscelino Julio_2 Luis_2 Manuel 
+		Marco_Antonio_2 Miguel Mario_2 Nereu Nilo Paulo Pedro Prudente 
+		Silviano Tancredo Urbano Venceslau Vital
+	}
+	female_common_first_names = {
+		Adelia Amalia_2 Beatriz Carmen Cristina Domitila Emilia Francisca 
+		Isabel Josefina Julia Maria Mariana Narcisa Teresa Veridiana Violanta
+	}
+	noble_last_names = {
+		Boaventura de_Beaurepaire-Rohan de_Braganca de_Carvalho de_Lima_e_Silva 
+		da_Camara da_Costa da_Fonseca de_Aguiar de_Barros de_Itapevi de_Melo 
+		de_Noronha de_Oliveira de_Orleans de_Souza_Neto de_Suruf de_Castro 
+		de_Alcantara da_Silva_Prado
+	}
+	common_last_names = {
+		Barreto Bernardes Bittencourt Brandao Bras Cabral_da_Silva Caldwell 
+		Constant Costa Dutra Fragoso Frontin Galvao Jordao_2 Labatut Lopes 
+		Maciel Mallet Marques Marques_de_Sousa Maurity Moreira Osorio_2 
+		Peixoto Pena Pessoa Pinto Rondon Saldanha_da_Gama Santos Soares 
+		Tavares Vargas Wandenkolk
+	}
+
+	ethnicities = {
+		1 = south_american
+	}
+	graphics = brazilian
+}
+
+baiano = {
+	color = hsv{ 0.45 0.55 0.50 }
+	religion = catholic
+	heritage = heritage_latin_american_settler
+	language = language_lusophone
+
+	obsessions = {
+		wine
+	}
+
+	traditions = { }
+	male_common_first_names = {
+		Antero Agostinho Alexandre Antonio_3 AmE_rico Abelardo Bernardo 
+		Cleto Caio Caetano Claudio ClO_vis Domingos Ernesto Estevao 
+		Epaminondas EmI_dio Euclides Felipe Feliciano Francisco FebrO_nio 
+		Fausto Henrique Hermes JoA_o Joaquim JosE_ Justiniano Julio_2 
+		Juvenal Luis_2 LI_vio Manuel Miguel OtA_vio OtacI_lio Pedro 
+		Paulo Quintino Roberto Rogaciano Raimundo Sebastiao TristA_o 
+		Vitorino
+	}
+	female_common_first_names = {
+		Ana Amalia_2 AdI_lia Edite EmI_lia Francisca Henriqueta Isabel 
+		Imelda Maria OtI_lia Raimunda Teresa
+	}
+	common_last_names = {
+		AraU_jo de_AragA_o de_Abreu_Albano Barreto BenI_cio Bezerra 
+		Barroso BevilA_qua BulcA_o Carneiro_Monteiro da_Cunha Carmo 
+		de_Castro_Paiva Carvalho Carleial de_Castro DI_dimo Dias_de_Castro 
+		Furtado HorA_cio Galeno Linhares Leite Maciel de_Morais Macambira 
+		Mendes Martins MourA_o MaranhA_o de_Oliveira_Paiva Pinto Sales 
+		da_Silva_Prado de_Sampaio Soares Teixeira Vie
+	}
+
+	ethnicities = {
+		5 = south_american
+		1 = native_american
+	}
+	graphics = european
+}
+
+pataxo = {
+	color = hsv{ 0.40 0.60 0.45 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+xavante = {
+	color = hsv{ 0.28 0.68 0.44 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}
+
+fulnio = {
+	color = hsv{ 0.25 0.58 0.48 }
+	religion = animist
+	heritage = heritage_amazonian
+	language = language_amazonian
+	traditions = { }
+
+	male_common_first_names = {
+		Anibal Augusto Bento Bernardo CE_sar Daniel David Donato Duarte 
+		Ernesto Estevao_2 Fernando Francisco Gabriel Graciano Hugo JoA_o 
+		Julio Kananoe Leopoldo Lucas Miguel Nuno Paulinho Raoni Rafael_2 
+		Roberto Sebastiao Sergio Simao Vasco Zeferino Oscar_2
+	}
+	female_common_first_names = {
+		Catarina Clara Cristina Maria Teresa
+	}
+	noble_last_names = {
+		Aikana Amahuaca Apetina Baniwa Bororo Canela Guaycuru Hupda 
+		Jecupe Metuktire Minuane Nambikwara Paiakan Parintintin Umutina 
+		Wayana Yanomami
+	}
+	common_last_names = {
+		Arawak Arawa Bororo Garifuna Guayana Ge Jeiko Kaingang Kalinago 
+		Kamakan Karaja Kayapo Matses Maxakali Puri Timbira Xavante 
+		Xerente Xokieng Yanomamo
+	}
+
+	ethnicities = {
+		1 = native_american
+	}
+	graphics = decentralised_americas
+}

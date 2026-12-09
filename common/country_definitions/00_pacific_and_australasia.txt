@@ -1,0 +1,45 @@
+﻿APP = {
+	#Australian Papua
+	color = { 140 180 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		australian
+	}
+}
+
+APG = {
+	#Australian New Guinea
+	color = { 120 160 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		australian
+	}
+}
+
+COA = {
+	#Commonwealth of Australia
+	color = { 100 130 180 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_NEW_SOUTH_WALES
+	
+	cultures = {
+		australian
+	}
+}
+
+DNZ = {
+	#Dominion of New Zealand
+	color = { 80 110 170 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		aborigine
+	}
+}

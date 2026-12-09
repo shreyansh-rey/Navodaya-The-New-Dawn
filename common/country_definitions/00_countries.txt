@@ -1,0 +1,1820 @@
+﻿ROI = {
+	# Republic of India
+	color = { 255 99 0 }
+	country_type = recognized
+	tier = hegemony
+	
+	cultures = { 
+		hindustani, bengali, marathi, tamil, telegu, gujarati, kannada, malayalam, oriya, panjabi, bihari, 
+	}
+	
+	capital = STATE_DELHI
+}
+
+IRP = {
+	#Islamic Republic of Pakistan
+	color = { 35 146 32 }
+	country_type = recognized
+	tier = hegemony
+	
+	cultures = {
+		panjabi
+	}
+	
+	capital = STATE_SINDH
+}
+
+NCT = {
+	#Chitral
+	color = { 89 175 250 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		chitrali
+		pathan
+	}
+	
+	capital = STATE_PASHTUNISTAN
+}
+
+NST = {
+	#swat
+	color = { 25 180 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		pathan
+	}
+	
+	capital = STATE_PASHTUNISTAN
+}
+
+JNK = {
+	#Jammu and Kashmir State
+	color = { 255 161 0 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		panjabi
+		dogra
+		kashmiri
+		dardic #gilgit
+		tibetan #ladakhi
+	}
+	
+	capital = STATE_KASHMIRVALLEY
+}
+
+BMK = {
+	#Makran
+	color = { 140 255 215 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+BKN = {
+	#Kharan
+	color = { 162 220 200 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+BLB = {
+	#Las Bela
+	color = { 196 164 132 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+		sindi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+BSW = {
+	#Sarawan
+	color = { 128 72 36 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+BKC = {
+	#Kachhi
+	color = { 210 180 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+BKL = {
+	#Kalat
+	color = { 90 46 20 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		baluchi
+	}
+	
+	capital = STATE_BALUCHISTAN
+}
+
+SKP = {
+	#Khairpur
+	color = { 72 140 96 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		sindi
+		rajput
+	}
+	
+	capital = STATE_SINDH
+}
+
+PBA = {
+	#Bahawalpur
+	color = { 170 140 60 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		panjabi
+	}
+	
+	capital = STATE_PUNJAB
+}
+
+PTG = {
+	#Tehri Garhwal
+	color = { 120 170 210 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		pahari
+		panjabi
+	}
+	
+	capital = STATE_HIMACHAL
+}
+
+PPS = {
+	#patiala
+	color = { 200 80 60 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		pahari
+		panjabi
+		hindustani
+	}
+	
+	capital = STATE_HILL_PUNJAB
+}
+
+BCB = {
+	#Cooch Behar
+	color = { 170 120 200 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		nepali
+		rajbongshi
+		bengali
+	}
+	
+	capital = STATE_JALPAIGURI
+}
+
+ITP = {
+	#Tripura
+	color = { 255 120 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bengali
+		rajbongshi
+		tipra
+	}
+	
+	capital = STATE_TRIPURA
+}
+
+IMP = {
+	#Manipur
+	color = { 100 200 160 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		manipuri
+		kuki
+	}
+	
+	capital = STATE_MANIPUR
+}
+
+ISK = {
+	#sikkim
+	color = { 140 190 255 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		nepali
+	}
+	
+	capital = STATE_SIKKIM
+}
+
+BDG = {
+	#Bhutan
+	color = { 255 205 0 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		drukpa
+	}
+}
+
+VRN = {
+	#Varanasi
+	color = { 255 140 0 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bhojpuri
+		hindustani
+	}
+}
+
+RMP = {
+	#Rampur
+	color = { 90 140 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		hindustani
+	}
+}
+
+JND = {
+	#Jind
+	color = { 210 110 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		braj
+	}
+}
+
+RBK = {
+	#Bikaner
+	color = { 240 200 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marwari
+	}
+}
+
+RJS = {
+	#Jaisalmer
+	color = { 220 180 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marwari
+	}
+}
+
+RUD = {
+	#Mewar
+	color = { 180 60 60 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		mewari
+	}
+}
+
+RJD = {
+	#Jodhpur
+	color = { 70 130 180 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marwari
+	}
+}
+
+RAL = {
+	#Alwar
+	color = { 200 150 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		mewati
+	}
+}
+
+RJA = {
+	#Jaipur
+	color = { 255 105 97 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		dhundhari
+	}
+}
+
+RKT = {
+	#Kota
+	color = { 100 160 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		harauti
+	}
+}
+
+RBT = {
+	#Bharatpur
+	color = { 170 190 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		braj
+	}
+}
+
+CBS = {
+	#Bastar
+	color = { 60 120 80 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gondi
+	}
+}
+
+CGW = {
+	#Gwalior
+	color = { 160 120 180 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marathi
+	}
+}
+
+CBN = {
+	#Bundelkhand
+	color = { 190 140 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bundeli
+	}
+}
+
+CBG = {
+	#Bagelkhand
+	color = { 140 100 160 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bageli
+	}
+}
+
+CSR = {
+	#Surguja
+	color = { 80 140 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gondi
+	}
+}
+
+CBO = {
+	#Bhopal
+	color = { 100 150 130 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marathi
+		pashtun
+	}
+}
+
+CIN = {
+	#Indore
+	color = { 170 110 140 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marathi
+	}
+}
+
+OJP = {
+	#Jeypore
+	color = { 120 170 200 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		oriya
+	}
+}
+
+OMB = {
+	#Mayurbhanj
+	color = { 140 190 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		oriya
+	}
+}
+
+OPG = {
+	#Patna Garh
+	color = { 200 140 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		sambalpuriya
+	}
+}
+
+ONP = {
+	#Narsinghpur
+	color = { 160 120 70 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		sambalpuriya
+	}
+}
+
+GBD = {
+	#Baroda
+	color = { 180 80 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marathi
+	}
+}
+
+GKT = {
+	#Kutch
+	color = { 210 190 140 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		kutchi
+	}
+}
+
+GBH = {
+	#Bhavnagar
+	color = { 230 150 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+GNW = {
+	#Nawanagar
+	color = { 240 180 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+GJN = {
+	#Junagarh
+	color = { 100 160 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+GID = {
+	#Idar
+	color = { 200 140 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+GPL = {
+	#Palanpur
+	color = { 170 160 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+GDH = {
+	#Dharampur
+	color = { 120 180 140 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		gujarati
+	}
+}
+
+BKP = {
+	#Kolhapur
+	color = { 160 70 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		marathi
+	}
+}
+
+KTV = {
+	#Travancore
+	color = { 60 160 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malayalam
+	}
+}
+
+KMS = {
+	#Mysore
+	color = { 120 100 180 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		kannada
+	}
+}
+
+TPD = {
+	#Pudukottai
+	color = { 200 110 80 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		tamil
+	}
+}
+
+KCC = {
+	#Cochin
+	color = { 100 190 150 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malayalam
+	}
+}
+
+NZH = {
+	#Hyderabad
+	color = { 110 130 150 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		deccani
+	}
+}
+
+ICY = {
+	#Ceylon
+	color = { 200 80 60 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		sinhala
+	}
+}
+
+INP = {
+	#Nepal
+	color = { 170 60 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		nepali
+	}
+}
+
+IRN = {
+	#Iran
+	color = { 100 90 130 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		persian
+	}
+}
+
+PRT = {
+	#Portugal
+	color = { 0 120 90 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_ESTREMADURA
+	
+	cultures = {
+		portuguese
+	}
+}
+
+FRN = {
+	#France
+	color = { 60 90 180 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_ILE_DE_FRANCE
+	
+	cultures = {
+		french
+	}
+}
+
+MYN = {
+	#Myanmar
+	color = { 180 140 60 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		burmese
+	}
+}
+
+MSS = {
+	#Shan
+	color = { 120 160 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		burmese
+	}
+}
+
+THA = {
+	#Thailand
+	color = { 200 60 80 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		thai
+	}
+}
+
+AFG = {
+	#Afghanistan
+	color = { 120 100 80 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		pashtun
+	}
+}
+
+ROT = {
+	#Turkey
+	color = { 180 60 60 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		turkish
+	}
+}
+
+KSA = {
+	#Saudi
+	color = { 80 140 70 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		mashriqi
+	}
+	
+	capital = STATE_NEJD
+}
+
+AOJ = {
+	#Allied Occupied Japan
+	color = { 200 200 200 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		japanese
+	}
+}
+
+SKR = {
+	#South Korea
+	color = { 120 160 220 }
+	country_type = recognized
+	tier = principality
+	
+	cultures = {
+		korean
+	}
+}
+
+NKR = {
+	#North Korea
+	color = { 180 50 70 }
+	country_type = recognized
+	tier = principality
+	
+	cultures = {
+		korean
+	}
+}
+
+FIL = {
+	#Phillippines
+	color = { 100 140 200 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		filipino_mestizo
+	}
+}
+
+UKN = {
+	#United Kingdom
+	color = { 70 80 130 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_HOME_COUNTIES
+	
+	cultures = {
+		british
+	}
+}
+
+YMN = {
+	#Mutawakkilite Kingdom of Yemen
+	color = { 140 100 70 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		yemenite
+	}
+}
+
+HKI = {
+	#Iraq
+	color = { 120 130 90 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		mashriqi
+	}
+	
+	capital = STATE_BAGHDAD
+}
+
+KWT = {
+	#Kuwait
+	color = { 100 140 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		mashriqi
+	}
+}
+
+QAT = { 
+	# Qatar
+	color = { 150 60 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bedouin
+	}
+}
+
+BHR = {
+	#Bahrain
+	color = { 200 90 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bedouin
+	}
+}
+
+MUS = {
+	#Muscat
+	color = { 190 110 90 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bedouin
+	}
+	
+	capital = STATE_OMAN
+}
+
+OMN = {
+	#Oman
+	color = { 150 100 70 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bedouin
+	}
+	
+	capital = STATE_OMAN
+}
+
+SUN = {
+	#Soviet Union
+	color = { 170 30 50 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_MOSCOW
+	
+	cultures = {
+		russian
+	}
+}
+
+CMN = {
+	#Mongolia
+	color = { 120 70 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		mongol
+	}
+}
+
+SRI = {
+	#Syria
+	color = { 150 120 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		assyrian
+	}
+	
+	capital = STATE_SYRIA
+}
+
+LBN = {
+	#Lebanon
+	color = { 120 160 110 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		assyrian
+	}
+}
+
+INS = {
+	#Indonesia
+	color = { 200 70 70 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		javan
+	}
+}
+
+NEI = {
+	#Dutch East Indies
+	color = { 230 150 120 }
+	country_type = recognized
+	tier = kingdom
+	
+	cultures = {
+		dutch
+	}
+}
+
+MLS = {
+	#Malaysia
+	color = { 90 130 100 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		malay
+	}
+}
+
+VMN = {
+	#Viet Minh
+	color = { 180 40 40 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		vietnamese
+	}
+}
+
+ANM = {
+	#Annam
+	color = { 190 60 60 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		vietnamese
+	}
+}
+
+CMD = {
+	#Cambodia
+	color = { 170 120 80 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		lao
+	}
+}
+
+LOS = {
+	#Laos
+	color = { 120 140 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		khmu
+	}
+}
+
+NTH = {
+	#Netherlands
+	color = { 200 90 90 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_HOLLAND
+	
+	cultures = {
+		dutch
+	}
+}
+
+YMH = {
+	#Mahra
+	color = { 140 90 80 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		mahri
+	}
+}
+
+KTH = {
+	#Kathiari
+	color = { 170 120 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		yemenite
+	}
+}
+
+BTS = {
+	#Trucial States
+	color = { 180 120 140 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		bedouin
+	}
+}
+
+KMT = {
+	#Kuomintang
+	color = { 70 100 180 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_NANJING
+	
+	cultures = {
+		han
+	}
+}
+
+CCP = {
+	#Communist China
+	color = { 180 40 40 }
+	country_type = unrecognized
+	tier = empire
+	
+	capital = STATE_BEIJING
+	
+	cultures = {
+		han
+	}
+}
+
+TBT = {
+	#Tibet
+	color = { 200 170 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		tibetan
+	}
+}
+
+XNJ = {
+	#East Turkestan
+	color = { 120 130 100 }
+	country_type = unrecognized
+	tier  = principality
+	
+	cultures = {
+		turkish
+	}
+}
+
+IRR = {
+	#Ireland
+	color = { 80 140 90 }
+	country_type = unrecognized
+	tier  = principality
+	
+	capital = STATE_LEINSTER
+	
+	cultures = {
+		irish
+	}
+}
+
+BLM = {
+	#Belgium
+	color = { 200 180 80 }
+	country_type = unrecognized
+	tier  = principality
+	
+	capital = STATE_FLANDERS
+	
+	cultures = {
+		flemish
+		wallonian
+	}
+}
+
+LXB = {
+	#Luxembourg
+	color = { 120 160 200 }
+	country_type = unrecognized
+	tier  = principality
+	
+	cultures = {
+		irish
+	}
+}
+
+ESP = {
+	#Spain
+	color = { 200 130 60 }
+	country_type = recognized
+	tier = kingdom
+	
+	capital = STATE_NEW_CASTILE
+	
+	cultures = {
+		spanish
+	}
+}
+
+FNL = {
+	#Finland
+	color = { 170 190 220 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	capital = STATE_UUSIMAA
+	
+	cultures = {
+		finnish
+	}
+}
+
+SWD = {
+	#Sweden
+	color = { 100 130 200 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	capital = STATE_SVEALAND
+	
+	cultures = {
+		swedish
+	}
+}
+
+NRW = {
+	#Noway
+	color = { 180 70 70 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	capital = STATE_EASTERN_NORWAY
+	
+	cultures = {
+		norwegian
+	}
+}
+
+DNM = {
+	#Denmark
+	color = { 170 60 70 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_ZEALAND
+	
+	cultures = {
+		danish
+	}
+}
+
+ICE = {
+	#Iceland
+	color = { 120 150 200 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		danish
+	}
+}
+
+GRL = {
+	#Greenland
+	color = { 200 220 230 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		danish
+	}
+}
+
+SWC = {
+	#Switzerland
+	color = { 200 60 60 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	capital = STATE_WEST_SWITZERLAND
+	
+	cultures = {
+		alemannic francoprovencal north_italian
+	}
+}
+
+GRC = {
+	#Greece
+	color = { 100 150 200 }
+	country_type = recognized
+	tier = kingdom
+	
+	capital = STATE_ATTICA
+	
+	cultures = {
+		greek
+	}
+}
+
+CGR = {
+	#Communist Greece
+	color = { 180 50 70 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	capital = STATE_MACEDONIA
+	
+	cultures = {
+		greek
+	}
+}
+
+SSN = {
+	#Yugoslavia
+	color = { 120 80 140 }
+	country_type = recognized
+	tier = kingdom
+	
+	capital = STATE_WESTERN_SERBIA
+	
+	cultures = {
+		serb
+	}
+}
+
+ITR = {
+	#Italy
+	color = { 120 170 110 }
+	country_type = recognized
+	tier = kingdom
+	
+	capital = STATE_LAZIO
+	
+	cultures = {
+		north_italian
+		south_italian
+	}
+}
+
+APR = { 
+	#Albania
+	color = { 150 60 70 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		albanian
+	}
+}
+
+BPR = { 
+	#Bulgaria
+	color = { 120 170 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_BULGARIA
+	
+	cultures = {
+		bulgarian
+	}
+}
+
+RPR = { 
+	#Romania
+	color = { 200 140 60 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_WALLACHIA
+	
+	cultures = {
+		romanian
+	}
+}
+
+HPR = { 
+	#Hungary
+	color = { 140 80 80 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_CENTRAL_HUNGARY
+	
+	cultures = {
+		hungarian
+	}
+}
+
+PPR = { 
+	#Poland
+	color = { 220 120 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_GREATER_POLAND
+	
+	cultures = {
+		polish
+	}
+}
+
+CSL = { 
+	#Czechoslovakia
+	color = { 100 140 180 }
+	country_type = unrecognized
+	tier = principality
+	
+	capital = STATE_BOHEMIA
+	
+	cultures = {
+		czech slovak
+	}
+}
+
+USM = {
+	#Uncle SAM
+	color = { 80 100 170 }
+	country_type = recognized
+	tier = empire
+	
+	capital = STATE_DISTRICT_OF_COLUMBIA
+	
+	cultures = {
+		dixie
+		yankee
+	}
+}
+
+DOC = {
+	#Canada
+	color = { 200 100 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		anglo_canadian
+	}
+}
+
+MXE = {
+	#Mexico
+	color = { 80 150 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		mexican
+	}
+}
+
+HKJ = {
+	#Jordan
+	color = { 100 130 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		bedouin
+	}
+	
+	capital = STATE_TRANSJORDAN
+}
+
+ROC = {
+	#Cuba
+	color = { 100 130 180 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+	
+	capital = STATE_WESTERN_CUBA
+}
+
+HTI = {
+	#Haiti
+	color = { 140 90 140 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+	
+	capital = STATE_HAITI
+}
+
+STD = {
+	#Santo Dominco
+	color = { 120 150 200 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+	
+	capital = STATE_SANTO_DOMINGO
+}
+
+ROV = {
+	#Venezuela
+	color = { 200 140 70 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+GTM = {
+	#Guatemala
+	color = { 120 160 120 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ESV = {
+	#El Salvador
+	color = { 100 140 180 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+HOS = {
+	#Honduras
+	color = { 90 150 170 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+NCG = {
+	#Nicaragua
+	color = { 110 170 150 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+CRA = {
+	#Costa Rica
+	color = { 140 180 120 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+PNA = {
+	#Panama
+	color = { 160 140 100 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+RAR = {
+	#Argentina
+	color = { 140 180 220 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ROB = {
+	#Bolivia
+	color = { 160 140 80 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+USB = {
+	#Brazil
+	color = { 90 150 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+RCH = {
+	#Chile
+	color = { 200 100 100 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+RCL = {
+	#Columbia
+	color = { 200 180 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ROE = {
+	#Ecuador
+	color = { 170 150 100 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+RPG = {
+	#Paraguay
+	color = { 150 170 120 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ROP = {
+	#Peru
+	color = { 180 110 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ORU = {
+	#Uruguay
+	color = { 180 110 90 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		caribeno
+	}
+}
+
+ZSI = {
+	#Israel
+	color = { 130 170 220 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		ashkenazi
+		sephardic
+	}
+}
+
+PLS = {
+	#Palestine
+	color = { 150 110 80 }
+	country_type = unrecognized
+	tier = kingdom
+	
+	cultures = {
+		arab
+	}
+}
+
+SLG = {
+	#Selangor
+	color = { 100 160 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+MPR = {
+	#Perak
+	color = { 120 170 130 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+NSM = {
+	#Negeri Sembilan
+	color = { 140 180 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+PHN = {
+	#Pehang
+	color = { 90 150 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+JHR = {
+	#Johor
+	color = { 110 140 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+KDH = {
+	#Kedah
+	color = { 130 160 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+KLN = {
+	#Kelantan
+	color = { 150 130 100 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+TGG = {
+	#Terengganu
+	color = { 100 170 140 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+PRL = {
+	#Perlis
+	color = { 160 180 120 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}
+
+SBR = {
+	#Brunei
+	color = { 140 170 110 }
+	country_type = unrecognized
+	tier = principality
+	
+	cultures = {
+		malay
+	}
+}

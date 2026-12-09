@@ -1,0 +1,240 @@
+﻿catholic = {
+	icon = "gfx/interface/icons/religion_icons/catholic.dds"
+	heritage = heritage_christian
+	color = { 0.8 0.55 0.2 }
+}
+
+protestant = {
+	icon = "gfx/interface/icons/religion_icons/protestant.dds"
+	heritage = heritage_christian
+	color = { 0.2 0.3 0.55 }
+}
+
+mormon = {
+	icon = "gfx/interface/icons/religion_icons/protestant.dds"
+	heritage = heritage_christian
+	color = { 0.2 0.35 0.78 }
+}
+
+orthodox = {
+	icon = "gfx/interface/icons/religion_icons/orthodox.dds"
+	heritage = heritage_christian
+	color = { 0.45 0.25 0.5 }
+}
+
+oriental_orthodox = {
+	icon = "gfx/interface/icons/religion_icons/coptic.dds"
+	heritage = heritage_christian
+	color = { 0.1 0.5 0.6 }
+}
+
+sunni = {
+	icon = "gfx/interface/icons/religion_icons/sunni.dds"
+	heritage = heritage_islamic
+	color = { 0.1 0.5 0.3 }
+
+	taboos = {
+		liquor wine
+	}
+}
+
+shiite = {
+	icon = "gfx/interface/icons/religion_icons/shiite.dds"
+	heritage = heritage_islamic
+	color = { 0.4 0.7 0.3 }
+
+	taboos = {
+		liquor wine
+	}
+}
+
+sufi = {
+	icon = "gfx/interface/icons/religion_icons/ibadi.dds"
+	heritage = heritage_islamic
+	color = hsv{ 0.298 0.498 0.310 }
+
+	taboos = {
+		liquor wine
+	}
+}
+
+alawite = {
+	icon = "gfx/interface/icons/religion_icons/ibadi.dds"
+	heritage = heritage_islamic
+	color = hsv{ 0.294 0.247 0.447 }
+	
+	taboos = {
+		liquor wine
+	}
+}
+
+ibadi = {
+	icon = "gfx/interface/icons/religion_icons/ibadi.dds"
+	heritage = heritage_islamic
+	color = { 0.25 0.6 0.1 }
+
+	taboos = {
+		liquor wine
+	}
+}
+
+jewish = {
+	icon = "gfx/interface/icons/religion_icons/jewish.dds"
+	heritage = heritage_jewish
+	color = { 0.55 0.85 0.98 }
+
+	taboos = {
+		groceries
+	}
+}
+
+druze = {
+	icon = "gfx/interface/icons/religion_icons/jewish.dds"
+	heritage = heritage_jewish
+	color = { 0.55 0.85 0.98 }
+
+	taboos = {
+		alcohol
+	}
+}
+
+mahayana = {
+	icon = "gfx/interface/icons/religion_icons/mahayana.dds"
+	heritage = heritage_dharmic
+	color = { 0.7 0.35 0.1 }
+}
+
+gelugpa = {
+	icon = "gfx/interface/icons/religion_icons/gelugpa.dds"
+	heritage = heritage_dharmic
+	color = { 0.1 0.4 0.9 }
+}
+
+theravada = {
+	icon = "gfx/interface/icons/religion_icons/theravada.dds"
+	heritage = heritage_dharmic
+	color = { 0.7 0.4 0.6 }
+}
+
+confucian = {
+	icon = "gfx/interface/icons/religion_icons/confucianism.dds"
+	heritage = heritage_taoic
+	color = { 1 0.65 0.4 }
+}
+
+hindu = {
+	icon = "gfx/interface/icons/religion_icons/hindu.dds"
+	heritage = heritage_dharmic
+	color = { 0.8 0.2 0.3 }
+	taboos = {
+		meat
+	}
+}
+
+jain = {
+	icon = "gfx/interface/icons/religion_icons/hindu.dds"
+	heritage = heritage_dharmic
+	color = { 0.8 0.15 0.23 }
+	taboos = {
+		meat
+		liquor
+		wine
+		groceries
+	}
+}
+
+yezdism = {
+	icon = "gfx/interface/icons/religion_icons/mazdayasna.dds"
+	heritage = heritage_dharmic
+	color = { 0.122 0.227 0.373 }
+}
+
+mazdayasna = {
+	icon = "gfx/interface/icons/religion_icons/mazdayasna.dds"
+	heritage = heritage_dharmic
+	color = { 0.820 0.286 0.000 }
+}
+
+kirati = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.122 0.302 0.227 }
+}
+
+friendship = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.122 0.302 0.227 }
+}
+
+heraka = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.357 0.275 0.212 }
+}
+
+sakhua = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.541 0.247 0.176 }
+}
+
+sanamaha = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.180 0.227 0.420 }
+}
+
+niam = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.227 0.498 0.549 }
+}
+
+niamtre = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.373 0.639 0.639 }
+}
+
+songsarek = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.420 0.561 0.686 }
+}
+
+donyipolo = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.851 0.643 0.255 }
+}
+
+sarna = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.420 0.557 0.137 }
+}
+
+shinto = {
+	icon = "gfx/interface/icons/religion_icons/shinto.dds"
+	heritage = heritage_taoic
+	color = { 0.4 0.1 0.2 }
+}
+
+sikh = {
+	icon = "gfx/interface/icons/religion_icons/sikh.dds"
+	heritage = heritage_dharmic
+	color = { 1 1 0.1 }
+}
+
+animist = {
+	icon = "gfx/interface/icons/religion_icons/animist.dds"
+	heritage = heritage_indigenous
+	color = { 0.6 0.3 0.2 }
+}
+
+atheist = {
+	icon = "gfx/interface/icons/religion_icons/atheist.dds"
+	heritage = heritage_materialist
+	color = { 1.0 1.0 1.0 }
+}

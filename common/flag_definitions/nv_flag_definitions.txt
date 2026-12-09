@@ -1,0 +1,7 @@
+﻿ROI = {
+	flag_definition = {
+		coa = ROI
+		subject_canton = ROI
+		priority = 1
+	}
+}
