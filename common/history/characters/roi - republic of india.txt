@@ -1,0 +1,35 @@
+﻿CHARACTERS = {
+	c:ROI ?= {
+		create_character = {
+			first_name = "Jawaharlal"
+			last_name = "Nehru"
+			interest_group = ig_intelligentsia
+			template = BIC_ramgopal_ghosh
+			ideology = ideology_moderate
+		}
+		
+		random_list = {
+			33 = {
+				create_character = {
+					interest_group = ig_trade_unions
+					ig_leader = yes
+					culture = cu:bengali
+				}
+			}
+			33 = {
+				create_character = {
+					interest_group = ig_trade_unions
+					ig_leader = yes
+					culture = cu:telegu
+				}
+			}
+			33 = {
+				create_character = {
+					interest_group = ig_trade_unions
+					ig_leader = yes
+					culture = cu:marathi
+				}
+			}
+		}
+	}
+}

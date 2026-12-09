@@ -1,0 +1,16 @@
+﻿CHARACTERS = {
+	c:CNL ?= {
+		create_character = {
+			first_name = Connor
+			interest_group = ig_friends
+			ideology = ideology_jingoist_leader
+			historical = yes
+			culture = cu:everypony
+			ruler = yes
+			birth_date = 0.1.1
+			traits = {
+				ambitious
+			}
+		}
+	}
+}
