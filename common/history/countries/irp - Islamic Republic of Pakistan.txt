@@ -1,0 +1,48 @@
+﻿COUNTRIES = {
+	c:IRP ?= {
+		set_next_election_date = 1951.3.10
+		set_state_religion = rel:sunni
+
+		set_tax_level = low
+		
+		effect_starting_technology_tier_1_tech = yes
+		
+		set_market_capital = STATE_SINDH
+
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_parliamentary_republic
+		activate_law = law_type:law_wealth_voting #Pakistan did not implement universal adult franchise until 1951 (provinces) / 1956 (constitution), operating under the 1935 Act's restricted property/tax/literacy franchise in 1947
+		activate_law = law_type:law_cultural_exclusion # Reflects the Two-Nation Theory/Muslim homeland foundation while nominally recognizing Bengali, Punjabi, Sindhi, Pashtun, and Baloch groups
+		activate_law = law_type:law_freedom_of_conscience # Jinnah's Aug 11, 1947 speech and initial pre-Objectives Resolution (1949) legal framework, contrasted with ROI's Total Separation
+		activate_law = law_type:law_appointed_bureaucrats
+ 
+		# Military
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_merchant_navy
+ 
+		# Security
+		activate_law = law_type:law_extraordinary_commission
+		activate_law = law_type:law_dedicated_police
+ 
+		# Economy
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_graduated_taxation
+		activate_law = law_type:law_tenant_farmers # Crucial difference from ROI's peasant_proprietorship: West Pakistan retained the powerful Zamindari/Jagirdari/Hari landlord-tenant system in 1947 (East Bengal only passed the State Acquisition and Tenancy Act in 1950)
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_charity_hospitals
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_regulatory_bodies
+		activate_law = law_type:law_restricted_child_labor
+		activate_law = law_type:law_womens_suffrage
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_debt_slavery
+		activate_law = law_type:law_right_to_associate
+	}
+}

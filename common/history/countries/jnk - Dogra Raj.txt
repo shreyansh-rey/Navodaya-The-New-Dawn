@@ -1,0 +1,46 @@
+COUNTRIES = {
+	c:JNK ?= { # Jammu and Kashmir (Dogra Raj)
+		set_state_religion = rel:hindu
+
+		set_tax_level = high
+		
+		effect_starting_technology_tier_2_tech = yes
+		
+		set_market_capital = STATE_KASHMIR
+
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy # Hereditary Dogra Rajput rule under Maharaja Hari Singh
+		activate_law = law_type:law_oligarchy # 1939 Constitution Act established a Praja Sabha with a narrow property/literacy franchise while leaving executive authority and emergency vetoes with the Maharaja and Prime Minister
+		activate_law = law_type:law_national_supremacy # State Subject laws (1927) protected Dogra, Kashmiri, Ladakhi, and Gilgiti subjects while restricting outsiders
+		activate_law = law_type:law_state_religion # Official Hindu royal patronage (Dharmarth Trust, state cow-slaughter bans) despite a Muslim-majority population
+		activate_law = law_type:law_appointed_bureaucrats # Centralized civil administration staffed heavily by appointed Kashmiri Pandit and Dogra officials
+ 
+		# Military
+		activate_law = law_type:law_professional_army # Well-organized Jammu and Kashmir State Forces (including Gilgit Scouts & regular infantry)
+ 
+		# Security
+		activate_law = law_type:law_secret_police # Extensive political intelligence and surveillance against the National Conference and Muslim Conference
+		activate_law = law_type:law_dedicated_police # Regular uniformed state police force across Jammu and Kashmir provinces
+ 
+		# Economy
+		activate_law = law_type:law_agrarianism # Rural economy anchored in agriculture, horticulture, forestry, and state-monopolized sericulture
+		activate_law = law_type:law_mercantilism # State customs duties and transit tariffs on Central Asian and Punjab trade routes
+		activate_law = law_type:law_land_based_taxation # Heavy customary land revenue assessments forming the core of state income
+		activate_law = law_type:law_tenant_farmers # Entrenched Jagirdari, Chakdari, and Muafidari landlord-tenant tenure (only abolished later under Sheikh Abdullah's 1950 land reforms)
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_public_schools # State-funded schools and Sri Pratap / Prince of Wales colleges
+		activate_law = law_type:law_charity_hospitals # State-aided missionary and Dharmarth hospitals/dispensaries in Srinagar and Jammu
+		activate_law = law_type:law_outlawed_dissent # Heavy crackdowns and mass arrests during the 1946–1947 Quit Kashmir agitation
+		activate_law = law_type:law_no_workers_rights # Harsh suppression of labor strikes, notably the 1924 Srinagar silk factory workers' strike
+		activate_law = law_type:law_child_labor_allowed # Widespread child labor in carpet weaving, shawl embroidery, and silk reeling
+		activate_law = law_type:law_women_own_property # Customary Hindu and Muslim personal laws permitted property/dower rights without political suffrage
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_closed_borders # Strict 1927 Hereditary State Subject rules barring non-subjects from acquiring land or state employment
+		activate_law = law_type:law_slavery_banned # Maharaja Hari Singh formally abolished begar (forced corvée labor) and slavery in the 1920s–1930s
+		activate_law = law_type:law_combination_acts # Strict bans on independent political and labor associations without Darbar sanction
+	}
+}

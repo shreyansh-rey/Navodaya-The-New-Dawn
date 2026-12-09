@@ -1,0 +1,44 @@
+COUNTRIES = {
+	c:ISK ?= { # Kingdom of Sikkim (Chogyal / Namgyal Dynasty)
+		set_state_religion = rel:gelugpa
+
+		set_tax_level = high
+		
+		effect_starting_technology_tier_3_tech = yes
+		
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy # Hereditary rule of Chogyal Tashi Namgyal
+		activate_law = law_type:law_autocracy # Absolute royal authority in 1947 prior to the 1949 anti-feudal agitations and 1953 State Council reforms
+		activate_law = law_type:law_national_supremacy # Bhutia-Lepcha ruling elite privileged over the majority Nepali-speaking settler population (codified in the 1961 Sikkim Subjects Regulation)
+		activate_law = law_type:law_state_religion # Official Vajrayana (Nyingma/Kagyu) Buddhist state patronage and monastic authority (note: swap rel:gelugpa to rel:mahayana or your mod's Vajrayana key if distinct)
+		activate_law = law_type:law_hereditary_bureaucrats # Kazis (feudal aristocratic landlords) serving as hereditary magistrates, tax collectors, and administrators
+
+		# Military
+		activate_law = law_type:law_peasant_levies # Small palace guard and feudal retainers; external defense handled via British/Indian protectorate treaties
+ 
+		# Security
+		activate_law = law_type:law_no_home_affairs # Minimal centralized intelligence apparatus prior to the 1947–49 Sikkim State Congress unrest
+		activate_law = law_type:law_local_police # Kazi estate courts and local village headmen (Mandals) maintaining rural order
+ 
+		# Economy
+		activate_law = law_type:law_traditionalism # Pre-industrial agrarian and cardamom cash-crop economy
+		activate_law = law_type:law_mercantilism # Transit duties on the Chumbi Valley / Nathu La wool and caravan trade with Tibet
+		activate_law = law_type:law_land_based_taxation # Heavy land assessments collected through Kazi intermediaries
+		activate_law = law_type:law_serfdom # Entrenched Kazi landlordism with customary unpaid corvée labor (Jharlangi / Kuruwa) only abolished in 1949
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_religious_schools # Monastic gompa education alongside early Scottish missionary and Sir Tashi Namgyal Academy schools in Gangtok
+		activate_law = law_type:law_no_health_system # Minimal modern healthcare outside Gangtok's Sir Thutob Namgyal Memorial Hospital
+		activate_law = law_type:law_outlawed_dissent # Strict Darbar restrictions on political parties prior to the late-1947 formation of the Sikkim State Congress
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_child_labor_allowed
+		activate_law = law_type:law_women_own_property # Customary Tibetan/Bhutia-Lepcha family norms granted women comparatively greater property/economic autonomy than neighboring plains states
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_migration_controls # 1917 Revenue Order No. 1 prohibiting Bhutia-Lepcha land alienation to Nepali settlers
+		activate_law = law_type:law_debt_slavery # Debt bondage and corvée obligations persisted on Kazi estates until the 1948–1949 peasant anti-feudal movement
+		activate_law = law_type:law_guild_system
+	}
+}

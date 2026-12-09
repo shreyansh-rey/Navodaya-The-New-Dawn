@@ -1,0 +1,46 @@
+COUNTRIES = {
+	c:INP ?= { # Kingdom of Nepal (Rana Regime)
+		set_state_religion = rel:hindu
+
+		set_tax_level = high
+		
+		effect_starting_technology_tier_3_tech = yes
+		
+		set_market_capital = STATE_HIMALAYAS
+
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy # Shah monarchy retained in name under King Tribhuvan, with executive authority held by the hereditary Rana Prime Minister
+		activate_law = law_type:law_oligarchy # Hereditary Rana family oligarchy (Padma Shumsher Jang Bahadur Rana in 1947) prior to the unimplemented 1948 Government of Nepal Act
+		activate_law = law_type:law_national_supremacy # Parbatiya/Khas-Chettri political and caste dominance codified in the 1854 Muluki Ain over Newar, Madhesi, and Janajati groups
+		activate_law = law_type:law_state_religion # Official Hindu kingdom prohibiting proselytization and cow slaughter
+		activate_law = law_type:law_hereditary_bureaucrats # Rana Roll of Succession reserving senior civil, judicial, and military appointments for Rana clan members
+ 
+		# Military
+		activate_law = law_type:law_professional_army # Standing Royal Nepalese Army led by Rana generals (alongside British/Indian Gurkha recruitment treaties)
+ 
+		# Security
+		activate_law = law_type:law_secret_police # Extensive political surveillance and crackdowns against the Nepali National Congress and Praja Parishad
+		activate_law = law_type:law_local_police # Traditional district governors (Bada Hakims) and local watchmen enforcing order outside Kathmandu
+ 
+		# Economy
+		activate_law = law_type:law_traditionalism # Pre-industrial agrarian economy with isolated early factories in Biratnagar
+		activate_law = law_type:law_isolationism # Strict exclusion of foreign travelers, diplomats, and outside commercial penetration
+		activate_law = law_type:law_land_based_taxation # Customary Malpot land revenue system
+		activate_law = law_type:law_serfdom # Birta/Jagir feudal land grants and widespread Kamaiya/Haliya bonded agricultural labor
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_religious_schools # Education restricted by the Ranas; traditional Sanskrit pathshalas, gompas, and elite Durbar/Tri-Chandra institutions
+		activate_law = law_type:law_no_health_system # Minimal state healthcare beyond Bir Hospital in Kathmandu
+		activate_law = law_type:law_outlawed_dissent # Heavy censorship, ban on independent newspapers, and imprisonment/execution of anti-Rana dissidents
+		activate_law = law_type:law_no_workers_rights # No labor protections; 1947 Biratnagar jute mill strike suppressed by military force
+		activate_law = law_type:law_child_labor_allowed # Unregulated child labor across agriculture and early mills
+		activate_law = law_type:law_legal_guardianship # Patriarchal Muluki Ain personal law governing property, marriage, and inheritance
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_closed_borders # Strict internal passport (rahadani) required even for Nepali citizens entering Kathmandu Valley, alongside external border controls
+		activate_law = law_type:law_slavery_banned # Chattel slavery formally abolished by Chandra Shumsher in 1924 (though agrarian debt bondage persisted)
+		activate_law = law_type:law_guild_system # Traditional Newar guthi and occupational caste/craft associations without modern trade union rights
+	}
+}

@@ -1,0 +1,43 @@
+COUNTRIES = {
+	c:BDG ?= { # Druk Gyal Khab (Bhutan / Wangchuck Dynasty)
+		set_state_religion = rel:gelugpa
+
+		set_tax_level = high
+		
+		effect_starting_technology_tier_3_tech = yes
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy # Hereditary Wangchuck monarchy under Second Druk Gyalpo Jigme Wangchuck (r. 1926–1952)
+		activate_law = law_type:law_autocracy # Centralized royal autocracy prior to Jigme Dorji Wangchuck's 1953 establishment of the Tshogdu (National Assembly)
+		activate_law = law_type:law_national_supremacy # Ngalop/Drukpa political and cultural supremacy over southern Lhotshampa (Nepali) settlers
+		activate_law = law_type:law_state_religion # Official Drukpa Kagyu Buddhist state; Dual System (Chhoesid) legacy with monastic representation (note: use your mod's Buddhist religion key if rel:gelugpa is Tibetan-specific)
+		activate_law = law_type:law_appointed_bureaucrats # Jigme Wangchuck centralized power by replacing hereditary regional Penlops with royal appointees (Dzongpons)
+ 
+		# Military
+		activate_law = law_type:law_peasant_levies # Traditional dzong militias and royal bodyguards prior to the modern Royal Bhutan Army (1950s)
+ 
+		# Security
+		activate_law = law_type:law_no_home_affairs
+		activate_law = law_type:law_local_police # Dzongpons and village Gups administering customary justice (Thrimzhung)
+ 
+		# Economy
+		activate_law = law_type:law_traditionalism # Self-sufficient barter and subsistence agrarian/pastoral economy (no national currency until 1957–1974)
+		activate_law = law_type:law_isolationism # Strict diplomatic and commercial isolation prior to the 1949 Treaty of Punakha and 1960s Five-Year Plans
+		activate_law = law_type:law_land_based_taxation # Taxes paid largely in kind (grain, butter, textiles) and labor rather than cash
+		activate_law = law_type:law_serfdom # Feudal monastic/noble estates with customary corvée labor (Woola) and Drapa serfdom (abolished in 1956–1958)
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_religious_schools # Education conducted almost exclusively in Buddhist monasteries (dzongs/shedras) until the 1950s–60s secular school expansion
+		activate_law = law_type:law_no_health_system # Traditional Sowa Rigpa medicine only; no modern hospitals in 1947
+		activate_law = law_type:law_outlawed_dissent # Absolute ban on political organizations (Bhutan State Congress formed in exile in Assam in 1952)
+		activate_law = law_type:law_no_workers_rights
+		activate_law = law_type:law_child_labor_allowed
+		activate_law = law_type:law_women_own_property # Matrilineal inheritance customs in central/western Bhutan gave women strong household and land inheritance rights
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_closed_borders # Virtually no paved roads or cross-border travel permitted; strict ban on Nepali settlement north of the southern foothills
+		activate_law = law_type:law_debt_slavery # Traditional serfdom and bonded labor (Zhabto/Woola) legally persisted until King Jigme Dorji Wangchuck's 1956 reforms
+		activate_law = law_type:law_guild_system
+	}
+}

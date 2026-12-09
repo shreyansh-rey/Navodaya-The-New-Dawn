@@ -1,0 +1,47 @@
+COUNTRIES = {
+	c:BCB ?= { # Cooch Behar
+		set_state_religion = rel:hindu
+
+		set_tax_level = medium
+		
+		effect_starting_technology_tier_2_tech = yes
+		
+		set_market_capital = STATE_JALPAIGURI
+
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_cultural_exclusion
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_appointed_bureaucrats
+ 
+		# Military
+		activate_law = law_type:law_professional_army
+		activate_law = law_type:law_no_navy
+ 
+		# Security
+		activate_law = law_type:law_extraordinary_commission
+		activate_law = law_type:law_dedicated_police
+ 
+		# Economy
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_proportional_taxation
+		activate_law = law_type:law_tenant_farmers
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_public_schools
+		activate_law = law_type:law_charity_hospitals
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_regulatory_bodies
+		activate_law = law_type:law_restricted_child_labor
+		activate_law = law_type:law_women_in_the_workplace
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_slavery_banned
+		activate_law = law_type:law_right_to_associate
+	}
+}

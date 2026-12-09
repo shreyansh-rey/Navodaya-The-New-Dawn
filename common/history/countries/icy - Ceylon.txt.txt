@@ -1,0 +1,48 @@
+COUNTRIES = {
+	c:ICY ?= { # Dominion of Ceylon (Sri Lanka)
+		set_next_election_date = 1952.5.24
+		set_state_religion = rel:theravada
+
+		set_tax_level = medium
+		
+		effect_starting_technology_tier_1_tech = yes
+		
+		set_market_capital = STATE_CEYLON
+
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_parliamentary_republic # Westminster parliamentary cabinet government under PM D.S. Senanayake (Soulbury Constitution of 1947; swap to law_monarchy if modeled as a Commonwealth realm under George VI)
+		activate_law = law_type:law_universal_suffrage # Universal adult franchise in place since the 1931 Donoughmore Constitution (1947 general election)
+		activate_law = law_type:law_cultural_exclusion # Sinhalese political majority alongside Jaffna Tamils, with disenfranchisement of ~700,000 Indian Hill-Country Tamils under the 1948 Ceylon Citizenship Act
+		activate_law = law_type:law_total_separation # Section 29(2) of the 1947 Soulbury Constitution strictly prohibited state establishment or religious preference
+		activate_law = law_type:law_appointed_bureaucrats # Professional Ceylon Civil Service (CCS)
+ 
+		# Military
+		activate_law = law_type:law_professional_army # Ceylon Defence Force (transitioning to the regular Ceylon Army in 1949)
+		activate_law = law_type:law_merchant_navy # Strategic Indian Ocean shipping hub centered on the Port of Colombo
+ 
+		# Security
+		activate_law = law_type:law_no_home_affairs # Civil Westminster policing without an authoritarian political security apparatus
+		activate_law = law_type:law_dedicated_police # Professional Ceylon Police Force
+ 
+		# Economy
+		activate_law = law_type:law_interventionism # State-backed agricultural colonization schemes (Gal Oya) alongside private British/local estates
+		activate_law = law_type:law_free_trade # Open export-driven plantation economy (tea, rubber, coconut) with high trade dependency
+		activate_law = law_type:law_graduated_taxation # Progressive income tax and export duties introduced in the 1930s–40s
+		activate_law = law_type:law_tenant_farmers # Mixture of British-owned plantation estates and traditional wet-zone sharecropping (ande) tenancy
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_public_schools # C.W.W. Kannangara's 1945 Free Education Act establishing universal free primary-to-university state education
+		activate_law = law_type:law_public_health_insurance # Well-developed state hospital network and nationwide public anti-malaria health infrastructure
+		activate_law = law_type:law_right_of_assembly # Active multiparty parliamentary democracy with vocal leftist opposition (LSSP, Bolshevik-Leninist Party, Communist Party)
+		activate_law = law_type:law_regulatory_bodies # Wages Boards Ordinance (1941) and Shop & Office Employees protections
+		activate_law = law_type:law_restricted_child_labor # Minimum age regulations under colonial and early post-independence labor ordinances
+		activate_law = law_type:law_womens_suffrage # Women voted on equal terms with men since 1931
+		activate_law = law_type:law_no_social_security # Employees' Provident Fund (EPF) was only established later in 1958
+		activate_law = law_type:law_migration_controls # Strict immigration controls curbing South Indian estate labor inflows and restricting citizenship
+		activate_law = law_type:law_slavery_banned # Abolished under British ordinance in 1844
+		activate_law = law_type:law_right_to_associate # Legalized trade unions under the 1935 Trade Unions Ordinance, heavily active in Colombo and on tea/rubber estates
+	}
+}

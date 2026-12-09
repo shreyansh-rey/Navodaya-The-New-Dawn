@@ -1,0 +1,41 @@
+﻿COUNTRIES = {
+	c:BKL ?= {
+		set_state_religion = rel:hindu
+
+		set_tax_level = medium
+		
+		effect_starting_technology_tier_2_tech = yes
+
+		#Laws
+		# Power structure
+		activate_law = law_type:law_monarchy
+		activate_law = law_type:law_oligarchy
+		activate_law = law_type:law_national_supremacy
+		activate_law = law_type:law_freedom_of_conscience
+		activate_law = law_type:law_appointed_bureaucrats
+ 
+		# Military
+		activate_law = law_type:law_professional_army
+ 
+		# Security
+		activate_law = law_type:law_no_home_affairs
+		activate_law = law_type:law_dedicated_police
+ 
+		# Economy
+		activate_law = law_type:law_interventionism
+		activate_law = law_type:law_mercantilism
+		activate_law = law_type:law_land_based_taxation
+		activate_law = law_type:law_tenant_farmers # Crucial difference from ROI's peasant_proprietorship: West Pakistan retained the powerful Zamindari/Jagirdari/Hari landlord-tenant system in 1947 (East Bengal only passed the State Acquisition and Tenancy Act in 1950)
+		activate_law = law_type:law_no_colonial_affairs
+ 
+		# Society
+		activate_law = law_type:law_censorship
+		activate_law = law_type:law_regulatory_bodies
+		activate_law = law_type:law_restricted_child_labor
+		activate_law = law_type:law_women_own_property
+		activate_law = law_type:law_no_social_security
+		activate_law = law_type:law_migration_controls
+		activate_law = law_type:law_slavery_banned
+		activate_law = law_type:law_combination_acts
+	}
+}
