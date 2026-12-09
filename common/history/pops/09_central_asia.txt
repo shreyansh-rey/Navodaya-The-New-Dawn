@@ -1,0 +1,1297 @@
+﻿POPS = {
+	s:STATE_DAGESTAN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = north_caucasian
+				religion = sunni
+				size = 701213
+			}
+			create_pop = {
+				culture = north_caucasian
+				religion = shiite
+				size = 32141
+			}
+			# Mountain Jews
+			create_pop = {
+				culture = north_caucasian
+				religion = jewish
+				size = 19417
+			}
+		
+			# Russian Population (Mainline & Exiled Sectarians)
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 143189
+			}
+			create_pop = {
+				culture = russian
+				religion = protestant # Historically grounded Molokan/Doukhobor exile settlements
+				size = 21413
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 14811
+			}
+		}
+	}
+	s:STATE_KUBAN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2314682
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 432164
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 53429
+			}
+			create_pop = {
+				culture = armenian
+				religion = oriental_orthodox
+				size = 46218
+			}
+		}
+	}
+	s:STATE_ARMENIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = armenian
+				religion = orthodox # Armenian Apostolic
+				size = 1184729
+			}
+			create_pop = {
+				culture = azerbaijani # Primarily in Nakhchivan and border regions
+				religion = shiite
+				size = 194283
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 42837
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 12483
+			}
+		}
+	}
+	s:STATE_AZERBAIJAN = { #Baku - and DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 1847219
+			}
+			create_pop = {
+				culture = russian # Huge industrial population in Baku city
+				religion = orthodox
+				size = 482937
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 214837
+			}
+			create_pop = {
+				culture = ashkenazi # Mountain Jews / Ashkenazi oil workers
+				religion = jewish
+				size = 28471
+			}
+		}
+	}
+	s:STATE_GREATER_CAUCASUS = { #Tbilsi - and DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = georgian
+				religion = orthodox
+				size = 2148372
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 412847
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 284712
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 184293
+			}
+			create_pop = {
+				culture = georgian # caucasian
+				religion = orthodox
+				size = 54281
+			}
+			create_pop = {
+				culture = georgian # ossetian
+				religion = orthodox
+				size = 61284
+			}
+		}
+	}
+	s:STATE_SAMARA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2964318
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 214683
+			}
+			create_pop = {
+				culture = mordvin
+				religion = orthodox
+				size = 114316
+			}
+			create_pop = {
+				culture = chuvash
+				religion = orthodox
+				size = 92417
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 54132
+			}
+			create_pop = {
+				culture = bashkir
+				religion = sunni
+				size = 48163
+			}
+		}
+	}
+	s:STATE_KAZAN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 1412168
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1146319
+			}
+			create_pop = {
+				culture = chuvash
+				religion = orthodox
+				size = 138416
+			}
+			create_pop = {
+				culture = udmurt
+				religion = orthodox
+				size = 23147
+			}
+			create_pop = {
+				culture = mordvin
+				religion = orthodox
+				size = 21463
+			}
+			create_pop = {
+				culture = mari
+				religion = orthodox
+				size = 14321
+			}
+		}
+	}
+	s:STATE_TARTARIA = { #Saratov - and DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3284163
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 124316
+			}
+			create_pop = {
+				culture = mordvin
+				religion = orthodox
+				size = 92418
+			}
+			create_pop = {
+				culture = chuvash
+				religion = orthodox
+				size = 43074
+			}
+			create_pop = {
+				culture = chuvash
+				religion = sunni
+				size = 11063
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 48162
+			}
+		}
+	}
+	s:STATE_ASTRAKHAN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3846197
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 114623
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 94318
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 42169
+			}
+		}
+	}
+	s:STATE_URALSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 582194
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 312847
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 42813
+			}
+			create_pop = {
+				culture = north_german #deported from Volga concentration camps
+				religion = protestant
+				size = 18472
+			}
+		}
+	}
+	s:STATE_AKTOBE = {
+		region_state:SUN = {
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 342817
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 124832
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 48291
+			}
+		}
+	}
+	s:STATE_SEMIRECHE = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 712483
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 642813
+			}
+			create_pop = {
+				culture = north_german #deported from Volga concentration camps
+				religion = protestant
+				size = 94283
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 28174
+			}
+		}
+	}
+	s:STATE_AKMOLINSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 912483
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 542817
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = sunni
+				size = 214837
+			}
+			create_pop = {
+				culture = north_german #deported from Volga concentration camps
+				religion = catholic
+				size = 62716
+			}
+			create_pop = {
+				culture = north_german #deported from Volga concentration camps
+				religion = protestant
+				size = 52847
+			}
+		}
+	}
+	s:STATE_JETISY = {
+		region_state:SUN = {
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 812483
+			}
+			create_pop = {
+				culture = uighur
+				religion = sunni
+				size = 56294
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 642817
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 4128
+			}
+		}
+	}
+	s:STATE_KHIVA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = karakalpak
+				religion = sunni
+				size = 384712
+			}
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 248371
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 18429
+			}
+		}
+	}
+	s:STATE_UZBEKIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 3128472
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 482914
+			}
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 214837
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 94283
+			}
+		}
+	}
+	s:STATE_TAJIKISTAN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 1248372
+			}
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 312847
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 142938
+			}
+			create_pop = {
+				culture = uighur
+				religion = sunni
+				size = 3001
+			}
+			create_pop = {
+				culture = pamiri
+				religion = shiite
+				size = 84721
+			}
+		}
+	}
+	s:STATE_KIRGHIZIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = kirgiz
+				religion = sunni
+				size = 1148372
+			}
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 184721
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 312847
+			}
+		}
+	}
+	s:STATE_SYRDARYA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 1142837
+			}
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 214837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 184721
+			}
+			create_pop = {
+				culture = korean #Koryo-Saram, deported from the far east
+				religion = mahayana
+				size = 41447
+			}
+			create_pop = {
+				culture = korean #Koryo-Saram, deported from the far east
+				religion = confucian
+				size = 21847
+			}
+		}
+	}
+	s:STATE_MERZ = {
+		region_state:SUN = {
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 482931
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 42813
+			}
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 28472
+			}
+		}
+	}
+	s:STATE_FERGANA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 2481932
+			}
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 642813
+			}
+			create_pop = {
+				culture = kirgiz
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 112483
+			}
+		}
+	}
+	s:STATE_TURKMENIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 812483
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 184721
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 56284
+			}
+		}
+	}
+	s:STATE_PASHTUNISTAN = {
+		region_state:IRP = {
+				create_pop = {
+					culture = pashtun
+					religion = sunni
+					size = 3624918
+				}
+				create_pop = {
+					culture = pashtun
+					religion = shiite
+					size = 118406
+				}
+				create_pop = {
+					culture = panjabi #hindko
+					religion = hindu
+					size = 96235
+				}
+				create_pop = {
+					culture = panjabi
+					religion = sikh
+					size = 64872
+				}
+				create_pop = {
+					culture = panjabi
+					religion = sunni
+					size = 78186
+				}
+		}
+		region_state:NCT = {
+				create_pop = {
+					culture = dardic
+					religion = sunni
+					size = 63842
+				}
+				create_pop = {
+					culture = dardic
+					religion = shiite
+					size = 9615
+				}
+				create_pop = {
+					culture = pashtun
+					religion = sunni
+					size = 12784
+				}
+				create_pop = {
+					culture = tibetan
+					religion = theravada
+					size = 2300
+				}
+		}
+		region_state:NST = {
+				create_pop = {
+					culture = pashtun
+					religion = sunni
+					size = 486912
+				}
+				create_pop = {
+					culture = pashtun 
+					religion = shiite
+					size = 18752
+				}
+				create_pop = {
+					culture = dardic
+					religion = sunni
+					size = 21583
+				}
+				create_pop = {
+					culture = dogra
+					religion = hindu
+					size = 6482
+				}
+				create_pop = {
+					culture = panjabi
+					religion = sikh
+					size = 4547
+				}
+		}
+	}
+	s:STATE_KANDAHAR = {
+		region_state:AFG = {
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 1428364
+			}
+			create_pop = {
+				culture = pashtun
+				religion = shiite
+				size = 18472
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 102847
+			}
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 48216
+			}
+			create_pop = {
+				culture = hazara
+				religion = shiite
+				size = 44974
+			}
+		}
+	}
+	s:STATE_KABUL = {
+		region_state:AFG = {
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 1982746
+			}
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 1427364
+			}
+			create_pop = {
+				culture = hazara
+				religion = shiite
+				size = 284736
+			}
+			create_pop = {
+				culture = pashtun
+				religion = shiite
+				size = 14871
+			}
+		}
+	}
+
+	s:STATE_HERAT = {
+		region_state:AFG = {
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 1182746
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 642736
+			}
+			create_pop = {
+				culture = hazara
+				religion = shiite
+				size = 118364
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 3890
+			}
+		}
+	}
+
+	s:STATE_NORTHERN_BALUCHISTAN = {
+		region_state:AFG = {
+			create_pop = {
+				culture = baluchi
+				size = 612847
+			}
+			create_pop = {
+				culture = pashtun
+				size = 284736
+			}
+			create_pop = {
+				culture = baluchi
+				pop_type = slaves
+				size = 28421
+			}
+			create_pop = {
+				culture = brahui
+				size = 56313
+			}
+		}
+	}
+
+	s:STATE_BALKH = {
+		region_state:AFG = {
+			create_pop = {
+				culture = uzbek
+				religion = sunni
+				size = 1028473
+			}
+			create_pop = {
+				culture = tajik
+				religion = sunni
+				size = 684736
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 284736
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 186791
+			}
+		}
+	}
+
+	s:STATE_QUETTA = {
+		region_state:IRP = {
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 421378
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 189742
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 121586
+			}
+			create_pop = {
+				culture = pashtun
+				religion = shiite
+				size = 18264
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 31289
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 845
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 17932
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 11716
+			}
+		}
+	}
+
+	s:STATE_CENTRAL_HIGHLANDS = {
+		region_state:AFG = {
+			create_pop = {
+				culture = hazara
+				size = 1028473
+			}
+			create_pop = {
+				culture = hazara
+				pop_type = slaves
+				size = 84216
+			}
+			create_pop = {
+				culture = tajik
+				size = 118472
+			}
+			create_pop = {
+				culture = pashtun
+				size = 53575
+			}
+		}
+	}
+
+	s:STATE_BALUCHISTAN = {
+		region_state:MUS = {
+			create_pop = {
+				culture = bedouin
+				religion = ibadi
+				size = 929
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 1299
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 398
+			}
+		}
+		region_state:BKL = { #Kalat
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 198374
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 121586
+			}
+			create_pop = {
+				culture = brahui
+				religion = shiite
+				size = 14263
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 12842
+			}
+			create_pop = {
+				culture = brahui
+				religion = hindu
+				size = 291
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 5417
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 4360
+			}
+		}
+		region_state:BKN = { #Kharan
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 69842
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 8413
+			}
+			create_pop = {
+				culture = baluchi
+				religion = shiite
+				size = 2784
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 2146
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 1032
+			}
+		}
+		region_state:BMK = { #Makran
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 141328
+			}
+			create_pop = {
+				culture = baluchi
+				religion = shiite
+				size = 11742
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 8615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 12072
+			}
+		}
+		region_state:BSW = { #Sarawan
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 132746
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 61385
+			}
+			create_pop = {
+				culture = brahui
+				religion = shiite
+				size = 7812
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 5934
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 3706
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 1293
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 777
+			}
+		}
+		region_state:BLB = { #Las Bela
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 82315
+			}
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 24861
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 13728
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 4916
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 3656
+			}
+		}
+		region_state:OMA = { #Gwadar
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 18742
+			}
+			create_pop = {
+				culture = baluchi
+				religion = shiite
+				size = 3615
+			}
+			create_pop = {
+				culture = bedouin
+				religion = sunni
+				size = 3204
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 2168
+			}
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 1234
+			}
+		}
+		region_state:BKC = { #Kacchi
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 108463
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 72914
+			}
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 32586
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 18742
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 8833
+			}
+		}
+		region_state:IRP = { #Pakistan
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 132874
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 68315
+			}
+			create_pop = {
+				culture = brahui
+				religion = sunni
+				size = 39742
+			}
+			create_pop = {
+				culture = pashtun
+				religion = shiite
+				size = 9684
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 8315
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 5628
+			}
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 1357
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 2000
+			}
+		}
+	}
+	s:STATE_NGARI = { # Western Tibet
+		region_state:TBT = {
+			create_pop = {
+				culture = tibetan
+				religion = gelugpa
+				size = 284726
+			}
+			create_pop = {
+				culture = tibetan
+				religion = animist # Bon religion influence
+				size = 24836
+			}
+		}
+	}
+	
+	s:STATE_LHASA = { # Eastern Tibet (The populated core)
+		region_state:TBT = {
+			create_pop = {
+				culture = tibetan
+				religion = gelugpa
+				size = 1142736
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 12847
+			}
+			create_pop = {
+				culture = han # hui
+				religion = sunni
+				size = 8472
+			}
+		}
+	}
+		s:STATE_HIMALAYAS = {
+		region_state:INP = {
+			create_pop = {
+				culture = nepali
+				religion = hindu
+				size = 6128473
+			}
+			create_pop = {
+				culture = nepali
+				religion = kirati
+				size = 984726
+			}
+			create_pop = {
+				culture = nepali
+				religion = sunni
+				size = 126384
+			}
+			create_pop = {
+				culture = bihari
+				religion = hindu
+				size = 742816
+			}
+			create_pop = {
+				culture = bihari
+				religion = sunni
+				size = 184736
+			}
+			create_pop = {
+				culture = tibetan
+				religion = theravada
+				size = 468217
+			}
+			create_pop = {
+				culture = tibetan
+				religion = kirati
+				size = 101130
+			}
+		}
+	}
+	
+	s:STATE_SIKKIM = {
+		region_state:ISK = {
+			create_pop = {
+				culture = nepali
+				religion = hindu
+				size = 72418
+			}
+			create_pop = {
+				culture = nepali
+				religion = theravada
+				size = 18742
+			}
+			create_pop = {
+				culture = bhutia
+				religion = theravada
+				size = 24615
+			}
+			create_pop = {
+				culture = lepcha
+				religion = kirati
+				size = 15805
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 6896
+			}
+		}
+	}
+	s:STATE_ARUNACHAL = {
+		region_state:ROI = {
+			create_pop = {
+				culture = nyishi
+				religion = donyipolo
+				size = 198463
+			}
+			create_pop = {
+				culture = nyishi #other tribes placeholder
+				religion = donyipolo
+				size = 102784
+			}
+			create_pop = {
+				culture = nyishi
+				religion = protestant
+				size = 18199
+			}
+			create_pop = {
+				culture = assamese
+				religion = hindu
+				size = 21736
+			}
+			create_pop = {
+				culture = tibetan
+				religion = theravada
+				size = 6292
+			}
+		}
+	}
+	# North Bhutan (Trongsa / Highland Dzongs)
+	s:STATE_EASTERN_HIMALAYAS = {
+		region_state:BDG = {
+			create_pop = {
+				culture = drukpa
+				religion = gelugpa #vajrayana
+				size = 214680
+			}
+			create_pop = {
+				culture = doya # Sharchop (Eastern Bhutanese)
+				religion = gelugpa #vajrayana
+				size = 138420
+			}
+			create_pop = {
+				culture = doya # Bon / pre-Buddhist Sharchop & Brokpa communities
+				religion = donyipolo
+				size = 18740
+			}
+		}
+	}
+	
+	# South Bhutan (Lhotsham / Duars Foothills)
+	s:STATE_SOUTH_BHUTAN = {
+		region_state:BDG = {
+			create_pop = {
+				culture = nepali # Lhotshampa (Hindu majority: Bahun, Chhetri, Newar, Rai, etc.)
+				religion = hindu
+				size = 94310
+			}
+			create_pop = {
+				culture = nepali # Buddhist & Kirat Lhotshampa (Tamang, Gurung, Sherpa, Limbu)
+				religion = gelugpa # Vajrayana
+				size = 16840
+			}
+			create_pop = {
+				culture = nepali # Kirat / Animist Lhotshampa
+				religion = kirati
+				size = 5420
+			}
+			create_pop = {
+				culture = doya # Southern Sharchop & indigenous Lhopu ("Doya") of Samtse
+				religion = mahayana
+				size = 21690
+			}
+			create_pop = {
+				culture = doya # Indigenous Lhopu ("Doya") animist communities
+				religion = donyipolo
+				size = 9480
+			}
+			create_pop = {
+				culture = drukpa # Ngalop Dzongpons, border guards, and administrators
+				religion = gelugpa #vajrayana
+				size = 12838
+			}
+		}
+	}
+}

@@ -1,0 +1,1048 @@
+﻿POPS = {
+	s:STATE_VILNIUS = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = lithuanian
+				religion = catholic
+				size = 312847
+			}
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 284721
+			}
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 42837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 38472
+			}
+			create_pop = {
+				culture = ashkenazi # Survivors in the "Jerusalem of the North"
+				religion = jewish
+				size = 11284
+			}
+		}
+	}
+	s:STATE_COURLAND = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = latvian
+				religion = protestant # Lutheran
+				size = 582937
+			}
+			create_pop = {
+				culture = latvian
+				religion = catholic # Common in the Semigallia/border areas
+				size = 42837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 31284
+			}
+			create_pop = {
+				culture = north_german # Remnants of the Baltic Germans (highly rare by 1947)
+				religion = protestant
+				size = 2148
+			}
+		}
+	}
+	s:STATE_TARTU = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = estonian
+				religion = protestant # Lutheran
+				size = 512847
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 42837
+			}
+			create_pop = {
+				culture = estonian
+				religion = orthodox # Significant minority in the South/islands
+				size = 31284
+			}
+		}
+	}
+	s:STATE_TALINN = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = estonian
+				religion = protestant
+				size = 428372
+			}
+			create_pop = {
+				culture = russian # Huge industrial influx in Tallinn and Narva
+				religion = orthodox
+				size = 142837
+			}
+			create_pop = {
+				culture = finnish # Ingrian Finns and coastal minorities
+				religion = protestant
+				size = 12483
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 4128
+			}
+		}
+	}
+	s:STATE_RIGA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = latvian
+				religion = protestant
+				size = 842937
+			}
+			create_pop = {
+				culture = latvian # Latgalians
+				religion = catholic
+				size = 312847
+			}
+			create_pop = {
+				culture = russian # Massive presence in Riga and Latgale
+				religion = orthodox
+				size = 284721
+			}
+			create_pop = {
+				culture = polish # Significant in Latgale (Inflanty)
+				religion = catholic
+				size = 42837
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 18429
+			}
+		}
+	}
+	s:STATE_KAUNAS = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = lithuanian
+				religion = catholic
+				size = 1842937
+			}
+			create_pop = {
+				culture = russian # Urban administrators and railway workers
+				religion = orthodox
+				size = 112847
+			}
+			create_pop = {
+				culture = polish # Minorities in the Kaunas area
+				religion = catholic
+				size = 54281
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 14283
+			}
+		}
+	}
+	s:STATE_MAZOVIA = { #Mazovia - DONE
+		region_state:PPR = {
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 1842937
+			}
+			create_pop = {
+				culture = byelorussian # Border minorities in Podlachia
+				religion = orthodox
+				size = 142837
+			}
+		}
+	}
+	s:STATE_GREATER_POLAND = { #Warszawa - DONE
+		region_state:PPR = {
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 3827192
+			}
+			create_pop = {
+				culture = ashkenazi # Warsaw and Lodz survivors/returnees
+				religion = jewish
+				size = 42837
+			}
+			create_pop = {
+				culture = russian # Soviet military mission/advisors
+				religion = orthodox
+				size = 5621
+			}
+		}
+	}
+	s:STATE_LESSER_POLAND = { #Lublin - DONE
+		region_state:PPR = {
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 2148273
+			}
+			create_pop = {
+				culture = ashkenazi # Surviving urban communities
+				religion = jewish
+				size = 12483
+			}
+			create_pop = {
+				culture = ukrainian # Pockets not yet moved in Operation Vistula
+				religion = orthodox
+				size = 8271
+			}
+		}
+	}
+	s:STATE_UUSIMAA = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 1642873
+			}
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 241684
+			}
+			create_pop = {
+				culture = finnish
+				religion = catholic
+				size = 1632
+			}
+		}
+	}
+	s:STATE_WEST_KARELIA = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 231468
+			}
+			create_pop = {
+				culture = finnish
+				religion = orthodox
+				size = 42194
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 243168
+			}
+			create_pop = {
+				culture = finnish
+				religion = orthodox
+				size = 26431
+			}
+			create_pop = {
+				culture = karelian
+				religion = orthodox
+				size = 18432
+			}
+		}
+	}
+	s:STATE_ALAND = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 21417
+			}
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 834
+			}
+		}
+	}
+	s:STATE_OSTROBOTHNIA = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 534217
+			}
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 96429
+			}
+		}
+	}
+	s:STATE_OULU = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 421674
+			}
+			create_pop = {
+				culture = sami
+				religion = protestant
+				size = 2382
+			}
+		}
+	}
+	s:STATE_KUOPIO = { #DONE
+		region_state:FNL = {
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 468413
+			}
+			create_pop = {
+				culture = finnish
+				religion = orthodox
+				size = 14328
+			}
+		}
+	}
+	s:STATE_KOLA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 276419
+			}
+			create_pop = {
+				culture = sami
+				religion = orthodox
+				size = 1643
+			}
+			create_pop = {
+				culture = sami # kven
+				religion = animist
+				size = 834
+			}
+		}
+	}
+	s:STATE_EAST_KARELIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 342168
+			}
+			create_pop = {
+				culture = karelian
+				religion = orthodox
+				size = 84132
+			}
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 14326
+			}
+			create_pop = {
+				culture = vespian
+				religion = animist
+				size = 6214
+			}
+		}
+	}
+	s:STATE_NENETSIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 34162
+			}
+			create_pop = {
+				culture = ugrian # nenets
+				religion = animist
+				size = 9168
+			}
+			create_pop = {
+				culture = ugrian # komi
+				religion = orthodox
+				size = 2147
+			}
+		}
+	}
+	s:STATE_ARKHANGELSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 612419
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 281312
+			}
+			create_pop = {
+				culture = russian
+				religion = protestant # Pomor Old Believers
+				size = 43798
+			}
+		
+			create_pop = {
+				culture = ugrian # nenets
+				religion = animist
+				size = 3417
+			}
+			create_pop = {
+				culture = ugrian # komi
+				religion = orthodox
+				size = 2171
+			}
+		}
+	}
+	s:STATE_GALICH = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1846132
+			}
+			create_pop = {
+				culture = karelian
+				religion = orthodox
+				size = 4316
+			}
+		}
+	}
+	s:STATE_BREST = {
+		region_state:SUN = {
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 1384293
+			}
+			create_pop = {
+				culture = polish # Strongest Polish presence in the former Kresy
+				religion = catholic
+				size = 512847
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 94283
+			}
+			create_pop = {
+				culture = ashkenazi # Post-Holocaust survivors and resettlers
+				religion = jewish
+				size = 18472
+			}
+			create_pop = {
+				culture = ukrainian # Near the southern border with Volhynia
+				religion = orthodox
+				size = 31284
+			}
+		}
+	}
+	s:STATE_MINSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 1684721
+			}
+			create_pop = {
+				culture = russian # Administrative and industrial center
+				religion = orthodox
+				size = 214837
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 42837
+			}
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 64283
+			}
+		}
+	}
+	s:STATE_MOGILEV = {
+		region_state:SUN = {
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 1842937
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 164283
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 56281
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 28472
+			}
+		}
+	}
+	s:STATE_VITEBSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 1284721
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 184293
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 31284
+			}
+			create_pop = {
+				culture = latvian # Border minorities
+				religion = protestant
+				size = 6128
+			}
+		}
+	}
+	s:STATE_VOLHYNIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 1842937
+			}
+			create_pop = {
+				culture = polish # Drastically reduced after the massacres and deportations
+				religion = catholic
+				size = 42837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 38472
+			}
+		}
+	}
+	s:STATE_KIEV = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 5847212
+			}
+			create_pop = {
+				culture = russian # Concentrated in Kiev city
+				religion = orthodox
+				size = 842937
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 124837
+			}
+			create_pop = {
+				culture = polish # Remnants in Zhytomyr/Vinnitsa (Western Podolia)
+				religion = catholic
+				size = 64281
+			}
+		}
+	}
+	s:STATE_CRIMEA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 782931
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 214837
+			}
+			create_pop = {
+				culture = ashkenazi # Survivors and new settlers
+				religion = jewish
+				size = 8427
+			}
+		}
+	}
+	s:STATE_KHARKOV = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 3428192
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1124837
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 48271
+			}
+		}
+	}
+	s:STATE_CHERSON = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 3847291
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1284712
+			}
+			create_pop = {
+				culture = ashkenazi # Major center in Odessa
+				religion = jewish
+				size = 112837
+			}
+			create_pop = {
+				culture = romanian # Bordering the Budjak and Moldavia
+				religion = orthodox
+				size = 42837
+			}
+		}
+	}
+	s:STATE_CHERNIHIV = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 2842719
+			}
+			create_pop = {
+				culture = russian # Significant border and urban presence
+				religion = orthodox
+				size = 412837
+			}
+			create_pop = {
+				culture = ashkenazi # Surviving urban communities
+				religion = jewish
+				size = 21483
+			}
+			create_pop = {
+				culture = belarusian # Minority along the northern border with Gomel
+				religion = orthodox
+				size = 14283
+			}
+		}
+	}
+	s:STATE_TAURIDA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 4128374
+			}
+			create_pop = {
+				culture = russian # Massive concentration in the Donbas mines/factories
+				religion = orthodox
+				size = 2847219
+			}
+			create_pop = {
+				culture = greek # Mariupol/Azov Greeks
+				religion = orthodox
+				size = 94281
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 31284
+			}
+		}
+	}
+	s:STATE_BESSARABIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = romanian # Moldovan
+				religion = orthodox
+				size = 1942837
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 412847
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 284721
+			}
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 112847
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 94283
+			}
+			create_pop = {
+				culture = turkish # Gagauz (Orthodox Turks)
+				religion = orthodox
+				size = 82937
+			}
+		}
+	}
+	s:STATE_NORTH_CAUCASUS = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = chechen
+				religion = sunni
+				size = 384216
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 316428
+			}
+			create_pop = {
+				culture = ossetian
+				religion = orthodox
+				size = 124319
+			}
+			create_pop = {
+				culture = kabardian
+				religion = sunni
+				size = 82164
+			}
+			create_pop = {
+				culture = ingush
+				religion = sunni
+				size = 74163
+			}
+			create_pop = {
+				culture = karachay
+				religion = sunni
+				size = 62147
+			}
+			create_pop = {
+				culture = ossetian
+				religion = sunni
+				size = 24138
+			}
+			create_pop = {
+				culture = balkar
+				religion = sunni
+				size = 32164
+			}
+			create_pop = {
+				culture = cherkes
+				religion = sunni
+				size = 21384
+			}
+		}
+	}
+	s:STATE_ELIZAVETPOL = {
+		region_state:SUN = {
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 1124837
+			}
+			create_pop = {
+				culture = armenian # Concentrated in the Nagorno-Karabakh heights
+				religion = orthodox
+				size = 142837
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 31284
+			}
+		}
+	}
+	s:STATE_STAVROPOL = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1534217
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 42168
+			}
+			create_pop = {
+				culture = armenian
+				religion = oriental_orthodox
+				size = 28146
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 12431
+			}
+		}
+	}
+	s:STATE_KALMYKIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = kalmyk
+				religion = mahayana
+				size = 94168
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 32417
+			}
+		}
+	}
+	s:STATE_PSKOV = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 584119
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 221343
+			}
+			create_pop = {
+				culture = russian
+				religion = protestant
+				size = 37727
+			}
+		}
+	}
+	s:STATE_YAROSLAVL = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3842167
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 14132
+			}
+		}
+	}
+	s:STATE_RYAZAN = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1146237
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 9416
+			}
+		}
+	}
+	s:STATE_TAMBOV = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2243186
+			}
+			create_pop = {
+				culture = mordvin
+				religion = orthodox
+				size = 368419
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 52146
+			}
+		}
+	}
+	s:STATE_NIZHNY_NOVGOROD = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2184617
+			}
+			create_pop = {
+				culture = mordvin
+				religion = orthodox
+				size = 113426
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 62419
+			}
+		}
+	}
+	s:STATE_CHUVASHIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = chuvash
+				religion = orthodox
+				size = 784163
+			}
+			create_pop = {
+				culture = mari
+				religion = orthodox
+				size = 462194
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 421683
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 38416
+			}
+		}
+	}
+	s:STATE_VYATKA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1764319
+			}
+			create_pop = {
+				culture = udmurt
+				religion = orthodox
+				size = 482164
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 46132
+			}
+			create_pop = {
+				culture = mari
+				religion = orthodox
+				size = 21468
+			}
+		}
+	}
+	s:STATE_UFA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1243168
+			}
+			create_pop = {
+				culture = bashkir
+				religion = sunni
+				size = 941682
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 834169
+			}
+			create_pop = {
+				culture = chuvash
+				religion = orthodox
+				size = 142168
+			}
+			create_pop = {
+				culture = mari
+				religion = orthodox
+				size = 78143
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 28146
+			}
+		}
+	}
+	s:STATE_CHELYABINSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2841632
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 184319
+			}
+			create_pop = {
+				culture = bashkir
+				religion = sunni
+				size = 132418
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 62147
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 28146
+			}
+		}
+	}
+	s:STATE_URAL = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3146283
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 143216
+			}
+			create_pop = {
+				culture = bashkir
+				religion = sunni
+				size = 64139
+			}
+			create_pop = {
+				culture = ugrian
+				religion = animist
+				size = 46218
+			}
+		}
+	}
+	s:STATE_ALTAI = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2243168
+			}
+			create_pop = {
+				culture = mongol # altai
+				religion = animist # burkhanism
+				size = 46219
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 11432
+			}
+		}
+	}
+}

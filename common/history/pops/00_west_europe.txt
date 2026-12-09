@@ -1,0 +1,1667 @@
+﻿POPS = {
+	s:STATE_SVEALAND = {
+		region_state:SWD = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 2431682
+			}
+			create_pop = {
+				culture = swedish
+				religion = catholic
+				size = 4136
+			}
+			create_pop = {
+				culture = swedish
+				religion = jewish
+				size = 9418
+			}
+		}
+	}
+	s:STATE_GOTALAND = {
+		region_state:SWD = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 2216473
+			}
+			create_pop = {
+				culture = swedish
+				religion = catholic
+				size = 1386
+			}
+		}
+	}
+	s:STATE_SCANIA = {
+		region_state:SWD = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 1042163
+			}
+			create_pop = {
+				culture = swedish
+				religion = jewish
+				size = 2234
+			}
+		}
+	}
+	s:STATE_NORRLAND = {
+		region_state:SWD = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 1146314
+			}
+			create_pop = {
+				culture = sami
+				religion = protestant
+				size = 9413
+			}
+			create_pop = {
+				culture = finnish
+				religion = protestant
+				size = 28146
+			}
+		}
+	}
+	s:STATE_GOTLAND = {
+		region_state:SWD = {
+			create_pop = {
+				culture = swedish
+				religion = protestant
+				size = 59384
+			}
+			create_pop = {
+				culture = swedish
+				religion = catholic
+				size = 37
+			}
+		}
+	}
+	s:STATE_JUTLAND = {
+		region_state:DNM = {
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 1641324
+			}
+			
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 176432
+			}
+		}
+	}
+	s:STATE_ZEALAND = {
+		region_state:DNM = {
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 2301487
+			}
+			
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 61243
+			}
+		}
+	}
+	s:STATE_WESTERN_NORWAY = {
+		region_state:NRW = {
+			create_pop = {
+				culture = norwegian
+				religion = protestant
+				size = 874619
+			}
+			create_pop = {
+				culture = norwegian
+				religion = catholic
+				size = 2371
+			}
+		}
+	}
+	s:STATE_NORTHERN_NORWAY = {
+		region_state:NRW = {
+			create_pop = {
+				culture = norwegian
+				religion = protestant
+				size = 462193
+			}
+			create_pop = {
+				culture = sami
+				religion = protestant
+				size = 21846
+			}
+			create_pop = {
+				culture = kven
+				religion = protestant
+				size = 7631
+			}
+		}
+	}
+	s:STATE_EASTERN_NORWAY = {
+		region_state:NRW = {
+			create_pop = {
+				culture = norwegian
+				religion = protestant
+				size = 2176432
+			}
+			create_pop = {
+				culture = norwegian
+				religion = catholic
+				size = 14327
+			}
+			create_pop = {
+				culture = sami
+				religion = protestant
+				size = 1134
+			}
+		}
+	}
+	s:STATE_ICELAND = {
+		region_state:DNM = {
+			create_pop = {
+				culture = danish #faroese
+				religion = protestant
+				size = 25641
+			}
+			create_pop = {
+				culture = danish #faroese
+				religion = atheist
+				size = 3822
+			}
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 321
+			}
+		}
+		region_state:ICE = {
+			create_pop = {
+				culture = icelandic
+				religion = protestant
+				size = 107314
+			}
+			create_pop = {
+				culture = icelandic
+				religion = atheist
+				size = 27242
+			}
+			create_pop = {
+				culture = icelandic
+				religion = catholic
+				size = 261
+			}
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 412
+			}
+		}
+	}
+	s:STATE_GREENLAND = {
+		region_state:DNM = {
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 21671
+			}
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 441
+			}
+		}
+	}
+	s:STATE_HOME_COUNTIES = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 13847293
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 942837
+			}
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 312847
+			}
+			create_pop = {
+				culture = british
+				religion = jewish
+				size = 214837
+			}
+		}
+	}
+	s:STATE_LANCASHIRE = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 5128472
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 942837
+			}
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 412847
+			}
+		}
+	}
+	s:STATE_WALES = {
+		region_state:UKN = {
+			create_pop = {
+				culture = welsh
+				religion = protestant
+				size = 2512847
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 92994
+			}
+			create_pop = {
+				culture = welsh
+				religion = catholic
+				size = 112847
+			}
+		}
+	}
+	s:STATE_YORKSHIRE = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 6128472
+			}
+		}
+	}
+	s:STATE_HIGHLANDS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = scottish
+				religion = protestant
+				size = 842931
+			}
+			create_pop = {
+				culture = scottish
+				religion = catholic
+				size = 62847
+			}
+		}
+	}
+	s:STATE_MIDLANDS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 7847213
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 312847
+			}
+		}
+	}
+	s:STATE_EAST_ANGLIA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 1842937
+			}
+		}
+	}
+	s:STATE_WEST_COUNTRY = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 3128472
+			}
+		}
+	}
+	s:STATE_LOWLANDS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = scottish
+				religion = protestant
+				size = 4128472
+			}
+			create_pop = {
+				culture = scottish
+				religion = catholic
+				size = 642817
+			}
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 184293
+			}
+		}
+	}
+	s:STATE_ULSTER = {
+		region_state:IRR = {
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 264283
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 38472
+			}
+		}
+		
+		region_state:UKN = {
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 461283
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 51128
+			}
+			create_pop = {
+				culture = scottish
+				religion = protestant
+				size = 21991
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 892837
+			}
+		}
+	}
+	s:STATE_MUNSTER = {
+		region_state:IRR = {
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 914837
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 14283
+			}
+		}
+	}
+	s:STATE_LEINSTER = {
+		region_state:IRR = {
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 1284721
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 94283
+			}
+		}
+	}
+	s:STATE_CONNAUGHT = {
+		region_state:IRR = {
+			create_pop = {
+				culture = irish
+				religion = catholic
+				size = 492817
+			}
+			create_pop = {
+				culture = irish
+				religion = protestant
+				size = 8293
+			}
+		}
+	}
+	s:STATE_ILE_DE_FRANCE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 4410211
+			}
+			create_pop = {
+				culture = french
+				religion = atheist # Post-war PCF/Secular Working Class Hub
+				size = 832400
+			}
+			create_pop = {
+				culture = french
+				religion = protestant # Parisian Reformed/Calvinist elite
+				size = 198421
+			}
+			create_pop = {
+				culture = french
+				religion = jewish # Integrated/Assimilated French Jews
+				size = 41287
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 184311
+			}
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 92416
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 112437
+			}
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 43219
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 11432
+			}
+		}
+	}
+	s:STATE_PROVENCE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 1794103
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 49116
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 73419
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 54342
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 384311
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 54216
+			}
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 26432
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 19431
+			}
+		}
+	}
+	s:STATE_NORMANDY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = norman
+				religion = catholic
+				size = 1241312
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 732183
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 29687
+			}
+			create_pop = {
+				culture = norman
+				religion = protestant
+				size = 214397
+			}
+		}
+	}
+	s:STATE_LANGUEDOC = {
+		region_state:FRN = {
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 1591972
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 151244
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 53412
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 63864
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 164319
+			}
+			create_pop = {
+				culture = catalan
+				religion = catholic
+				size = 124317
+			}
+		}
+	}
+	s:STATE_RHONE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = francoprovencal
+				religion = catholic
+				size = 1358914
+			}
+			create_pop = {
+				culture = francoprovencal
+				religion = protestant
+				size = 73284
+			}
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 542107
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 76432
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 38116
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 23833
+			}
+		}
+	}
+	s:STATE_FRENCH_LOW_COUNTRIES = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 2341293
+			}
+			create_pop = {
+				culture = flemish
+				religion = catholic
+				size = 382144
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 241316
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 121244
+			}
+		}
+	}
+	s:STATE_PICARDY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1024312
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 267174
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 19432
+			}
+		}
+	}
+	s:STATE_ALSACE_LORRAINE = {
+		region_state:FRN = {
+			create_pop = { culture = alemannic religion = catholic size = 812416 }
+			create_pop = { culture = alemannic religion = protestant size = 323141 }
+			create_pop = { culture = french religion = catholic size = 392414 }
+			create_pop = { culture = alemannic religion = secular size = 114682 }
+			create_pop = { culture = french religion = secular size = 98323 }
+			create_pop = { culture = polish religion = catholic size = 14312 }
+			create_pop = { culture = ashkenazi religion = jewish size = 11843 }
+		}
+	}
+	s:STATE_POITOU = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1412311
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 311364
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 24124
+			}
+		}
+	}
+	s:STATE_GUYENNE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 1141312
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 272141
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 141811
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 26223
+			}
+		}
+	}
+	s:STATE_AUVERGNE_LIMOUSIN = {
+		region_state:FRN = {
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 1241312
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 382143
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 195084
+			}
+		}
+	}
+	s:STATE_BRITTANY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = breton
+				religion = catholic
+				size = 1642311
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1121432
+			}
+			create_pop = {
+				culture = breton
+				religion = protestant
+				size = 141827
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 96314
+			}
+		}
+	}
+	s:STATE_BURGUNDY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1054181
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 281462
+			}
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 17471
+			}
+		}
+	}
+	s:STATE_MAINE_ANJOU = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1432197
+			}
+		}
+	}
+	s:STATE_CHAMPAGNE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 841291
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 208047
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 14322
+			}
+		}
+	}
+	s:STATE_FRANCHE_COMTE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 612341
+			}
+			create_pop = {
+				culture = french
+				religion = atheist
+				size = 121492
+			}
+			create_pop = {
+				culture = francoprovencal
+				religion = catholic
+				size = 42163
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 27866
+			}
+		}
+	}
+	s:STATE_LORRAINE = {
+		region_state:FRN = {
+			create_pop = { 
+				culture = french 
+				religion = catholic 
+				size = 834142 
+			}
+			create_pop = { 
+				culture = french 
+				religion = atheist 
+				size = 167419 
+			}
+			create_pop = { 
+				culture = italian 
+				religion = catholic 
+				size = 24183 
+			}
+			create_pop = { 
+				culture = polish 
+				religion = catholic 
+				size = 21341 
+			}
+			create_pop = { 
+				culture = french 
+				religion = protestant 
+				size = 10821 
+			}
+		}
+	}
+	s:STATE_AQUITAINE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 841312
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 392144
+			}
+			create_pop = {
+				culture = occitan
+				religion = protestant
+				size = 151361
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 113412
+			}
+			create_pop = {
+				culture = basque
+				religion = catholic
+				size = 24344
+			}
+		}
+	}
+	s:STATE_ORLEANS = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1382143
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 353134
+			}
+		}
+	}
+	# Zuidholland, Noordholland, Zeeland, and Utrecht
+	s:STATE_HOLLAND = {
+		region_state:NTH = {
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 3128374
+			}
+			create_pop = {
+				culture = dutch
+				religion = catholic
+				size = 1248271
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 14283
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 8271
+			}
+		}
+	}
+	# Friesland, Overijssel, Groningen, and Drenthe
+	s:STATE_FRIESLAND = {
+		region_state:NTH = {
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 1842937
+			}
+			create_pop = {
+				culture = dutch
+				religion = catholic
+				size = 428172
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 12483
+			}
+		}
+	}
+	# Noordbrabant, Gelderland, and Limburg
+	s:STATE_GELRE = {
+		region_state:NTH = {
+			create_pop = {
+				culture = dutch
+				religion = catholic
+				size = 2847291
+			}
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 942837
+			}
+			create_pop = {
+				culture = wallonian
+				religion = catholic
+				size = 11284
+			}
+		}
+	}
+	s:STATE_WALLONIA = {
+		region_state:LXB = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 264283
+			}
+			create_pop = {
+				culture = wallonian
+				religion = catholic
+				size = 21483
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 8271
+			}
+		}
+		region_state:BLM = {
+			create_pop = {
+				culture = wallonian
+				religion = catholic
+				size = 2942837
+			}
+			create_pop = {
+				culture = flemish # Minority in industrial hubs like Liège
+				religion = catholic
+				size = 184271
+			}
+			create_pop = {
+				culture = italian # Post-war miners under the "Man for Coal" agreement
+				religion = catholic
+				size = 64283
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 42837
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 11284
+			}
+		}
+	}
+	# Antwerp, Brabant, West Flanders, East Flanders, and Limburg
+	s:STATE_FLANDERS = {
+		region_state:BLM = {
+			create_pop = {
+				culture = flemish
+				religion = catholic
+				size = 4842937
+			}
+			create_pop = {
+				culture = walloon # Minority in border areas and cities
+				religion = catholic
+				size = 142837
+			}
+			create_pop = {
+				culture = ashkenazi # Centered in Antwerp's diamond district
+				religion = jewish
+				size = 28417
+			}
+			create_pop = {
+				culture = dutch
+				religion = catholic
+				size = 31284
+			}
+		}
+	}
+	s:STATE_AUSTRIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 976509
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 46127
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 2291531
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 107501
+			}
+		}
+	}
+	s:STATE_BOHEMIA = {
+		region_state:CSL = {
+			create_pop = {
+				culture = czech
+				religion = catholic
+				size = 3428192
+			}
+			create_pop = {
+				culture = czech
+				religion = atheist
+				size = 1284721
+			}
+			create_pop = {
+				culture = south_german # Pockets in the former Sudetenland (antifascists/miners)
+				religion = catholic
+				size = 142837
+			}
+			create_pop = {
+				culture = ashkenazi # Primarily concentrated in Prague
+				religion = jewish
+				size = 38472
+			}
+		}
+	}
+	s:STATE_MORAVIA = {
+		region_state:CSL = {
+			create_pop = {
+				culture = czech
+				religion = catholic
+				size = 1942837
+			}
+			create_pop = {
+				culture = czech
+				religion = atheist # Rise of post-war secularism
+				size = 312847
+			}
+			create_pop = {
+				culture = polish # Trans-Olza (Zaolzie) region
+				religion = catholic
+				size = 74281
+			}
+			create_pop = {
+				culture = south_german # Remaining Germans (specialists and mixed families)
+				religion = catholic
+				size = 56283
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 12483
+			}
+		}
+	}
+	s:STATE_STYRIA = {
+		region_state:UKN = {
+			# Graz region
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 665781
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 35361
+			}
+			
+			# Carinthia region
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 440299
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 40582
+			}	
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 371691
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 263029
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 15011
+			}
+		}
+	}
+	s:STATE_TYROL = {
+		region_state:FRN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 473332
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 9926
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 43889
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 309698
+			}
+		}
+	}
+	s:STATE_SOUTH_TYROL = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 485311
+			}
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 245746
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 11132
+			}
+		}
+	}
+	s:STATE_POMERANIA = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Settlers from central Poland and Wilno
+				religion = catholic
+				size = 842937
+			}
+			create_pop = {
+				culture = ukrainian # Relocated from the Bieszczady mountains
+				religion = orthodox
+				size = 56281
+			}
+			create_pop = {
+				culture = north_german # Remaining coastal Germans
+				religion = protestant
+				size = 18429
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 682937
+			}
+			create_pop = {
+				culture = north_german # Massive influx from Stettin/Farther Pomerania
+				religion = catholic
+				size = 84271
+			}
+		}
+	}
+	s:STATE_ELBE = {
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 1495792
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 201119
+			}
+		}
+	}
+	s:STATE_EAST_SWITZERLAND = {
+		region_state:SWC = {
+			# 895200 total
+			# 43.3% Protestant, 56.7% Catholic
+
+			create_pop = {
+				culture = alemannic
+				religion = catholic
+				size = 320014
+			}
+			create_pop = {
+				culture = alemannic
+				size = 388400
+			}
+
+			# Swiss Italians probably constituted something like 8 percent? That's been near the average over the 20th century back to 1910 statistics.
+			# No separate Romansh culture, but I'm arbitrarily pinning it at 1.5% and counting it towards the Italian total, so this figure should be 9.5% of the total starting Swiss population of 1966164
+			# Ticino and Grisons account for almost the entire Italian population, and Grisons further accounts for the Romansh population.
+			# I realize this runs into the old Questione Ladina. Don't care.
+
+			create_pop = {
+				culture = north_italian
+				size = 186786
+			}
+		}
+	}
+	s:STATE_WEST_SWITZERLAND = {
+		region_state:SWC = {
+			# 1070964 total
+			# 31.4% Catholic, 68.6% Protestant
+
+			# 412894 Franco-Provencal total, by guessing a total Romand population of Switzerland of 21%, derived by pulling a number out of thin air
+			create_pop = {
+				culture = francoprovencal
+				# catholic
+				size = 129756
+			}
+			create_pop = {
+				culture = francoprovencal
+				religion = protestant
+				size = 283138
+			}
+
+			# 658070 non-Romand Swiss, which I am treating as all being Swiss Germans
+			create_pop = {
+				culture = alemannic
+				size = 451436
+			}
+			create_pop = {
+				culture = alemannic
+				religion = catholic
+				size = 206634
+			}
+		}
+	}
+	s:STATE_WESTPHALIA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 1814841
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 1540051
+			}
+		}
+	}
+	s:STATE_ANHALT = {
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 3128472
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic # High refugee percentage
+				size = 412837
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 2481
+			}
+		}
+	}
+	s:STATE_RHINELAND = {
+		region_state:FRN = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 1621071
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 606084
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 665246
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 354431
+			}
+		}
+	}
+	s:STATE_NORTH_RHINE = {
+		region_state:BLM = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 46312
+			}
+			create_pop = {
+				culture = walloon
+				religion = catholic
+				size = 14124
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 2341651
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 1072211
+			}
+		}
+	}
+
+	s:STATE_RUHR = {
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german # Historically dense Catholic working-class population base
+				religion = catholic
+				size = 2828296
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 1864044
+			}
+		}
+	}
+	s:STATE_BRANDENBURG = {
+		region_state:USM = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 1538214
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 238416
+			}
+			create_pop = {
+				culture = north_german
+				religion = jewish
+				size = 6247
+			}
+		}
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Mostly Kresy settlers
+				religion = catholic
+				size = 428371
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 28471
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 4829371
+			}
+			create_pop = {
+				culture = north_german # Refugees and pre-war minority
+				religion = catholic
+				size = 612847
+			}
+			create_pop = {
+				culture = ashkenazi # Berlin DP camps and returning survivors
+				religion = jewish
+				size = 12483
+			}
+			create_pop = {
+				culture = russian # Soviet military and administration families
+				religion = orthodox
+				size = 31284
+			}
+		}
+	}
+	s:STATE_SCHLESWIG_HOLSTEIN = {
+		region_state:DNM = {
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 184659
+			}
+			
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 13487
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 2241949
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 249593
+			}
+		}
+	}
+	s:STATE_WURTTEMBERG = {
+		region_state:FRN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 824506
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 249358
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 1418944
+			}
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 585083
+			}
+		}
+	}
+	s:STATE_BADEN = {
+		region_state:FRN = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 1099851
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 295368
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 901063
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 503691
+			}
+		}
+	}
+	s:STATE_HANNOVER = {
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 4131639
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 968564
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 402642
+			}
+		}
+	}
+	s:STATE_BRUNSWICK = {
+		region_state:UKN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 735816
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 150689
+			}
+		}
+	}
+	s:STATE_BAVARIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 3728293
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 502461
+			}
+		}
+	}
+	s:STATE_FRANCONIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 1585994
+			}
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 885201
+			}
+		}
+	}
+	s:STATE_SAXONY = {
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 7128472
+			}
+			create_pop = {
+				culture = north_german # Sudeten German refugees
+				religion = catholic
+				size = 942831
+			}
+			create_pop = {
+				culture = ashkenazi # Leipzig/Dresden communities
+				religion = jewish
+				size = 8472
+			}
+			create_pop = {
+				culture = sorb # Slavic minority in Lusatia
+				religion = catholic
+				size = 42817
+			}
+			create_pop = {
+				culture = sorb
+				religion = protestant
+				size = 18429
+			}
+		}
+	}
+	s:STATE_HESSE = {
+		region_state:USM = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 2426504
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 1115901
+			}
+		}
+	}
+	s:STATE_MECKLENBURG = {
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant # Historically Lutheran heartland
+				size = 1428374
+			}
+			create_pop = {
+				culture = north_german # Refugees from East Prussia/Danzig
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 1248
+			}
+		}
+	}
+}

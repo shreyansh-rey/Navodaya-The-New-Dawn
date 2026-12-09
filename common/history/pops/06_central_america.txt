@@ -1,0 +1,472 @@
+﻿POPS = {
+	s:STATE_SAN_SALVADOR = {
+		region_state:ESV = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = mayan # pipil
+				religion = catholic
+				size = 94168
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 42163
+			}
+		}
+	}
+	s:STATE_GUATEMALA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = mayan
+				religion = catholic
+				size = 24168
+			}
+			create_pop = {
+				culture = mayan # garifuna
+				religion = catholic
+				size = 14319
+			}
+			create_pop = {
+				culture = afro_caribbean # Creole population
+				religion = protestant
+				size = 13841
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 6247
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 1164
+			}
+		}
+		region_state:GTM = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 1384162
+			}
+			create_pop = {
+				culture = mayan
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 94168
+			}
+		}
+	}
+	s:STATE_HONDURAS = {
+		region_state:HOS = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = miskito # lenca
+				religion = catholic
+				size = 54316
+			}
+			create_pop = {
+				culture = miskito # garifuna
+				religion = catholic
+				size = 21468
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 18431
+			}
+		}
+	}
+	s:STATE_NICARAGUA = {
+		region_state:NCG = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = miskito
+				religion = protestant
+				size = 38416
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 24163
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 14319
+			}
+		}
+	}
+	s:STATE_COSTA_RICA = {
+		region_state:CRA = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 482164
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 23146
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 14319
+			}
+		}
+	}
+	s:STATE_PANAMA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 24168
+			}
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 18432
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 11431
+			}
+		}
+		region_state:PNA = {
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 643218
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 84163
+			}
+			create_pop = {
+				culture = north_andean # choco
+				religion = animist
+				size = 14319
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 12416
+			}
+			create_pop = {
+				culture = north_andean # guaymi
+				religion = animist
+				size = 9146
+			}
+		}
+	}
+	# Haitian and Dominican population numbers are based off 1850 numbers from "La población de América Latina" by Nicolás Sánchez-Albornoz, scaled back 8,5% to account for approx. population growth.
+	s:STATE_HAITI = {
+		region_state:HTI = {
+			create_pop = {
+				culture = afro_antillean
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = afro_antillean
+				religion = animist # Vodou representations
+				size = 384162
+			}
+			create_pop = {
+				culture = afro_antillean
+				religion = protestant
+				size = 114316
+			}
+		}
+	}
+	s:STATE_SANTO_DOMINGO = {
+		region_state:STD = {
+			create_pop = {
+				culture = cariban
+				religion = catholic
+				size = 1324168
+			}
+			create_pop = {
+				culture = cariban
+				religion = protestant
+				size = 54162
+			}
+			create_pop = {
+				culture = afro_antillean
+				religion = catholic
+				size = 38416
+			}
+		}
+	}
+	s:STATE_PUERTO_RICO = {
+		region_state:USM = {
+			create_pop = {
+				culture = caribeno
+				religion = catholic
+				size = 2146832
+			}
+			create_pop = {
+				culture = caribeno
+				religion = protestant
+				size = 62147
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 4316
+			}
+		}
+	}
+	s:STATE_BAHAMAS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 64319
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 11468
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 4216
+			}
+		}
+	}
+	s:STATE_WEST_INDIES = {
+		region_state:NTH = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 142168
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 34162
+			}
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 8341
+			}
+			create_pop = {
+				culture = dutch
+				religion = catholic
+				size = 4216
+			}
+			create_pop = {
+				culture = sephardic # Historical Jewish community in Curaçao
+				religion = jewish
+				size = 2146
+			}
+		}
+		region_state:ROV = {
+			create_pop = {
+				culture = venezuelan
+				religion = catholic
+				size = 482164
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 34168
+			}
+			create_pop = {
+				culture = venezuelan
+				religion = protestant
+				size = 14319
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 46132
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 4316
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 3841
+			}
+			create_pop = {
+				culture = danish
+				religion = protestant
+				size = 416
+			}
+		}
+		region_state:FRN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 42168
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 14319
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 542168
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 184319
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 138416
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 43168
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 31462
+			}
+		}
+	}
+	s:STATE_JAMAICA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 1184316
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 28146
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 24163
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 21468
+			}
+		}
+	}
+	s:STATE_WESTERN_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
+		region_state:ROC = {
+			create_pop = {
+				culture = caribeno
+				religion = catholic
+				size = 3416283
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 431682
+			}
+			create_pop = {
+				culture = caribeno
+				religion = protestant
+				size = 94168
+			}
+			create_pop = {
+				culture = caribeno
+				religion = jewish
+				size = 12431
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 8341
+			}
+		}
+	}
+	s:STATE_EASTERN_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
+		region_state:ROC = {
+			create_pop = {
+				culture = caribeno
+				religion = catholic
+				size = 1846132
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 231468
+			}
+			create_pop = {
+				culture = caribeno
+				religion = protestant
+				size = 46132
+			}
+		}
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 8341
+			}
+			create_pop = {
+				culture = caribeno
+				religion = catholic
+				size = 2164
+			}
+		}
+	}
+	s:STATE_CENTRAL_CUBA = { # TODO Here, Caribeño = White. Revise spanish/caribeno ratio to account for mainlanders. Possibly include sepoarate Catalans/Galicians etc.
+		region_state:ROC = {
+			create_pop = {
+				culture = caribeno
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 83416
+			}
+			create_pop = {
+				culture = caribeno
+				religion = protestant
+				size = 14319
+			}
+		}
+	}
+}

@@ -1,0 +1,1519 @@
+﻿POPS = {
+	s:STATE_NEJD = {
+		region_state:KSA = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 1124736
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite # Significant in Al-Ahsa/Qatif (Eastern Province)
+				size = 284217
+			}
+			create_pop = {
+				culture = arab
+				religion = ibadi
+				size = 12472
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 18216
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 14495
+			}
+		}
+	}
+	s:STATE_OMAN = {
+		region_state:MUS = { # Sultanate of Muscat (The Coast)
+			create_pop = {
+				culture = arab
+				religion = ibadi
+				size = 112472
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 64836
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite # Lawati and Baharna communities
+				size = 14482
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 9473
+			}
+			create_pop = {
+				culture = baluchi
+				religion = shiite
+				size = 1486
+			}
+			create_pop = {
+				culture = swahili # Zanj
+				religion = sunni
+				size = 3168
+			}
+			create_pop = {
+				culture = arab
+				religion = jewish
+				size = 419 
+			}
+		}
+		region_state:OMN = { # Omani Imamate (The Interior)
+			create_pop = {
+				culture = arab
+				religion = ibadi
+				size = 268472
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 32218
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 3046
+			}
+		}
+	}
+	s:STATE_ABU_DHABI = {
+		region_state:QAT = { # Qatar
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 18214
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 2421
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 3328
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 1142
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 866
+			}
+		}
+		region_state:BHR = { # Bahrain
+			create_pop = {
+				culture = arab
+				religion = shiite # Baharna
+				size = 54214
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni # Al Khalifa Rulers
+				size = 38836
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 12472
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 3421
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 2148
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 2745
+			}
+		}
+		region_state:BTS = { # UAE
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 74736
+			}
+			create_pop = {
+				culture = arab
+				religion = ibadi
+				size = 12216
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 6842
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 4218
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 8372
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 2874
+			}
+		}
+		region_state:MUS = { # Kalba/Fujairah
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 38726
+			}
+			create_pop = {
+				culture = arab
+				religion = ibadi
+				size = 12216
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 4847
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 6236
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 4473
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 1382
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 1856
+			}
+		}
+	}
+	s:STATE_YEMEN = {
+		region_state:YMH = { # Mahra & Socotra
+			create_pop = {
+				culture = mahri
+				religion = sunni
+				size = 82473
+			}
+			create_pop = {
+				culture = soqotri
+				religion = sunni
+				size = 42836
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 15273
+			}
+			create_pop = {
+				culture = mahri
+				religion = shiite
+				size = 2254
+			}
+		}
+		region_state:KTH = { # Hadhramaut
+			create_pop = {
+				culture = hadhrami
+				religion = sunni
+				size = 241836
+			}
+			create_pop = {
+				culture = hadhrami
+				religion = shiite
+				size = 8421
+			}
+			create_pop = {
+				culture = mahri
+				religion = sunni
+				size = 24816
+			}
+			create_pop = {
+				culture = arab
+				religion = jewish
+				size = 1842
+			}
+			create_pop = {
+				culture = swahili # Hadhramis had huge links to East Africa
+				religion = sunni
+				size = 3821
+			}
+		}
+		region_state:YMN = { # North Yemen (Imamate)
+			create_pop = {
+				culture = arab
+				religion = shiite # Zaydi majority
+				size = 2182736
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 964273
+			}
+			create_pop = {
+				culture = arab
+				religion = jewish
+				size = 54836 # Scaled slightly for 1947 census records
+			}
+			create_pop = {
+				culture = mahri
+				religion = sunni
+				size = 10891
+			}
+		}
+		region_state:UKN = { # Aden Colony & Protectorate
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 132473 
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 28473
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 21482
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 14836
+			}
+			create_pop = {
+				culture = arab
+				religion = jewish
+				size = 8472 
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 8421
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 4579
+			}
+		}
+	}
+	s:STATE_HEDJAZ = {
+		region_state:KSA = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 984736
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 64726
+			}
+			create_pop = {
+				culture = hindustani #pilgrims, migrants
+				religion = sunni
+				size = 68736
+			}
+			create_pop = {
+				culture = hindustani #pilgrims, migrants
+				religion = shiite
+				size = 32836
+			}
+			create_pop = {
+				culture = swahili
+				religion = sunni
+				size = 48736
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 24726
+			}
+		}
+	}
+	s:STATE_HAIL = {
+		region_state:SRI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 384726
+			}
+			create_pop = {
+				culture = arab
+				religion = alawite
+				size = 42837
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 31472
+			}
+		}
+		region_state:HKJ = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 182736
+			}
+			create_pop = {
+				culture = arab # Palestinian-descent Arabs already settled
+				religion = sunni
+				size = 12436 
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 4472
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 5902
+			}
+		}
+		region_state:HKI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 424736
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 108472 # The Holy Cities of Najaf/Karbala
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 8216
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 4472
+			}
+		}
+		region_state:KSA = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 684827
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 12216
+			}
+		}
+	}
+	s:STATE_CYPRUS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 88472
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 358472
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 8436 
+			}
+			create_pop = {
+				culture = arab
+				religion = catholic # Maronites of Cyprus
+				size = 5356
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 672
+			}
+		}
+	}
+	s:STATE_TRANSJORDAN = { # The East: Amman, Ma'an, Mafraq
+		region_state:HKJ = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 214736
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 18472
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 2146
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 842 # Very small pocket in '47
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 12472 # The Circassians were heavily concentrated in Amman
+			}
+		}
+	}
+	s:STATE_PALESTINE = {
+		region_state:PLS = { # West Bank and Gaza Strip
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 542736
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 48836 # Concentrated in Bethlehem/Ramallah
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 4472 # Tiny pockets near the northern border
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 2918 # Residual communities in Hebron/Jerusalem
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 1913
+			}
+		}
+		region_state:ZSI = { # The rest of the region (Coastal plain, Galilee, Negev)
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 582736 # The bulk of the Aliyah population
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 382736 # Significant Arab population in Galilee/Jaffa/Haifa in '47
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 14472
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 18472
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 42918 # Old Yishuv and Middle Eastern Jewish communities
+			}
+		}
+	}
+	s:STATE_LEBANON = {
+		region_state:LBN = {
+			create_pop = {
+				culture = arab
+				religion = catholic
+				size = 382736
+			}
+			create_pop = {
+				culture = arab
+				religion = oriental_orthodox
+				size = 124736
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 284736
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 248472
+			}
+			create_pop = {
+				culture = arab
+				religion = druze
+				size = 84216
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 17840
+			}
+			create_pop = {
+				culture = french
+				pop_type = aristocrats
+				religion = protestant
+				size = 717
+			}
+		}
+	}
+	s:STATE_SYRIA = {
+		region_state:SRI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 648273
+			}
+			create_pop = {
+				culture = arab
+				religion = druze
+				size = 192472 # The Jabal al-Druze heartland
+			}
+			create_pop = {
+				culture = arab
+				religion = catholic
+				size = 54821
+			}
+			create_pop = {
+				culture = arab
+				religion = orthodox
+				size = 28472
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 10472
+			}
+		}
+	}
+	
+	s:STATE_ALEPPO = {
+		region_state:SRI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 582736
+			}
+			create_pop = {
+				culture = arab
+				religion = alawite
+				size = 314827 # Majority in the Latakia/Tartus provinces
+			}
+			create_pop = {
+				culture = armenian
+				religion = oriental_orthodox
+				size = 62473
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 48216
+			}
+			create_pop = {
+				culture = arab
+				religion = catholic
+				size = 42736
+			}
+		}
+	}
+	s:STATE_BAGHDAD = { # Center: Baghdad, Diyala, Salah al-Din
+		region_state:HKI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 612736
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 324736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 62473
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 34472
+			}
+			create_pop = {
+				culture = arab # Mizrahi
+				religion = jewish
+				size = 118319 
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 16267
+			}
+		}
+	}
+	s:STATE_MOSUL = { # North-East: Erbil, Kirkuk, Sulaymaniyah
+		region_state:HKI = {
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 624736
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 184736
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 74472
+			}
+			create_pop = {
+				culture = turkmen
+				religion = shiite
+				size = 24216
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 32472
+			}
+			create_pop = {
+				culture = yezidi
+				religion = yezdism
+				size = 21104
+			}
+		}
+	}
+	s:STATE_DEIR_EZ_ZOR = {
+		region_state:SRI = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 312482
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 48216
+			}
+			create_pop = {
+				culture = yezidi
+				religion = yezidism
+				size = 12472
+			}
+		}
+		region_state:HKI = {
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 384736
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 214736
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 84726
+			}
+			create_pop = {
+				culture = yezidi
+				religion = yezdism
+				size = 48472
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 4066
+			}
+		}
+	}
+	s:STATE_BASRA = {
+		region_state:KWT = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 82473
+			}
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 28473
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 18472
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 4216
+			}
+			#brought in by the British as labourers and specialized workers for the oil fields
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 3821
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 2486
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 1795
+			}
+		}
+		region_state:HKI = {
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 1248736
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 142736
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 31472
+			}
+			create_pop = {
+				culture = assyrian
+				religion = oriental_orthodox
+				size = 8216
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 12239
+			}
+		}
+	}
+	s:STATE_FARS = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 312483
+			}
+			create_pop = {
+				culture = luri #qashqai
+				religion = shiite
+				size = 184291 # The nomadic power block
+			}
+			create_pop = {
+				culture = luri
+				religion = shiite
+				size = 42831
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 12436 # Shiraz had a major Jewish quarter
+			}
+		}
+	}
+	s:STATE_LARISTAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian #larestani
+				religion = shiite
+				size = 142381
+			}
+			create_pop = {
+				culture = persian #larestani
+				religion = sunni
+				size = 48273 # Laristan is famous for its Persian-speaking Sunnis
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 32647 # The 'Huwala' Arabs of the coast
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 12432
+			}
+			create_pop = {
+				culture = lacustrine_bantu #afro_iranian
+				religion = shiite
+				size = 8342
+			}
+		}
+	}
+	s:STATE_SISTAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian #sistani
+				religion = shiite
+				size = 138472
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 92314
+			}
+			create_pop = {
+				culture = baluchi
+				religion = shiite
+				size = 4621 # A small minority of Shiite Baluchis do exist
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 2843 # Seasonal nomads crossing from Nimruz
+			}
+		}
+	}
+	s:STATE_KHORASAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 1184327
+			}
+			create_pop = {
+				culture = kurdish
+				religion = shiite
+				size = 192544
+			}
+			create_pop = {
+				culture = turkic_khorasani
+				religion = shiite
+				size = 143289
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 98472
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 76214
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 42831
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 28653
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 12436
+			}
+		}
+	}
+	s:STATE_KHUZESTAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = arab
+				religion = shiite
+				size = 284372
+			}
+			create_pop = {
+				culture = luri
+				religion = shiite
+				size = 142831 # Bakhtiari tribes in the north/east
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 92473 # Concentrated in industrial Abadan/Ahvaz
+			}
+			create_pop = {
+				culture = luri#mandaean
+				religion = shiite #mandaean
+				size = 6432
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 4219
+			}
+		}
+	}
+	s:STATE_ISFAHAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 2482736
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 124736
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 18473
+			}
+			create_pop = {
+				culture = persian
+				religion = mazdayasna
+				size = 248472
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 6847
+			}
+		}
+	}
+	s:STATE_MAZANDARAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = mazanderani
+				religion = shiite
+				size = 462381
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 84219 # Concentrated in the eastern "Turkmen Sahra"
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 52437
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 18642
+			}
+			create_pop = {
+				culture = kurdish
+				religion = shiite
+				size = 12483 # Exiled Kurdish tribes (e.g., Modanlu) in the east
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 3216 # Urban communities in Sari and Babol
+			}
+		}
+	}
+	s:STATE_IRAKAJEMI = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 1842731
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 428316 # Massive migration to Tehran/Qazvin
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = shiite
+				size = 112483 # Mostly in the Alborz/Tehran foothills
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 64219 # The professional/merchant class in Tehran
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 42831 # Tehran/Hamadan had huge Jewish quarters
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 28647 # Migrants and tribal pockets in Qazvin/Hamadan
+			}
+			create_pop = {
+				culture = assyrian
+				religion = orthodox
+				size = 12384
+			}
+			create_pop = {
+				culture = persian
+				religion = zoroastrian
+				size = 8432 # Migration from Yazd/Kerman to the capital
+			}
+			create_pop = {
+				culture = persian #bahai
+				religion = shiite #bahai
+				size = 15472
+			}
+		}
+	}
+	s:STATE_SEMNAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				size = 124736
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = sunni
+				size = 5847
+			}
+			create_pop = {
+				culture = turkmen
+				religion = sunni
+				size = 2483
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 1473
+			}
+		}
+	}
+	s:STATE_TABRIZ = {
+		region_state:IRN = {
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 1284732
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 62483
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 18647
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 12384
+			}
+			create_pop = {
+				culture = assyrian
+				religion = orthodox
+				size = 4219
+			}
+		}
+	}
+	s:STATE_KERMAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 384219
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 62483
+			}
+			create_pop = {
+				culture = persian
+				religion = zoroastrian
+				size = 14382
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 8647
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 2154
+			}
+		}
+	}
+	s:STATE_URMIA = {
+		region_state:IRN = {
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 284321
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 192476
+			}
+			create_pop = {
+				culture = assyrian
+				religion = orthodox # Represents Church of the East/Chaldean
+				size = 14283
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 7642
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 5831
+			}
+		}
+	}
+	s:STATE_PERSIAN_KURDISTAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 312483
+			}
+			create_pop = {
+				culture = kurdish
+				religion = shiite
+				size = 24632 # Mostly in the southern fringes bordering Kermanshah
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 12431
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 4218 # Concentrated in the Bijar area
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 1842 # Sanandaj had a famous Kurdish-speaking Jewish community
+			}
+		}
+	}
+	s:STATE_LURISTAN = {
+		region_state:IRN = {
+			create_pop = {
+				culture = luri
+				religion = shiite
+				size = 268472
+			}
+			create_pop = {
+				culture = luri
+				religion = shiite # Yarsani, Often grouped as 'Shiite' but distinct
+				size = 18432
+			}
+			create_pop = {
+				culture = persian
+				religion = shiite
+				size = 9243
+			}
+			create_pop = {
+				culture = kurdish
+				religion = shiite
+				size = 7431 # Lak people, often considered a bridge between Lurs and Kurds
+			}
+		}
+	}
+	s:STATE_HUDAVENDIGAR = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 1584736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 184736
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 124736
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 148472
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 14236
+			}
+		}
+	}
+	
+	s:STATE_AYDIN = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 718494
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 98494
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 44736
+			}
+			create_pop = {
+				culture = greek
+				religion = sunni
+				size = 81916
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 48216
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 148048
+			}
+		}
+	}
+	
+	s:STATE_KONYA = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 2482736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 184736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 74264
+			}
+		}
+	}
+	
+	s:STATE_KASTAMONU = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 1724736
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 74236
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 43864
+			}
+		}
+	}
+	
+	s:STATE_DIYARBAKIR = {
+		region_state:ROT = {
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 1482736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sufi
+				size = 284736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 204736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 84736
+			}
+			create_pop = {
+				culture = assyrian
+				religion = orthodox
+				size = 132528
+			}
+		}
+	}
+	
+	s:STATE_ADANA = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 1482736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 482736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 5281
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 184736
+			}
+		}
+	}
+	
+	s:STATE_TRABZON = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 982736
+			}
+			create_pop = {
+				culture = laz
+				religion = sunni
+				size = 184736
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 48216
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 68248
+			}
+		}
+	}
+	
+	s:STATE_ERZURUM = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 1482736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 1184736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sufi
+				size = 148472
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 26872
+			}
+		}
+	}
+	
+	s:STATE_KARS = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 248472
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 148472
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 48216
+			}
+			create_pop = {
+				culture = azerbaijani
+				religion = shiite
+				size = 37576
+			}
+		}
+	}
+	
+	s:STATE_ANKARA = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 2482736
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 482736
+			}
+			create_pop = {
+				culture = kurdish
+				religion = sunni
+				size = 184736
+			}
+			create_pop = {
+				culture = circassian
+				religion = sunni
+				size = 134528
+			}
+		}
+	}
+}

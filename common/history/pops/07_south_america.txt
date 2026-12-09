@@ -1,0 +1,1386 @@
+﻿# REGARDING BRAZIL: There are several varying estimates for Brazil's population overall in the 1830s. There's no good censuses for 1836 specifically, and provincial censuses are all over the place in terms of quality and distance in time from 1836. Everything will be drawn from estimates of estimates and probably have some issues with accuracy. I can do nothing but apologize, and encourage students of history to go forth and write a book I can steal data from in the future.
+
+POPS = {
+	s:STATE_ECUADOR = {
+		region_state:ROE = {
+			create_pop = {
+				culture = north_andean
+				religion = catholic
+				size = 2841632
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = afro_ecuadorian
+				religion = catholic
+				size = 184316
+			}
+			create_pop = {
+				culture = north_andean
+				religion = protestant
+				size = 62147
+			}
+			create_pop = {
+				culture = amazonian
+				religion = animist
+				size = 24163
+			}
+		}
+	}
+	s:STATE_GUAYANA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 94168
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 14319
+			}
+			create_pop = {
+				culture = cariban
+				religion = catholic
+				size = 3241
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 1843
+			}
+		}
+		region_state:NTH = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 142168
+			}
+			create_pop = {
+				culture = javan
+				religion = sunni
+				size = 94132
+			}
+			create_pop = {
+				culture = afro_caribbean # Maroon / Creole populations
+				religion = protestant
+				size = 83416
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 31642
+			}
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 4316
+			}
+			create_pop = {
+				culture = amazonian
+				religion = animist
+				size = 2146
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 168431
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 138416
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 34168
+			}
+			create_pop = {
+				culture = cariban
+				religion = protestant
+				size = 14319
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 3241
+			}
+		}
+	}
+	s:STATE_ZULIA = {
+		region_state:ROV = {
+			create_pop = {
+				culture = venezuelan
+				religion = catholic
+				size = 5341682
+			}
+			create_pop = {
+				culture = wayuu
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = venezuelan
+				religion = protestant
+				size = 214683
+			}
+
+		}
+	}
+	s:STATE_MIRANDA = {
+		region_state:ROV = {
+			create_pop = {
+				culture = venezuelan
+				religion = catholic
+				size = 8341682
+			}
+			create_pop = {
+				culture = llanero
+				religion = catholic
+				size = 1684319
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 542168
+			}
+			create_pop = {
+				culture = venezuelan
+				religion = protestant
+				size = 432167
+			}
+		}
+	}
+	s:STATE_BOLIVAR = {
+		region_state:ROV = {
+			create_pop = {
+				culture = venezuelan
+				religion = catholic
+				size = 1432168
+			}
+			create_pop = {
+				culture = llanero
+				religion = catholic
+				size = 462193
+			}
+			create_pop = {
+				culture = yanomami
+				religion = animist
+				size = 38416
+			}
+			create_pop = {
+				culture = venezuelan
+				religion = protestant
+				size = 28146
+			}
+			create_pop = {
+				culture = cariban
+				religion = animist
+				size = 14319
+			}
+		}
+	}
+	s:STATE_ANTIOQUIA = {
+		region_state:RCL = {
+			create_pop = {
+				culture = costeño
+				religion = catholic
+				size = 5342168
+			}
+			create_pop = {
+				culture = colombian # Paisa elements in southern areas like Antioquia
+				religion = catholic
+				size = 2841632
+			}
+			create_pop = {
+				culture = afro_colombian
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = costeño
+				religion = protestant
+				size = 384162
+			}
+			create_pop = {
+				culture = wayuu
+				religion = catholic
+				size = 143216
+			}
+			create_pop = {
+				culture = zenú
+				religion = catholic
+				size = 62147
+			}
+			create_pop = {
+				culture = raizal
+				religion = protestant
+				size = 43168
+			}
+			create_pop = {
+				culture = embera
+				religion = animist
+				size = 18431
+			}
+		}
+	}
+	s:STATE_GUAVIARE = {
+		region_state:RCL = {
+			create_pop = {
+				culture = colombian
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = llanero
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = tukano
+				religion = catholic
+				size = 31462
+			}
+			create_pop = {
+				culture = colombian
+				religion = protestant
+				size = 28146
+			}
+			create_pop = {
+				culture = guahibo
+				religion = animist
+				size = 14319
+			}
+			create_pop = {
+				culture = yanomami
+				religion = animist
+				size = 6241
+			}
+		}
+	}
+	s:STATE_CUNDINAMARCA = {
+		region_state:RCL = {
+			create_pop = {
+				culture = colombian
+				religion = catholic
+				size = 6843162
+			}
+			create_pop = {
+				culture = colombian
+				religion = protestant
+				size = 432167
+			}
+			create_pop = {
+				culture = colombian
+				religion = catholic
+				size = 54163
+			}
+			create_pop = {
+				culture = colombian
+				religion = jewish
+				size = 14319
+			}
+		}
+	}
+	s:STATE_CAUCA = {
+		region_state:RCL = {
+			create_pop = {
+				culture = colombian
+				religion = catholic
+				size = 4682134
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = colombian
+				religion = protestant
+				size = 214683
+			}
+			create_pop = {
+				culture = nasa # Paez people
+				religion = catholic
+				size = 94168
+			}
+			create_pop = {
+				culture = guambiano
+				religion = catholic
+				size = 23146
+			}
+		}
+	}
+	s:STATE_PASTAZA = {
+		region_state:ROP = {
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 462194
+			}
+			create_pop = {
+				culture = peruvian
+				religion = catholic
+				size = 384163
+			}
+			create_pop = {
+				culture = aguaruna
+				religion = catholic
+				size = 43168
+			}
+			create_pop = {
+				culture = peruvian
+				religion = protestant
+				size = 21463
+			}
+			create_pop = {
+				culture = shipibo
+				religion = animist
+				size = 14319
+			}
+		}
+	}
+	s:STATE_TARAPACA = {
+		region_state:RCH = {
+			create_pop = {
+				culture = chilean
+				religion = catholic
+				size = 462193
+			}
+			create_pop = {
+				culture = aimara
+				religion = catholic
+				size = 83416
+			}
+			create_pop = {
+				culture = chilean
+				religion = protestant
+				size = 34168
+			}
+		}
+	}
+	s:STATE_ANTOFAGASTA = {
+		region_state:RCH = {
+			create_pop = {
+				culture = chilean
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = atacameño
+				religion = catholic
+				size = 24163
+			}
+			create_pop = {
+				culture = chilean
+				religion = protestant
+				size = 18431
+			}
+		}
+	}
+	s:STATE_SANTA_CRUZ = {
+		region_state:ROB = {
+			create_pop = {
+				culture = bolivian
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = chiquitano
+				religion = catholic
+				size = 184316
+			}
+			create_pop = {
+				culture = guarani
+				religion = catholic
+				size = 92417
+			}
+			create_pop = {
+				culture = bolivian
+				religion = protestant
+				size = 84163
+			}
+			create_pop = {
+				culture = dutch
+				religion = protestant
+				size = 42168
+			}
+		}
+	}
+	s:STATE_LA_PAZ = {
+		region_state:ROB = {
+			create_pop = {
+				culture = aimara
+				religion = catholic
+				size = 1943168
+			}
+			create_pop = {
+				culture = bolivian
+				religion = catholic
+				size = 1143162
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 431682
+			}
+			create_pop = {
+				culture = bolivian
+				religion = protestant
+				size = 138416
+			}
+			create_pop = {
+				culture = moxos
+				religion = catholic
+				size = 38416
+			}
+		}
+	}
+	s:STATE_POTOSI = {
+		region_state:ROB = {
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 1243168
+			}
+			create_pop = {
+				culture = aimara
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = bolivian
+				religion = catholic
+				size = 214683
+			}
+			create_pop = {
+				culture = bolivian
+				religion = protestant
+				size = 46132
+			}
+		}
+	}
+	s:STATE_CAJAMARCA = {
+		region_state:ROP = {
+			create_pop = {
+				culture = peruvian
+				religion = catholic
+				size = 3146283
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = peruvian
+				religion = protestant
+				size = 184319
+			}
+		}
+	}
+	s:STATE_LIMA = {
+		region_state:ROP = {
+			create_pop = {
+				culture = peruvian
+				religion = catholic
+				size = 7342168
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 1684319
+			}
+			create_pop = {
+				culture = peruvian
+				religion = protestant
+				size = 534162
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 43168
+			}
+			create_pop = {
+				culture = japanese
+				religion = catholic
+				size = 32146
+			}
+		}
+	}
+	s:STATE_ICA = {
+		region_state:ROP = {
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = peruvian
+				religion = catholic
+				size = 1384162
+			}
+			create_pop = {
+				culture = afro_caribbean
+				religion = catholic
+				size = 94168
+			}
+			create_pop = {
+				culture = peruvian
+				religion = protestant
+				size = 62147
+			}
+		}
+	}
+	s:STATE_AREQUIPA = {
+		region_state:ROP = {
+			create_pop = {
+				culture = aimara
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = peruvian
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = peruvian
+				religion = protestant
+				size = 54132
+			}
+		}
+	}
+	s:STATE_URUGUAY = {
+		region_state:ORU = {
+			create_pop = {
+				culture = platinean
+				religion = catholic
+				size = 1943168
+			}
+			create_pop = {
+				culture = platinean
+				religion = atheist # High degree of secularization historically
+				size = 432167
+			}
+			create_pop = {
+				culture = platinean
+				religion = protestant
+				size = 54132
+			}
+			create_pop = {
+				culture = afro_caribeno
+				religion = catholic
+				size = 46132
+			}
+		}
+	}
+	s:STATE_JUJUY = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = quechua
+				religion = catholic
+				size = 184316
+			}
+			create_pop = {
+				culture = aimara
+				religion = catholic
+				size = 43168
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 34168
+			}
+		}
+
+	}
+	s:STATE_ALTO_PARAGUAY = {
+		region_state:RPG = {
+			create_pop = {
+				culture = paraguayan
+				religion = catholic
+				size = 138416
+			}
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 38416
+			}
+			create_pop = {
+				culture = guarani
+				religion = catholic
+				size = 14319
+			}
+			create_pop = {
+				culture = guarani # lengua
+				religion = animist
+				size = 8341
+			}
+		}
+	}
+	
+	s:STATE_BAJO_PARAGUAY = {
+		region_state:RPG = {
+			create_pop = {
+				culture = paraguayan
+				religion = catholic
+				size = 5842167
+			}
+			create_pop = {
+				culture = paraguayan
+				religion = protestant
+				size = 143216
+			}
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 92146
+			}
+			create_pop = {
+				culture = guarani
+				religion = catholic
+				size = 34168
+			}
+		}
+	}
+	s:STATE_BUENOS_AIRES = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 16843162
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 834162
+			}
+			create_pop = {
+				culture = argentine
+				religion = jewish
+				size = 241631
+			}
+		}
+	}
+	s:STATE_PATAGONIA = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 43168
+			}
+			create_pop = {
+				culture = welsh # Patagonian Welsh
+				religion = protestant
+				size = 24163
+			}
+			create_pop = {
+				culture = tehuelche
+				religion = animist
+				size = 8341
+			}
+		}
+	}
+	s:STATE_RIO_NEGRO = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 2841632
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 46132
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 38416
+			}
+		}
+	}
+	s:STATE_LA_PAMPA = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 3841632
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 114316
+			}
+		}
+	}
+	s:STATE_SANTA_FE = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 4682134
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 143216
+			}
+			create_pop = {
+				culture = argentine
+				religion = jewish
+				size = 34168
+			}
+			create_pop = {
+				culture = east_german
+				religion = protestant
+				size = 21463
+			}
+		}
+	}
+	s:STATE_CORRIENTES = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 1432168
+			}
+			create_pop = {
+				culture = guarani
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 24163
+			}
+		}
+	}
+	s:STATE_TUCUMAN = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = diaguita
+				religion = catholic
+				size = 54163
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 42168
+			}
+		}
+	}
+	s:STATE_CHACO = {
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 1384162
+			}
+			create_pop = {
+				culture = wichi
+				religion = catholic
+				size = 38416
+			}
+			create_pop = {
+				culture = toba
+				religion = catholic
+				size = 24163
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 18432
+			}
+		}
+	}
+	s:STATE_SANTIAGO = {
+		region_state:RCH = {
+			create_pop = {
+				culture = chilean
+				religion = catholic
+				size = 12431682
+			}
+			create_pop = {
+				culture = chilean
+				religion = protestant
+				size = 1384162
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 341682
+			}
+			create_pop = {
+				culture = chilean
+				religion = jewish
+				size = 24163
+			}
+		}
+	}
+	s:STATE_LOS_RIOS = {
+		region_state:RCH = {
+			create_pop = {
+				culture = chilean
+				religion = catholic
+				size = 1943168
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 542168
+			}
+			create_pop = {
+				culture = chilean
+				religion = protestant
+				size = 284163
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 64319
+			}
+			create_pop = {
+				culture = huilliche
+				religion = catholic
+				size = 43168
+			}
+		}
+	}
+	s:STATE_ARAUCANIA = {
+		region_state:RCH = {
+			create_pop = {
+				culture = chilean
+				religion = catholic
+				size = 314628
+			}
+			create_pop = {
+				culture = chilean
+				religion = protestant
+				size = 46132
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 14319
+			}
+			create_pop = {
+				culture = yaghan
+				religion = animist
+				size = 2164
+			}
+		}
+		region_state:RAR = {
+			create_pop = {
+				culture = argentine
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = mapuche
+				religion = catholic
+				size = 24168
+			}
+			create_pop = {
+				culture = argentine
+				religion = protestant
+				size = 14319
+			}
+			create_pop = {
+				culture = selk_nam
+				religion = animist
+				size = 3217
+			}
+		}
+	}
+	s:STATE_SOUTH_ATLANTIC_ISLANDS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 4618
+			}
+		}
+	}
+	s:STATE_ACRE={
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 643218
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 184319
+			}
+			create_pop = {
+				culture = kaxinawa
+				religion = animist
+				size = 11432
+			}
+		}
+	}
+	s:STATE_AMAZONAS = {
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 3416283
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = ticuna
+				religion = catholic
+				size = 46132
+			}
+			create_pop = {
+				culture = yanomami
+				religion = animist
+				size = 24168
+			}
+		}
+	}
+	s:STATE_MATO_GROSSO = {
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 4682134
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 1384162
+			}
+			create_pop = {
+				culture = terena
+				religion = catholic
+				size = 31462
+			}
+			create_pop = {
+				culture = guaraní
+				religion = catholic
+				size = 24163
+			}
+			create_pop = {
+				culture = bororo
+				religion = animist
+				size = 8341
+			}
+		}
+	}
+	s:STATE_RIO_GRANDE_DO_SUL = {
+		region_state:USB = {
+			create_pop = {
+				culture = gaúcho
+				religion = catholic
+				size = 7342168
+			}
+			create_pop = {
+				culture = gaúcho
+				religion = protestant
+				size = 1684319
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 834162
+			}
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 643218
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 432167
+			}
+		}
+	}
+	s:STATE_PARANA = { # Parana, 1830. 36566 total.
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 7841632
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 2146318
+			}
+			create_pop = {
+				culture = south_german # Paraná German communities
+				religion = protestant
+				size = 231468
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = catholic
+				size = 142168
+			}
+			create_pop = {
+				culture = japanese
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = kaingang
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_SANTA_CATARINA = {
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 5341682
+			}
+			create_pop = {
+				culture = south_german # Santa Catarina German communities
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 834162
+			}
+			create_pop = {
+				culture = north_italian # Italian-brazilians
+				religion = catholic
+				size = 462193
+			}
+		}
+	}
+	s:STATE_SAO_PAULO = {
+		region_state:USB = {
+			create_pop = {
+				culture = paulista
+				religion = catholic
+				size = 28416321
+			}
+			create_pop = {
+				culture = paulista
+				religion = protestant
+				size = 9421682
+			}
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = japanese
+				religion = catholic
+				size = 1146319
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = paulista
+				religion = jewish
+				size = 142168
+			}
+			create_pop = {
+				culture = syrian # Levantine-Brazilians
+				religion = orthodox
+				size = 83416
+			}
+		}
+	}
+	s:STATE_MINAS_GERAIS = {
+		region_state:USB = {
+			create_pop = {
+				culture = mineiro
+				religion = catholic
+				size = 14321682
+			}
+			create_pop = {
+				culture = mineiro
+				religion = protestant
+				size = 3841632
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 1943168
+			}
+			create_pop = {
+				culture = mineiro
+				religion = spiritist
+				size = 432168
+			}
+		}
+	}
+	s:STATE_RIO_DE_JANEIRO = {
+		region_state:USB = {
+			create_pop = {
+				culture = fluminense
+				religion = catholic
+				size = 11463192
+			}
+			create_pop = {
+				culture = fluminense
+				religion = protestant
+				size = 4682134
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = fluminense
+				religion = animist
+				size = 341682
+			}
+			create_pop = {
+				culture = fluminense
+				religion = jewish
+				size = 62147
+			}
+		}
+	}
+	s:STATE_BAHIA = {
+		region_state:USB = {
+			create_pop = {
+				culture = baiano
+				religion = catholic
+				size = 8341682
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic # Candomblé syncretism
+				size = 4682134
+			}
+			create_pop = {
+				culture = baiano
+				religion = protestant
+				size = 1943168
+			}
+			create_pop = {
+				culture = pataxó
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_RIO_GRANDE_DO_NORTE = { # Rio Grande do Norte, 1835 estimate. Total population of 87948.
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 542168
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 138416
+			}
+		}
+	}
+	s:STATE_CEARA = { # Ceara, 1835 estimate. Total population of 211451
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 6843162
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 1384162
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = tupinamba
+				religion = catholic
+				size = 9241
+			}
+		}
+	}
+	s:STATE_PIAUI = { # Piaui, 1835 estimate. Total population of 94932.
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 432167
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 184316
+			}
+		}
+	}
+	s:STATE_PERNAMBUCO = { # Pernambuco proper (1829) + Alagoas (1849), Sergipe (1849) (estimate from average of 1811 and 1872 censii)
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 9421682
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 2841632
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 2413168
+			}
+			create_pop = {
+				culture = fulnio
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_PARAIBA = { # Paraiba, 1835 estimate. Total population of 135764.
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 2841632
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 643218
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 231468
+			}
+		}
+		
+	}
+	s:STATE_MARANHAO = {
+		region_state:USB = {
+			create_pop = {
+				culture = nordestino
+				religion = catholic
+				size = 4682134
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 1384162
+			}
+			create_pop = {
+				culture = nordestino
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = guajiro
+				religion = catholic
+				size = 24163
+			}
+		}
+	}
+	s:STATE_GOIAS = { # total ballpark figure: 73918
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 5842167
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 1843162
+			}
+			create_pop = {
+				culture = xavante
+				religion = animist
+				size = 21468
+			}
+		}
+	}
+	s:STATE_PARA = {
+		region_state:USB = {
+			create_pop = {
+				culture = brazilian
+				religion = catholic
+				size = 6843162
+			}
+			create_pop = {
+				culture = brazilian
+				religion = protestant
+				size = 1943168
+			}
+			create_pop = {
+				culture = afro_brazilian
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = kayapo
+				religion = animist
+				size = 18431
+			}
+		}
+	}
+}

@@ -1,0 +1,204 @@
+﻿POPS = {
+	s:STATE_NEW_SOUTH_WALES = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 1943216
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = australian
+				religion = orthodox
+				size = 14328
+			}
+			create_pop = {
+				culture = australian
+				religion = jewish
+				size = 13146
+			}
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 11432
+			}
+		}
+	}
+	s:STATE_VICTORIA = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 1324168
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 621473
+			}
+			create_pop = {
+				culture = australian
+				religion = jewish
+				size = 18432
+			}
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 14168
+			}
+		}
+	}
+
+	s:STATE_TASMANIA = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 194316
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 54162
+			}
+			create_pop = {
+				culture = aborigine
+				religion = protestant
+				size = 3217
+			}
+		}
+	}
+	s:STATE_QUEENSLAND = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 764219
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 284163
+			}
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 18432
+			}
+			create_pop = {
+				culture = australian
+				religion = orthodox
+				size = 4316
+			}
+		}
+	}
+	s:STATE_SOUTH_AUSTRALIA = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 468213
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 153416
+			}
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 6214
+			}
+		}
+	}
+	s:STATE_WESTERN_AUSTRALIA = {
+		region_state:COA = {
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 354316
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 121468
+			}
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 24163
+			}
+			create_pop = {
+				culture = australian
+				religion = orthodox
+				size = 3241
+			}
+		}
+	}
+	s:STATE_NORTHERN_TERRITORY = {
+		region_state:COA = {
+			create_pop = {
+				culture = aborigine
+				religion = animist
+				size = 14321
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 6247
+			}
+			create_pop = {
+				culture = australian
+				religion = catholic
+				size = 2164
+			}
+		}
+	}
+	s:STATE_NORTH_ISLAND = {
+		region_state:DNZ = {
+			create_pop = {
+				culture = australian # kiwi
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = australian # kiwi
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = maori
+				religion = protestant
+				size = 98416
+			}
+			create_pop = {
+				culture = maori
+				religion = animist
+				size = 4316
+			}
+		}
+	}
+	s:STATE_SOUTH_ISLAND = {
+		region_state:DNZ = {
+			create_pop = {
+				culture = australian # kiwi
+				religion = protestant
+				size = 432168
+			}
+			create_pop = {
+				culture = australian # kiwi
+				religion = catholic
+				size = 78416
+			}
+			create_pop = {
+				culture = maori
+				religion = protestant
+				size = 6247
+			}
+		}
+	}
+}

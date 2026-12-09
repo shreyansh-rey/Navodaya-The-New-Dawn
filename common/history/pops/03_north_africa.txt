@@ -1,0 +1,969 @@
+﻿POPS = {
+	s:STATE_LOWER_EGYPT = {
+		region_state:AEG = {
+			create_pop = {
+				culture = misri
+				religion = sunni
+				size = 11482937
+			}
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox # Significant Coptic minority in Cairo and Delta
+				size = 1128472
+			}
+			create_pop = {
+				culture = greek # The "Cosmopolitan" Alexandria/Cairo pops
+				religion = orthodox
+				size = 134283
+			}
+			create_pop = {
+				culture = italian # Concentrated in Alexandria
+				religion = catholic
+				size = 48271
+			}
+			create_pop = {
+				culture = ashkenazi # Sephardic/Ashkenazi Egyptian Jews
+				religion = jewish
+				size = 64283
+			}
+			create_pop = {
+				culture = english # British military/admin in Canal Zone/Cairo
+				religion = protestant
+				size = 38472
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 18429
+			}
+		}
+	}
+	s:STATE_UPPER_EGYPT = {
+		region_state:AEG = {
+			create_pop = {
+				culture = misri
+				religion = sunni
+				size = 1842937
+			}
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox
+				size = 312847
+			}
+			create_pop = {
+				culture = nubian # Indigenous to the Aswan/Old Nubia region
+				religion = sunni
+				size = 124837
+			}
+		}
+	}
+	s:STATE_MIDDLE_EGYPT = {
+		region_state:AEG = {
+			create_pop = {
+				culture = misri
+				religion = sunni
+				size = 4128472
+			}
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox # Middle Egypt has the highest Coptic density
+				size = 842937
+			}
+			create_pop = {
+				culture = arab # Eastern and Western Desert fringes
+				religion = sunni
+				size = 42817
+			}
+		}
+	}
+	s:STATE_EGYPTIAN_DESERT = {
+		region_state:AEG = {
+			create_pop = {
+				culture = misri
+				religion = sunni
+				size = 56281
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 24837
+			}
+		}
+	}
+	s:STATE_MATRUH = {
+		region_state:AEG = {
+			create_pop = {
+				culture = arab # Libyan/Senussi influence
+				religion = sunni
+				size = 84271
+			}
+			create_pop = {
+				culture = misri
+				religion = sunni
+				size = 31284
+			}
+			create_pop = {
+				culture = berber # Siwa Oasis (Siwi speakers)
+				religion = sunni
+				size = 11284
+			}
+		}
+	}
+	s:STATE_SINAI = {
+		region_state:AEG = {
+			# The Settled Egyptians
+			create_pop = {
+				culture = misri
+				religion = sunni
+				pop_type = bureaucrats
+				size = 4273
+			}
+			create_pop = {
+				culture = misri
+				religion = sunni
+				pop_type = officers
+				size = 171
+			}
+			create_pop = {
+				culture = misri
+				religion = sunni
+				pop_type = soldiers
+				size = 10182
+			}
+			create_pop = {
+				culture = misri
+				religion = sunni
+				pop_type = engineers
+				size = 335
+			}
+			create_pop = {
+				culture = misri
+				religion = sunni
+				pop_type = machinists
+				size = 716
+			}
+			# The Bedouin Tribes (The majority of the geographic area)
+			create_pop = {
+				culture = arab 
+				religion = sunni
+				size = 24836
+			}
+			# Greek Orthodox (St. Catherine's Monastery and coastal merchants)
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				pop_type = clergy
+				size = 1472
+			}
+			# Coptic Christians (Settled Egyptians in Al-Arish)
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox
+				size = 1981
+			}
+			create_pop = {
+				culture = misri
+				religion = oriental_orthodox
+				pop_type = machinists
+				size = 192
+			}
+			# Residual Jewish/Foreign merchant pops
+			create_pop = {
+				culture = arab
+				religion = jewish
+				pop_type = shopkeepers
+				size = 126
+			}
+		}
+	}
+	s:STATE_ERITREA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = afar # Dominant in the north and west
+				religion = sunni
+				size = 24831
+			}
+			create_pop = {
+				culture = somali # Predominantly Issa; dominant in the south and capital
+				religion = sunni
+				size = 21284
+			}
+			create_pop = {
+				culture = arab # Yemeni and Hadhrami merchants/laborers
+				religion = sunni
+				size = 6128
+			}
+			create_pop = {
+				culture = french # Administration, military, and railway officials
+				religion = catholic
+				size = 2148
+			}
+			create_pop = {
+				culture = amhara # Ethiopian railway workers and traders
+				religion = oriental_orthodox
+				size = 1429
+			}
+			create_pop = {
+				culture = gujarati # Merchant families from India
+				religion = hindu
+				size = 482
+			}
+			create_pop = {
+				culture = greek # Port-side merchants and service industry
+				religion = orthodox
+				size = 217
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = tigray # Tigrinya-speaking highlanders
+				religion = oriental_orthodox
+				size = 512837
+			}
+			create_pop = {
+				culture = beja # Tigre-speaking and Beja groups of the lowlands
+				religion = sunni
+				size = 428372
+			}
+			create_pop = {
+				culture = italian # Settlers, engineers, and urban residents
+				religion = catholic
+				size = 42817
+			}
+			create_pop = {
+				culture = afar # Danakil lowlands/Red Sea coast
+				religion = sunni
+				size = 48293
+			}
+			create_pop = {
+				culture = amhara # Ethiopian administrative/trade presence
+				religion = oriental_orthodox
+				size = 14283
+			}
+			create_pop = {
+				culture = amhara #saho, Southeastern highlands/lowlands transition
+				religion = sunni
+				size = 31284
+			}
+			create_pop = {
+				culture = arab # Hadhrami and Yemeni merchant communities
+				religion = sunni
+				size = 9428
+			}
+			create_pop = {
+				culture = greek # Merchant minority in Asmara
+				religion = orthodox
+				size = 2148
+			}
+			create_pop = {
+				culture = english # British Military Administration personnel
+				religion = protestant
+				size = 1842
+			}
+		}
+	}
+	s:STATE_DONGOLA = {
+		region_state:AES = {
+			create_pop = {
+				culture = sudanese # Arab-identifying riverine groups
+				religion = sunni
+				size = 842931
+			}
+			create_pop = {
+				culture = beja # Indigenous to the Red Sea hills
+				religion = sunni
+				size = 312847
+			}
+			create_pop = {
+				culture = nubian # Mahas and Danagla groups
+				religion = sunni
+				size = 142831
+			}
+			create_pop = {
+				culture = english # Colonial administration/Port Sudan officials
+				religion = protestant
+				size = 2148
+			}
+		}
+	}
+	s:STATE_KORDOFAN = {
+		region_state:AES = {
+			create_pop = {
+				culture = sudanese # Baqqara and various Arab pastoralist groups
+				religion = sunni
+				size = 1248371
+			}
+			create_pop = {
+				culture = nuba # Indigenous groups of the Nuba Mountains
+				religion = animist
+				size = 482937
+			}
+			create_pop = {
+				culture = nuba # Mission-influenced Nuba populations
+				religion = protestant # Mixed Catholic/Anglican/Protestant
+				size = 42059
+			}
+			create_pop = {
+				culture = nuba # Mission-influenced Nuba populations
+				religion = catholic # Mixed Catholic/Anglican/Protestant
+				size = 14222
+			}
+			create_pop = {
+				culture = nuba # Islamized Nuba groups
+				religion = sunni
+				size = 112847
+			}
+			create_pop = {
+				culture = hausa # laborers and pilgrims
+				religion = sunni
+				size = 42837
+			}
+			create_pop = {
+				culture = dinka # Southern migrants/laborers near the border
+				religion = animist
+				size = 18429
+			}
+		}
+	}
+	s:STATE_DARFUR = {
+		region_state:AES = {
+			create_pop = {
+				culture = fur
+				religion = sunni
+				size = 684291
+			}
+			create_pop = {
+				culture = sudanese # Baqqara Arabs
+				religion = sunni
+				size = 412837
+			}
+			create_pop = {
+				culture = sudanese # "Zaghawa" Saharan group
+				religion = sunni
+				size = 94283
+			}
+			create_pop = {
+				culture = hausa # Pilgrim routes to Mecca
+				religion = sunni
+				size = 31284
+			}
+		}
+	}
+	s:STATE_BLUE_NILE = {
+		region_state:AES = {
+			create_pop = {
+				culture = sudanese
+				religion = sunni
+				size = 3128472
+			}
+			create_pop = {
+				culture = beja # Centered around Kassala
+				religion = sunni
+				size = 184291
+			}
+			create_pop = {
+				culture = amhara # Eritrean/Ethiopian border crossers and refugees
+				religion = orthodox
+				size = 42817
+			}
+			create_pop = {
+				culture = hausa # "Fellata" pilgrims and laborers
+				religion = sunni
+				size = 112847
+			}
+			create_pop = {
+				culture = greek # Significant merchant community in Khartoum
+				religion = orthodox
+				size = 8271
+			}
+			create_pop = {
+				culture = english
+				religion = protestant
+				size = 12483
+			}
+		}
+	}
+	s:STATE_MARRAKECH = {
+		region_state:MRC = {
+			create_pop = {
+				culture = maghrebi # Urban Casablanca/Marrakech
+				religion = sunni
+				size = 2842937
+			}
+			create_pop = {
+				culture = berber # Middle Atlas groups
+				religion = sunni
+				size = 1428371
+			}
+			create_pop = {
+				culture = french # Peak settler population in Casablanca
+				religion = catholic
+				size = 264283
+			}
+			create_pop = {
+				culture = sephardic # Largest Jewish community in North Africa (Casablanca)
+				religion = jewish
+				size = 134281
+			}
+			create_pop = {
+				culture = hausa
+				religion = sunni
+				size = 42817
+			}
+		}
+	}
+	s:STATE_FEZ = {
+		region_state:MRC = {
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 1248271
+			}
+			create_pop = {
+				culture = french # Large administrative/military presence
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = berber
+				religion = sunni
+				size = 184293
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 28472
+			}
+		}
+	}
+	s:STATE_AL_RIF = {
+		region_state:MRC = {
+			create_pop = {
+				culture = berber # Riffian people
+				religion = sunni
+				size = 1128472
+			}
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 312847
+			}
+			create_pop = {
+				culture = spanish # Spanish settlers in Tetouan/Larache
+				religion = catholic
+				size = 84291
+			}
+			create_pop = {
+				culture = sephardic # Significant in Tangier and Tetouan
+				religion = jewish
+				size = 24837
+			}
+			create_pop = {
+				culture = french # Tangier International Zone officials
+				religion = catholic
+				size = 8271
+			}
+			create_pop = {
+				culture = english # Tangier merchant/expat community
+				religion = protestant
+				size = 3128
+			}
+		}
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 112415
+			}
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 34510
+			}
+		}
+	}
+	s:STATE_INNER_MOROCCO = {
+		region_state:MRC = {
+			create_pop = {
+				culture = berber # Shilha (Chleuh) and Zenata groups
+				religion = sunni
+				size = 1942831
+			}
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 842937
+			}
+			create_pop = {
+				culture = sephardic # Ancient Berber Jewish communities (Mellahs)
+				religion = jewish
+				size = 38472
+			}
+			create_pop = {
+				culture = french # Minor settler presence in Oujda/Interior hubs
+				religion = catholic
+				size = 21482
+			}
+			create_pop = {
+				culture = hausa # Haratin populations in the Draa valley
+				religion = sunni
+				size = 112847
+			}
+		}
+	}
+	s:STATE_ALGIERS = {
+		region_state:FRN = {
+			create_pop = {
+				culture = maghrebi # Arab-Berber majority
+				religion = sunni
+				size = 2148293
+			}
+			create_pop = {
+				culture = french # Pieds-Noirs (incl. Spanish/Italian descendents)
+				religion = catholic
+				size = 348271
+			}
+			create_pop = {
+				culture = berber # Kabyle heartland (Tizi Ouzou/Bouira)
+				religion = sunni
+				size = 842937
+			}
+			create_pop = {
+				culture = sephardic # Naturalized Algerian Jews
+				religion = jewish
+				size = 42817
+			}
+		}
+	}
+	s:STATE_CONSTANTINE = {
+		region_state:FRN = {
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 2842931
+			}
+			create_pop = {
+				culture = berber # Chaoui (Aures Mountains) and Kabyle
+				religion = sunni
+				size = 612847
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 184293
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 31284
+			}
+			create_pop = {
+				culture = italian # Historical fishing/mining communities
+				religion = catholic
+				size = 12483
+			}
+		}
+	}
+	s:STATE_ORAN = {
+		region_state:FRN = {
+			create_pop = {
+				culture = maghrebi
+				religion = sunni
+				size = 1428372
+			}
+			create_pop = {
+				culture = french # Highest density of Pieds-Noirs
+				religion = catholic
+				size = 412837
+			}
+			create_pop = {
+				culture = spanish # Significant Spanish-descended population
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 28471
+			}
+		}
+	}
+	s:STATE_TUNISIA = {
+		region_state:FTS = {
+			create_pop = {
+				culture = maghrebi # The Arab-Berber majority
+				religion = sunni
+				size = 2942837
+			}
+			create_pop = {
+				culture = french # Colonial administration and settlers (Colons)
+				religion = catholic
+				size = 142831
+			}
+			create_pop = {
+				culture = italian # Concentrated in Tunis, Sfax, and the northeast
+				religion = catholic
+				size = 84293
+			}
+			create_pop = {
+				culture = sephardic # Maghrebi Jews
+				religion = jewish
+				size = 71284
+			}
+			create_pop = {
+				culture = maltese # Significant Mediterranean trade minority
+				religion = catholic
+				size = 9428
+			}
+			create_pop = {
+				culture = berber # Specifically the Djerba and southern mountain groups
+				religion = ibadi
+				size = 31284
+			}
+			create_pop = {
+				culture = hausa # Descendants of trans-Saharan routes
+				religion = sunni
+				size = 12483
+			}
+		}
+	}
+	s:STATE_TRIPOLI = {
+		region_state:UKN = {
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 612847
+			}
+			create_pop = {
+				culture = italian # Significant settler population remains in Tripoli
+				religion = catholic
+				size = 42837
+			}
+			create_pop = {
+				culture = ashkenazi # Major Jewish community in Tripoli district
+				religion = jewish
+				size = 21482
+			}
+			create_pop = {
+				culture = maltese # Historical Mediterranean trade links
+				religion = catholic
+				size = 3128
+			}
+			create_pop = {
+				culture = berber # Nafusa and coastal Berber groups
+				religion = sunni
+				size = 18429
+			}
+		}
+		region_state:FRN = {
+			create_pop = {
+				culture = berber # Heartland of the Nafusi Berbers
+				religion = ibadi
+				size = 94283
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 56281
+			}
+		}
+	}
+	s:STATE_LIBYA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = arab # Senussi tribes form the backbone here
+				religion = sunni
+				size = 284293
+			}
+			create_pop = {
+				culture = misri # Egyptian workers and merchants
+				religion = sunni
+				size = 12483
+			}
+			create_pop = {
+				culture = greek # Merchant communities in Benghazi
+				religion = orthodox
+				size = 2148
+			}
+			create_pop = {
+				culture = ashkenazi # Libyan Jews (Maghrebi)
+				religion = jewish
+				size = 4281
+			}
+			create_pop = {
+				culture = italian # Rapidly departing settlers
+				religion = catholic
+				size = 1842
+			}
+		}
+	}
+	s:STATE_LIBYAN_DESERT = {
+		region_state:FRN = {
+			create_pop = {
+				culture = tuareg # Dominant in the southwest/Ghat area
+				religion = sunni
+				size = 64283
+			}
+			create_pop = {
+				culture = arab # Arab nomadic tribes
+				religion = sunni
+				size = 42817
+			}
+			create_pop = {
+				culture = kanuri # Tebu/Toubou people
+				religion = sunni
+				size = 31284
+			}
+			create_pop = {
+				culture = hausa # Trans-Saharan migrants
+				religion = sunni
+				size = 8271
+			}
+		}
+	}
+	s:STATE_SAHARA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = arab # Saharan Arab tribes
+				religion = sunni
+				size = 112847
+			}
+			create_pop = {
+				culture = berber # Mozabite and Zenata groups
+				religion = sunni
+				size = 84271
+			}
+			create_pop = {
+				culture = tuareg
+				religion = sunni
+				size = 14283
+			}
+			create_pop = {
+				culture = hausa # Haratin communities
+				religion = sunni
+				size = 38472
+			}
+		}
+	}
+	s:STATE_EAST_SAHARA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = tuareg # Hoggar and Ajjer Tuareg
+				religion = sunni
+				size = 42837
+			}
+			create_pop = {
+				culture = arab
+				religion = sunni
+				size = 68429
+			}
+			create_pop = {
+				culture = berber # M'zab Valley (Ghardaia)
+				religion = sunni
+				size = 56281
+			}
+			create_pop = {
+				culture = hausa
+				religion = sunni
+				size = 24837
+			}
+		}
+	}
+	s:STATE_WEST_SAHARA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = arab # Sahrawi (Hassaniya Arabic speakers)
+				religion = sunni
+				size = 68291
+			}
+			create_pop = {
+				culture = berber # Zenata and Sanhaja ancestral groups
+				religion = sunni
+				size = 11483
+			}
+			create_pop = {
+				culture = spanish # Military personnel and small admin staff
+				religion = catholic
+				size = 1837
+			}
+			create_pop = {
+				culture = hausa # Haratin oasis dwellers and seasonal workers
+				religion = sunni
+				size = 4281
+			}
+		}
+	}
+	s:STATE_MAURITANIA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = arab # Beidane Moors
+				religion = sunni
+				size = 384293
+			}
+			create_pop = {
+				culture = wolof # Settled agriculturalists along the Senegal River
+				religion = sunni
+				size = 84271
+			}
+			create_pop = {
+				culture = bidan
+				religion = sunni
+				size = 112847
+			}
+			create_pop = {
+				culture = french # Small admin presence in Saint-Louis (shared) and Port-Etienne
+				religion = catholic
+				size = 2148
+			}
+		}
+	}
+	s:STATE_INNER_MAURITANIA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = arab # Sahrawi and Beidane (Moor) nomads
+				religion = sunni
+				size = 142831
+			}
+			create_pop = {
+				culture = berber # Traditional Sanhaja-descended marabout groups
+				religion = sunni
+				size = 56281
+			}
+			create_pop = {
+				culture = bidan # Haratin (sedentary oasis workers)
+				religion = sunni
+				size = 31284
+			}
+		}
+	}
+	s:STATE_EASTERN_MALI = {
+		region_state:FRN = {
+			create_pop = {
+				culture = mande # Bambara and Malinke heartland
+				religion = sunni
+				size = 942837
+			}
+			create_pop = {
+				culture = fulbe # The Macina Inland Delta herders
+				religion = sunni
+				size = 612847
+			}
+			create_pop = {
+				culture = mande # Animist Bambara (traditionalists)
+				religion = animist
+				size = 184293
+			}
+			create_pop = {
+				culture = senufo # Specifically in the Mopti/Bandiagara region
+				religion = animist
+				size = 112847
+			}
+		}
+	}
+	s:STATE_WESTERN_MALI = {
+		region_state:FRN = {
+			create_pop = {
+				culture = mande # Bambara/Malinke majority
+				religion = sunni
+				size = 1248293
+			}
+			create_pop = {
+				culture = senufo # Dominant in the Kayes region/Upper Senegal
+				religion = sunni
+				size = 312847
+			}
+			create_pop = {
+				culture = fulbe
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = french # Bamako administration and railway workers
+				religion = catholic
+				size = 9428
+			}
+		}
+	}
+	s:STATE_TIMBUKTU = {
+		region_state:FRN = {
+			create_pop = {
+				culture = songhai # Sedentary riverine population
+				religion = sunni
+				size = 248293
+			}
+			create_pop = {
+				culture = tuareg # Dominant in Kidal and the Adrar des Ifoghas
+				religion = sunni
+				size = 134281
+			}
+			create_pop = {
+				culture = arab # Kounta and other Arab groups
+				religion = sunni
+				size = 42817
+			}
+			create_pop = {
+				culture = fulbe # Seasonal herders
+				religion = sunni
+				size = 56284
+			}
+		}
+	}
+	s:STATE_NIGER = {
+		region_state:FRN = {
+			create_pop = {
+				culture = tuareg # Dominant culture of the Air region
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = kanuri # Tebu/Toubou groups in the east (Bilma/Kawar)
+				religion = sunni
+				size = 31284
+			}
+			create_pop = {
+				culture = arab # Arab nomadic groups
+				religion = sunni
+				size = 12483
+			}
+			create_pop = {
+				culture = hausa # Urban merchants in Agadez
+				religion = sunni
+				size = 8271
+			}
+			create_pop = {
+				culture = french # Military and desert administrative staff
+				religion = catholic
+				size = 842
+			}
+		}
+	}
+	s:STATE_CHAD = {
+		region_state:FRN = {
+			create_pop = {
+				culture = kanuri # the Tebu (Toubou) of the north
+				religion = sunni
+				size = 184283
+			}
+			create_pop = {
+				culture = arab # Saharan Arab tribes and Shuwa Arabs
+				religion = sunni
+				size = 312847
+			}
+			create_pop = {
+				culture = fur # Ethnic groups on the border with Sudan (Wadi Fira/Ouaddai)
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = tuareg # Small nomadic presence in the northwest
+				religion = sunni
+				size = 8271
+			}
+			create_pop = {
+				culture = french # Military administrators in the Borkou-Ennedi-Tibesti (BET)
+				religion = catholic
+				size = 1142
+			}
+		}
+	}
+}

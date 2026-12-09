@@ -1,0 +1,765 @@
+﻿POPS = {
+	s:STATE_MALAYA = {
+		region_state:THA = {
+			create_pop = { culture = malay religion = sunni size = 842736 }
+			create_pop = { culture = thai religion = theravada size = 118472 }
+			create_pop = { culture = han religion = mahayana size = 38472 }
+		}
+	
+		# Singapore
+		region_state:UKN = {
+			create_pop = { culture = han religion = mahayana size = 728472 }
+			create_pop = { culture = malay religion = sunni size = 114736 }
+			create_pop = { culture = tamil religion = hindu size = 72843 }
+			create_pop = { culture = english religion = protestant size = 21472 }
+		}
+	
+		# The Federated States
+		region_state:SLG = { # Selangor (Kuala Lumpur area)
+			create_pop = { culture = han religion = mahayana size = 342736 }
+			create_pop = { culture = malay religion = sunni size = 214836 }
+			create_pop = { culture = tamil religion = hindu size = 148273 }
+		}
+		region_state:MPR = { # Perak
+			create_pop = { culture = han religion = mahayana size = 448273 }
+			create_pop = { culture = malay religion = sunni size = 384726 }
+			create_pop = { culture = tamil religion = hindu size = 184273 }
+		}
+		region_state:NSM = { # Negeri Sembilan
+			create_pop = { culture = malay religion = sunni size = 124836 }
+			create_pop = { culture = han religion = mahayana size = 114723 }
+			create_pop = { culture = tamil religion = hindu size = 42836 }
+		}
+		region_state:PHN = { # Pahang
+			create_pop = { culture = malay religion = sunni size = 184273 }
+			create_pop = { culture = han religion = mahayana size = 64273 }
+		}
+	
+		# The Unfederated States
+		region_state:JHR = { # Johor
+			create_pop = { culture = malay religion = sunni size = 342736 }
+			create_pop = { culture = han religion = mahayana size = 314827 }
+			create_pop = { culture = tamil religion = hindu size = 54273 }
+		}
+		region_state:KDH = { # Kedah
+			create_pop = { culture = malay religion = sunni size = 384726 }
+			create_pop = { culture = han religion = mahayana size = 114273 }
+			create_pop = { culture = thai religion = theravada size = 42836 }
+		}
+		region_state:KLN = { # Kelantan
+			create_pop = { culture = malay religion = sunni size = 414736 }
+			create_pop = { culture = han religion = mahayana size = 24836 }
+			create_pop = { culture = thai religion = theravada size = 12472 }
+		}
+		region_state:TGG = { # Terengganu
+			create_pop = { culture = malay religion = sunni size = 214836 }
+			create_pop = { culture = han religion = mahayana size = 14273 }
+		}
+		region_state:PRL = { # Perlis
+			create_pop = { culture = malay religion = sunni size = 64273 }
+			create_pop = { culture = thai religion = theravada size = 8472 }
+		}
+		
+		# Malayan Union
+		region_state:MLS = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 542736
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 314827
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 124736
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 18427
+			}
+			create_pop = {
+				culture = english
+				religion = protestant
+				size = 6472
+			}
+		}	
+	}
+	s:STATE_NORTH_BORNEO = {
+		region_state:UKN = {
+			create_pop = {
+				culture = dayak
+				religion = animist
+				size = 498273
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 248726
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 157263
+			}
+			create_pop = {
+				culture = english
+				religion = protestant
+				size = 4128
+			}
+		}
+	
+		region_state:SBR = {
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 42836
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 8472
+			}
+			create_pop = {
+				culture = english
+				religion = protestant
+				size = 412
+			}
+		}
+	}
+s:STATE_WEST_BORNEO = {
+	region_state:NEI = {
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 384721
+		}
+		create_pop = {
+			culture = dayak
+			religion = animist
+			size = 312847
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 142938
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 2481
+		}
+	}
+}
+s:STATE_EAST_BORNEO = {
+	region_state:NEI = {
+		create_pop = {
+			culture = dayak
+			religion = animist
+			size = 642813
+		}
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 482109
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 61284
+		}
+		create_pop = {
+			culture = dutch
+			religion = catholic
+			size = 3102
+		}
+	}
+}
+s:STATE_WEST_JAVA = {
+	region_state:INS = {
+		create_pop = {
+			culture = sundanese
+			religion = sunni
+			size = 7842910
+		}
+	}
+	region_state:NEI = {
+		create_pop = {
+			culture = sundanese
+			religion = sunni
+			size = 1284712
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 312847
+		}
+		create_pop = {
+			culture = dutch
+			religion = catholic
+			size = 48291
+		}
+	}
+}
+s:STATE_EAST_JAVA = {
+	region_state:NEI = {
+		create_pop = {
+			culture = javanese
+			religion = sunni
+			size = 8124938
+		}
+		create_pop = {
+			culture = madurese
+			religion = sunni
+			size = 2847123
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 184721
+		}
+	}
+	region_state:INS = {
+		create_pop = {
+			culture = javanese
+			religion = sunni
+			size = 1428371
+		}
+	}
+}
+s:STATE_CENTRAL_JAVA = {
+	region_state:NEI = {
+		create_pop = {
+			culture = javanese
+			religion = sunni
+			size = 9482713
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 12482
+		}
+	}
+	region_state:INS = {
+		create_pop = {
+			culture = javanese
+			religion = sunni
+			size = 4128374
+		}
+	}
+}
+s:STATE_NORTH_SUMATRA = {
+	region_state:INS = {
+		create_pop = {
+			culture = minang
+			religion = sunni
+			size = 1842931
+		}
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 512837
+		}
+	}
+	region_state:NEI = {
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 210482
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 42817
+		}
+	}
+}
+s:STATE_SOUTH_SUMATRA = {
+	region_state:NEI = {
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 612847
+		}
+		create_pop = {
+			culture = han
+			religion = mahayana
+			size = 128472
+		}
+	}
+	region_state:INS = {
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 1294812
+		}
+		create_pop = {
+			culture = javanese # Transmigration began early
+			religion = sunni
+			size = 84721
+		}
+	}
+}
+s:STATE_ACEH = {
+	region_state:INS = {
+		create_pop = {
+			culture = aceh
+			religion = sunni
+			size = 1382741
+		}
+		create_pop = {
+			culture = batak
+			religion = sunni
+			size = 482931
+		}
+	}
+	region_state:NEI = {
+		create_pop = {
+			culture = batak
+			religion = protestant
+			size = 210482
+		}
+		create_pop = {
+			culture = malay
+			religion = sunni
+			size = 312948
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 4812
+		}
+	}
+}
+s:STATE_WESTERN_NEW_GUINEA = {
+	region_state:NEI = {
+		create_pop = {
+			culture = papuan
+			religion = animist
+			size = 942810
+		}
+		create_pop = {
+			culture = moluccan
+			religion = sunni
+			size = 14283
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 3921
+		}
+	}
+}
+s:STATE_MOLUCCAS = {
+	region_state:NEI = {
+		create_pop = {
+			culture = moluccan
+			religion = sunni
+			size = 328471
+		}
+		create_pop = {
+			culture = moluccan
+			religion = protestant
+			size = 281042
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 1843
+		}
+	}
+}
+s:STATE_CELEBES = {
+	region_state:NEI = {
+		create_pop = {
+			culture = bugis
+			religion = sunni
+			size = 2842918
+		}
+		create_pop = {
+			culture = moluccan # Minahasan/Manado
+			religion = protestant
+			size = 642813
+		}
+		create_pop = {
+			culture = toraja
+			religion = animist
+			size = 312847
+		}
+		create_pop = {
+			culture = dutch
+			religion = protestant
+			size = 9284
+		}
+	}
+}
+	s:STATE_EASTERN_NEW_GUINEA = {
+		region_state:APP = {
+			create_pop = {
+				culture = papuan
+				religion = animist
+				size = 214832
+			}
+			create_pop = {
+				culture = papuan
+				religion = protestant
+				size = 42917
+			}
+			create_pop = {
+				culture = papuan
+				religion = catholic
+				size = 41283
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 2148
+			}
+		}
+		region_state:APG = {
+			create_pop = {
+				culture = melanesian
+				religion = animist
+				size = 482914
+			}
+			create_pop = {
+				culture = melanesian
+				religion = catholic
+				size = 112483
+			}
+			create_pop = {
+				culture = papuan
+				religion = animist
+				size = 84721
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 3842
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 2147
+			}
+		}
+	}
+	s:STATE_SUNDA_ISLANDS = {
+		region_state:NEI = {
+			create_pop = {
+				culture = balinese
+				religion = hindu
+				size = 1102934
+			}
+			create_pop = {
+				culture = malay # Sumbawa/Lombok mix
+				religion = sunni
+				size = 942817
+			}
+			create_pop = {
+				culture = moluccan # Flores/Timor mix
+				religion = catholic
+				size = 512839
+			}
+		}
+		region_state:PRT = {
+			create_pop = {
+				culture = timorese
+				religion = animist
+				size = 312847
+			}
+			create_pop = {
+				culture = timorese
+				religion = catholic
+				size = 124837
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 2104
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 4821
+			}
+		}
+	}
+	s:STATE_MINDANAO = {
+		region_state:FIL = {
+			create_pop = {
+				culture = filipino_mestizo
+				religion = catholic
+				size = 1128472
+			}
+			create_pop = {
+				culture = moro
+				religion = sunni
+				size = 942837
+			}
+			create_pop = {
+				culture = lumad
+				religion = animist
+				size = 312847
+			}
+	}
+	s:STATE_LUZON = {
+		region_state:FIL = {
+			create_pop = {
+				culture = filipino_mestizo
+				religion = catholic
+				size = 8912473
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 214837
+			}
+			create_pop = {
+			    culture = spanish
+				religion = catholic
+			    size = 14283
+			}
+			create_pop = {
+			    culture = american
+				religion = protestant
+			    size = 9482
+			}
+		}
+	}
+	s:STATE_VISAYAS = {
+		region_state:FIL = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 475
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 42813
+			}
+			create_pop = {
+				culture = filipino_mestizo
+				religion = catholic
+				size = 5612847
+			}
+		}
+	}
+	s:STATE_EAST_MICRONESIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = micronesian
+				religion = catholic
+				size = 38416
+			}
+			create_pop = {
+				culture = micronesian
+				religion = protestant
+				size = 21468
+			}
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 1384
+			}
+		}
+	}
+
+	s:STATE_WEST_MICRONESIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = micronesian
+				religion = catholic
+				size = 42168
+			}
+			create_pop = {
+				culture = micronesian
+				religion = protestant
+				size = 11432
+			}
+			create_pop = {
+				culture = japanese
+				religion = mahayana
+				size = 2147
+			}
+		}
+	}
+	s:STATE_SOLOMON_ISLANDS = {
+		region_state:UKN = {
+			create_pop = {
+				culture = melanesian
+				religion = protestant
+				size = 534168
+			}
+			create_pop = {
+				culture = melanesian
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = polynesian
+				religion = protestant
+				size = 21468
+			}
+			create_pop = {
+				culture = melanesian
+				religion = animist
+				size = 14319
+			}
+		}
+	}
+
+	s:STATE_NAURU = {
+		region_state:COA = {
+			create_pop = {
+				culture = micronesian
+				religion = protestant
+				size = 1643
+			}
+			create_pop = {
+				culture = micronesian
+				religion = catholic
+				size = 834
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 1164
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 247
+			}
+		}
+	}
+
+	s:STATE_FIJI = {
+		region_state:UKN = {
+			create_pop = {
+				culture = melanesian
+				religion = protestant
+				size = 482164
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 341682
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 62147
+			}
+			create_pop = {
+				culture = melanesian
+				religion = catholic
+				size = 46132
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 6241
+			}
+		}
+	}
+
+	s:STATE_VANUATU = {
+		region_state:VNT = {
+			create_pop = {
+				culture = melanesian
+				size = 92000
+			}
+		}
+	}
+
+	s:STATE_KANAK = {
+		region_state:FRN = {
+			create_pop = {
+				culture = melanesian
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = melanesian
+				religion = protestant
+				size = 43168
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 38416
+			}
+			create_pop = {
+				culture = javan
+				religion = sunni
+				size = 9241
+			}
+		}
+	}
+
+	s:STATE_BOUGAINVILLE = {
+		region_state:COA = {
+			create_pop = {
+				culture = melanesian
+				religion = catholic
+				size = 31462
+			}
+			create_pop = {
+				culture = melanesian
+				religion = protestant
+				size = 14168
+			}
+			create_pop = {
+				culture = australian
+				religion = protestant
+				size = 341
+			}
+		}
+	}
+
+	s:STATE_TAHITI = {
+		region_state:FRN = {
+			create_pop = {
+				culture = polynesian
+				religion = protestant
+				size = 184316
+			}
+			create_pop = {
+				culture = polynesian
+				religion = catholic
+				size = 83416
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 24163
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 14319
+			}
+		}
+	}
+
+	s:STATE_TONGA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = tonga
+				religion = protestant
+				size = 94168
+			}
+			create_pop = {
+				culture = tonga
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+}

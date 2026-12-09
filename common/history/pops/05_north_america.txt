@@ -1,0 +1,1734 @@
+﻿POPS = {
+	s:STATE_DISTRICT_OF_COLUMBIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 421683
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 284319
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 53421
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 24168
+			}
+		}
+	}
+	s:STATE_LOUISIANA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 914632
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 841316
+			}
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 734219
+			}
+			create_pop = {
+				culture = afro_american
+				religion = catholic
+				size = 94168
+			}
+		}
+	}
+	s:STATE_NEW_YORK = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 5341682
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 4682143
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 2143168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 784163
+			}
+			create_pop = {
+				culture = yankee
+				religion = orthodox
+				size = 214682
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 184316
+			}
+		}
+	}
+	s:STATE_VIRGINIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2146318
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 743162
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 62147
+			}
+		}
+	}
+	s:STATE_ALASKA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 58214
+			}
+			create_pop = {
+				culture = athabaskan # tlingit
+				religion = protestant
+				size = 14321
+			}
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 12146
+			}
+			create_pop = {
+				culture = athabaskan # aleut
+				religion = orthodox
+				size = 6239
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 5142
+			}
+		}
+	}
+	s:STATE_WASHINGTON = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1943168
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 241683
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 31462
+			}
+			create_pop = {
+				culture = nez_perce
+				religion = protestant
+				size = 11432
+			}
+		}
+	}
+	s:STATE_OREGON = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1243168
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 138416
+			}
+		}
+	}
+	s:STATE_IDAHO = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 484316
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 46132
+			}
+		}
+	}
+	s:STATE_COLORADO = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 894316
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 184319
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 62147
+			}
+		}
+	}
+	s:STATE_WYOMING = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 224316
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 34168
+			}
+			create_pop = {
+				culture = paiute
+				religion = protestant
+				size = 3241
+			}
+		}
+	}
+	s:STATE_MONTANA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 384162
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 124316
+			}
+			create_pop = {
+				culture = siouan # crow
+				religion = protestant
+				size = 18431
+			}
+			create_pop = {
+				culture = siouan # blackfoot
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_NORTH_DAKOTA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 413682
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = siouan
+				religion = protestant
+				size = 21463
+			}
+		}
+	}
+	s:STATE_SOUTH_DAKOTA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 462147
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 138416
+			}
+			create_pop = {
+				culture = siouan
+				religion = protestant
+				size = 28143
+			}
+			create_pop = {
+				culture = siouan
+				religion = animist
+				size = 14319
+			}
+		}
+	}
+	s:STATE_NEBRASKA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 284163
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 21463
+			}
+		}
+	}
+	s:STATE_KANSAS = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1534216
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 264318
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 68431
+			}
+		}
+	}
+	s:STATE_OKLAHOMA = {
+		region_state:USM = {
+			ccreate_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1843162
+			}
+			create_pop = {
+				culture = cherokee
+				religion = protestant
+				size = 94168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 143216
+			}
+			create_pop = {
+				culture = caddoan
+				religion = protestant
+				size = 38416
+			}
+			create_pop = {
+				culture = muskogean
+				religion = protestant
+				size = 28146
+			}
+		}
+	}
+	s:STATE_ARKANSAS = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1421683
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 482164
+			}
+		}
+	}
+	s:STATE_MISSOURI = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 2841632
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 734168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 294163
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 64319
+			}
+		}
+	}
+	s:STATE_IOWA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 2043168
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 482164
+			}
+		}
+	}
+	s:STATE_MINNESOTA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 2084163
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 764319
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 38416
+			}
+			create_pop = {
+				culture = algonquian
+				religion = protestant
+				size = 14319
+			}
+		}
+	}
+	s:STATE_WISCONSIN = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1984316
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 1143168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 43168
+			}
+			create_pop = {
+				culture = algonquian
+				religion = catholic
+				size = 11432
+			}
+		}
+	}
+	s:STATE_INDIANA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 2941683
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 542168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 168431
+			}
+		}
+	}
+	s:STATE_MICHIGAN = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 3842167
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 1684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 543162
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 94132
+			}
+			create_pop = {
+				culture = yankee
+				religion = orthodox
+				size = 62147
+			}
+		}
+	}
+	s:STATE_OHIO = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 5342168
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 1684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 431682
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 143216
+			}
+			create_pop = {
+				culture = yankee
+				religion = orthodox
+				size = 62147
+			}
+		}
+	}
+	s:STATE_KENTUCKY = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2384162
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 241683
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 214316
+			}
+		}
+	}
+	s:STATE_TENNESSEE = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2484163
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 543168
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 32146
+			}
+		}
+	}
+	s:STATE_MISSISSIPPI = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1143168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 984163
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 16843
+			}
+		}
+	}
+	s:STATE_ALABAMA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2073842
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 918346
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 21634
+			}
+		}
+	}
+	s:STATE_FLORIDA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 624139
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = muskogean
+				religion = catholic
+				size = 34168
+			}
+		}
+	}
+	s:STATE_GEORGIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2143168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 1134216
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 32146
+			}
+		}
+	}
+	s:STATE_WEST_VIRGINIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 114316
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 74163
+			}
+		}
+	}
+	s:STATE_MARYLAND = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1384162
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 431682
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 384169
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 78431
+			}
+		}
+	}
+
+	s:STATE_DELAWARE = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 214683
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 53416
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 28146
+			}
+		}
+	}
+
+	s:STATE_PENNSYLVANIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 5842167
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 2684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 543168
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 384162
+			}
+			create_pop = {
+				culture = yankee
+				religion = orthodox
+				size = 114316
+			}
+		}
+	}
+	s:STATE_NEW_JERSEY = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 1843162
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1764319
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 384162
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 264319
+			}
+		}
+	}
+	s:STATE_ILLINOIS = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 4682134
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 2413168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 534216
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 384162
+			}
+			create_pop = {
+				culture = yankee
+				religion = orthodox
+				size = 92146
+			}
+		}
+	}
+	s:STATE_RHODE_ISLAND = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 431682
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 314628
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 24136
+			}
+		}
+	}
+	s:STATE_CONNECTICUT = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 834167
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 74316
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 42168
+			}
+		}
+	}
+	s:STATE_MASSACHUSETTS = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 2146318
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 1943168
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 243168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 84163
+			}
+		}
+	}
+	s:STATE_NEW_HAMPSHIRE = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 341682
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 184319
+			}
+		}
+	}
+	s:STATE_VERMONT = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 264319
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 94168
+			}
+		}
+	}
+	s:STATE_MAINE = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 643218
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 241683
+			}
+		}
+	}
+	s:STATE_NORTH_CAROLINA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 2684319
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 984163
+			}
+			create_pop = {
+				culture = cherokee
+				religion = protestant
+				size = 18432
+			}
+		}
+	}
+	s:STATE_UTAH = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = mormon
+				size = 584163
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 32146
+			}
+		}
+	}
+	s:STATE_SOUTH_CAROLINA = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 1143168
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 834162
+			}
+		}
+	}
+	s:STATE_HAWAIIAN_ISLANDS = {
+		region_state:USM = {
+			create_pop = {
+				culture = japanese
+				religion = mahayana
+				size = 174319
+			}
+			create_pop = {
+				culture = hawaiian
+				religion = protestant
+				size = 84132
+			}
+			create_pop = {
+				culture = filipino
+				religion = catholic
+				size = 62147
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 54316
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 32146
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 21468
+			}
+		}
+	}
+	s:STATE_ONTARIO = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 2964132
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = jewish
+				size = 74316
+			}
+			create_pop = {
+				culture = inuit # ojibwa
+				religion = protestant
+				size = 14321
+			}
+		}
+	}
+	s:STATE_NEW_BRUNSWICK = {
+		# New Brunswick: 119457 in 1834, not counting First Nations
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 542168
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 643217
+			}
+			create_pop = {
+				culture = micmac
+				religion = catholic
+				size = 4613
+			}
+		}
+	}
+	s:STATE_QUEBEC = {
+		region_state:DOC = {
+			create_pop = {
+				culture = franco_canadian
+				religion = catholic
+				size = 3146283
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 482164
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = jewish
+				size = 64319
+			}
+			create_pop = {
+				culture = cree
+				religion = protestant
+				size = 8341
+			}
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 3217
+			}
+		}
+	}
+	s:STATE_NEWFOUNDLAND = {
+		region_state:UKN = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 214683
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 114316
+			}
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 1432
+			}
+			create_pop = {
+				culture = inuit # naskapi
+				religion = protestant
+				size = 816
+			}
+		}
+	}
+	s:STATE_ALBERTA = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 584163
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 46219
+			}
+			create_pop = {
+				culture = metis
+				religion = catholic
+				size = 11432
+			}
+		}
+	}
+	s:STATE_BRITISH_COLUMBIA = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 834162
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 124316
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 11432
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 9214
+			}
+			create_pop = {
+				culture = inuit # haida
+				religion = protestant
+				size = 7431
+			}
+		}
+	}
+	s:STATE_SASKATCHEWAN = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 542168
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 184316
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 53416
+			}
+			create_pop = {
+				culture = cree
+				religion = protestant
+				size = 24168
+			}
+		}
+	}
+	s:STATE_MANITOBA = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 514321
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = catholic
+				size = 143216
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 62147
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = catholic
+				size = 21463
+			}
+			create_pop = {
+				culture = cree
+				religion = protestant
+				size = 18432
+			}
+		}
+	}
+	s:STATE_YUKON_TERRITORY = {
+		region_state:DOC = {
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 6431
+			}
+			create_pop = {
+				culture = athabaskan
+				religion = protestant
+				size = 1843
+			}
+		}
+	}
+	s:STATE_NORTHWEST_TERRITORIES = {
+		region_state:DOC = {
+			create_pop = {
+				culture = athabaskan
+				religion = catholic
+				size = 4316
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 3841
+			}
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 2164
+			}
+		}
+	}
+	s:STATE_NUNAVUT = {
+		region_state:DOC = {
+			create_pop = {
+				culture = inuit
+				religion = protestant
+				size = 6843
+			}
+			create_pop = {
+				culture = anglo_canadian
+				religion = protestant
+				size = 416
+			}
+		}
+	}
+	s:STATE_BERMUDA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = afro_caribbean
+				religion = protestant
+				size = 38416
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 18431
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 6247
+			}
+		}
+	}
+	s:STATE_TEXAS = {
+		region_state:USM = {
+			create_pop = {
+				culture = dixie
+				religion = protestant
+				size = 4843162
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 942168
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 834167
+			}
+			create_pop = {
+				culture = dixie
+				religion = catholic
+				size = 413682
+			}
+		}
+	}
+	s:STATE_NEVADA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 104319
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 34168
+			}
+			create_pop = {
+				culture = paiute
+				religion = animist
+				size = 5214
+			}
+		}
+	}
+	s:STATE_ARIZONA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 431682
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 124319
+			}
+			create_pop = {
+				culture = navajo
+				religion = animist
+				size = 62147
+			}
+			create_pop = {
+				culture = apache
+				religion = animist
+				size = 14316
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 38416
+			}
+		}
+	}
+	s:STATE_NEW_MEXICO = {
+		region_state:USM = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 274319
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 241368
+			}
+			create_pop = {
+				culture = navajo
+				religion = animist
+				size = 42168
+			}
+			create_pop = {
+				culture = pueblo
+				religion = catholic
+				size = 24163
+			}
+		}
+	}
+	s:STATE_CALIFORNIA = {
+		region_state:USM = {
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 6143219
+			}
+			create_pop = {
+				culture = yankee
+				religion = catholic
+				size = 1943168
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = yankee
+				religion = jewish
+				size = 342167
+			}
+			create_pop = {
+				culture = afro_american
+				religion = protestant
+				size = 316428
+			}
+			create_pop = {
+				culture = chinese
+				religion = mahayana
+				size = 94132
+			}
+			create_pop = {
+				culture = japanese
+				religion = mahayana
+				size = 82146
+			}
+			create_pop = {
+				culture = filipino
+				religion = catholic
+				size = 43168
+			}
+		}
+	}
+	s:STATE_SONORA = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 468413
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 14319
+			}
+			create_pop = {
+				culture = mexican
+				religion = protestant
+				size = 6241
+			}
+		}
+	}
+	s:STATE_CHIHUAHUA = { # total population: 132189 (1830), 147600 (1840)
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 784163
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 34162
+			}
+			create_pop = {
+				culture = dutch
+				religion = protestant # Mennonites
+				size = 18431
+			}
+		}
+	}
+	s:STATE_RIO_GRANDE = { # Coahuila, Nuevo Leon and Tamaulipas. est. pop 182352 in 1830, 266647 in 1840
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 1431682
+			}
+			create_pop = {
+				culture = mexican
+				religion = protestant
+				size = 38416
+			}
+			create_pop = {
+				culture = yankee
+				religion = protestant
+				size = 4217
+			}
+		}
+	}
+	s:STATE_VERACRUZ = { # 242658 in 1830, 259463 in 1840
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 1432168
+			}
+			create_pop = {
+				culture = nahua # totonac
+				religion = catholic
+				size = 184319
+			}
+			create_pop = {
+				culture = nahua
+				religion = catholic
+				size = 142163
+			}
+			create_pop = {
+				culture = nahua # huastec
+				religion = catholic
+				size = 62147
+			}
+		}
+	}
+	s:STATE_DURANGO = { # est. total of 156999. 153810 in 1830, 160187 in 1840
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 534168
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 6247
+			}
+		}
+	}
+	s:STATE_SINALOA = { # est. total of 134941. 122285 in 1830, 147596 in 1840
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 584163
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 18432
+			}
+		}
+	}
+	# San Luis Potosi:	302390 in 1830, 326559 in 1840, so averaging out to 314475
+	# Guanajuato:		442916 in 1830, 591401 in 1840, so averaging out to 517159
+	# Queretaro:		114437 in 1830, 122962 in 1840, so averaging out to 118699
+	# working total number of 950333
+	s:STATE_BAJIO = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 2146318
+			}
+			create_pop = {
+				culture = nahua
+				religion = catholic
+				size = 34168
+			}
+			create_pop = {
+				culture = tarascan
+				religion = catholic
+				size = 12431
+			}
+		}
+	}
+	# Yucatan proper: 	417947 in 1830, 420726 in 1840, so averaging out to 419337
+	# Campeche:			64053 in 1830, 72707 in 1840, so averaging out to 68380
+	# Tabasco:			58518 in 1830, 63919 in 1840, so averaging out to 61219
+	# working total number of 548936
+	s:STATE_YUCATAN = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mayan # Yucatec Maya
+				religion = catholic
+				size = 942168
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 684319
+			}
+			create_pop = {
+				culture = mayan # Tabasco Maya
+				religion = catholic
+				size = 46132
+			}
+		}
+	}
+	# Mexico state (incl. Hidalgo): 1050153 in 1830, 1145759 in 1840, so averaging out to 1097956
+	# Puebla: 610950 in 1830, 661524 in 1840, so averaging out to 636237
+	# Tlaxcala: 72271 in 1830, 81524 in 1840, so averaging out to 76897
+	# working total number of 1811090
+	s:STATE_MEXICO = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 6843162
+			}
+			create_pop = {
+				culture = nahua
+				religion = catholic
+				size = 462193
+			}
+			create_pop = {
+				culture = nahua # otomie
+				religion = catholic
+				size = 284168
+			}
+			create_pop = {
+				culture = nahua # mazahua
+				religion = catholic
+				size = 94163
+			}
+			create_pop = {
+				culture = mexican
+				religion = jewish
+				size = 21468
+			}
+		}
+	}
+
+	# total of 231319. This number was revealed to me in a dream.
+	# jk. Couldn't find estimates for Guerrero in 1830 or 1840, but they could be found for 1870 onwards, so some math trickery was done. Neighboring Oaxaca's estimated 1835 population is 74.7% of its 1870 population, and 50.61% of its 1900 population, so those percentages were applied to Guerrero's 1870 and 1900 population figures, and the two results were averaged together into the above.
+	s:STATE_GUERRERO = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 643218
+			}
+			create_pop = {
+				culture = nahua
+				religion = catholic
+				size = 231468
+			}
+			create_pop = {
+				culture = zapotec
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_OAXACA = { # approx 479674. 457504 in 1830, 501844 in 1840.
+		region_state:MXE = {
+			create_pop = {
+				culture = zapotec
+				religion = catholic
+				size = 432168
+			}
+			create_pop = {
+				culture = mixtec
+				religion = catholic
+				size = 384162
+			}
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 314628
+			}
+			create_pop = {
+				culture = mayan # mazatec
+				religion = catholic
+				size = 92416
+			}
+			create_pop = {
+				culture = mayan # chinantec
+				religion = catholic
+				size = 54163
+			}
+			create_pop = {
+				culture = mixtec # mixe
+				religion = catholic
+				size = 46132
+			}
+		}
+	}
+	# Jalisco: 656881 in 1830, 691397 in 1840, so averaging out to 674139
+	# Michoacan: 435281 in 1830, 497537 in 1840, so averaging out to 466409
+	# Colima: 45838 in 1830, 53389 in 1840, so averaging out to 49614
+	# working total of 1190162
+	# 1.5858
+	s:STATE_JALISCO = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 3416283
+			}
+			create_pop = {
+				culture = oodham
+				religion = catholic
+				size = 168431
+			}
+			create_pop = {
+				culture = oodham
+				religion = animist
+				size = 14319
+			}
+		}
+	}
+	# Zacatecas: 222918 in 1830, 274380 in 1840, so averaging out to 248649
+	# Aguascalientes: 57125 in 1830, 72193, so averaging out to 64659
+	# working total of 313308
+	s:STATE_ZACATECAS = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 834162
+			}
+			create_pop = {
+				culture = nahua
+				religion = catholic
+				size = 11432
+			}
+		}
+	}
+	# 121424 in 1830, 138595 in 1840
+	# working total of 130010
+	s:STATE_CHIAPAS = {
+		region_state:GTM = {
+			create_pop = {
+				culture = mayan
+				religion = catholic
+				size = 184316
+			}
+			create_pop = {
+				culture = central_american
+				religion = catholic
+				size = 92416
+			}
+			create_pop = {
+				culture = central_american
+				religion = protestant
+				size = 14319
+			}
+		}
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 482164
+			}
+			create_pop = {
+				culture = mayan # Tzotzil / Tzeltal / Chol
+				religion = catholic
+				size = 341682
+			}
+			create_pop = {
+				culture = zapotec
+				religion = catholic
+				size = 24163
+			}
+		}
+	}
+	s:STATE_BAJA_CALIFORNIA = {
+		region_state:MXE = {
+			create_pop = {
+				culture = mexican
+				religion = catholic
+				size = 214683
+			}
+			create_pop = {
+				culture = mexican
+				religion = protestant
+				size = 3164
+			}
+		}
+	}
+}

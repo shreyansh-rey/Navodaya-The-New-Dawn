@@ -1,0 +1,1539 @@
+﻿POPS = {
+	s:STATE_DZUNGARIA = {
+		region_state:XNJ = {
+			create_pop = {
+				culture = uighur
+				religion = sunni
+				size = 642736
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 384726
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 214836
+			}
+			create_pop = {
+				culture = mongol # Oirats
+				religion = gelugpa
+				size = 48216
+			}
+			create_pop = {
+				culture = russian # White Russian refugees and Soviet workers
+				religion = orthodox
+				size = 18472
+			}
+		}
+	}
+	s:STATE_TIANSHAN = {
+		region_state:XNJ = {
+			create_pop = {
+				culture = uighur
+				religion = sunni
+				size = 1842736
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 142817
+			}
+			create_pop = {
+				culture = han #hui
+				religion = sunni
+				size = 84216
+			}
+			create_pop = {
+				culture = tajik # Sarikoli/Wakhi pops in the west
+				religion = shiite
+				size = 12472
+			}
+		}
+	}
+	s:STATE_SICHUAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 46128473
+			}
+			create_pop = {
+				culture = yi
+				religion = animist
+				size = 942813
+			}
+			create_pop = {
+				culture = tibetan
+				religion = gelugpa
+				size = 512847
+			}
+		}
+	}
+	s:STATE_YUNNAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 8124837
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 1248372
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 412847
+			}
+		}
+	}
+	s:STATE_GUIZHOU = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 7124837
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 2847123
+			}
+		}
+	}
+	s:STATE_SHAOZHOU = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han # Cantonese / Hakka / Teochew
+				religion = mahayana
+				size = 21483721
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 112483
+			}
+		}
+		
+		region_state:UKN = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 1684283
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 41283
+			}
+			
+			#Administrators, servicemen, Officers
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 18472
+			}
+			
+			#Indian Empire Police Force
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 3420
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 2196
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 3184
+			}
+		}
+	}
+	s:STATE_ALXA = {
+		region_state:CCP = {
+			create_pop = {
+				culture = mongol
+				size = 312847
+			}
+			create_pop = {
+				culture = manchu
+				size = 196
+			}
+			create_pop = {
+				culture = han
+				size = 142938
+			}
+		}
+	}
+	# Renamed Monan
+	s:STATE_HINGGAN = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 2847219
+			}
+			create_pop = {
+				culture = mongol
+				religion = gelugpa
+				size = 842931
+			}
+		}
+	}
+	s:STATE_GUANGXI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 9128472
+			}
+			create_pop = {
+				culture = han #zhuang
+				religion = animist
+				size = 6428317
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 412847
+			}
+		}
+	}
+	s:STATE_BEIJING = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 9128472
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 184293
+			}
+			create_pop = {
+				culture = manchu
+				religion = mahayana
+				size = 112483
+			}
+		}
+	}
+	s:STATE_SHENGJING = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 12482937
+			}
+			create_pop = {
+				culture = manchu
+				religion = mahayana
+				size = 642813
+			}
+			create_pop = {
+				culture = japanese # nanfaren
+				religion = shinto
+				size = 12483
+			}
+		}
+	}
+	s:STATE_SOUTHERN_MANCHURIA = {
+		region_state:CCP = {
+			create_pop = {
+				culture = manchu
+				religion = mahayana
+				size = 412837
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 7248312
+			}
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 184721
+			}
+		}
+	}
+	s:STATE_NORTHERN_MANCHURIA = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 5128473
+			}
+			create_pop = {
+				culture = manchu
+				religion = mahayana
+				size = 284721
+			}
+			create_pop = {
+				culture = mongol
+				religion = gelugpa
+				size = 92847
+			}
+		}
+	}
+	s:STATE_SHANXI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 14283741
+			}
+		}
+	}
+	s:STATE_NINGXIA = {
+		region_state:KMT = {
+			create_pop = {
+				culture = hui # Ma Clique
+				religion = sunni
+				size = 1428374
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 2847123
+			}
+		}
+	}
+	s:STATE_GANSU = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 1842931
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 412847
+			}
+			create_pop = {
+				culture = tibetan
+				religion = gelugpa
+				size = 84293
+			}
+		}
+	}
+	s:STATE_XIAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 11482937
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 642813
+			}
+		}
+	}
+	s:STATE_QINGHAI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = tibetan
+				religion = gelugpa
+				size = 542813
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 384721
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 214837
+			}
+		}
+	}
+	s:STATE_CHONGQING = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 12847293
+			}
+		}
+	}
+	s:STATE_GUANGDONG = {
+		region_state:PRT = {
+			create_pop = {
+				culture = han
+				size = 298472
+				religion = mahayana
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 7512
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 24837
+			}
+		}
+		
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 14283742
+			}
+			create_pop = {
+				culture = miao # In Hainan
+				religion = animist
+				size = 542817
+			}
+		}
+	}
+	s:STATE_FUJIAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 12483721
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 84721
+			}
+		}
+	}
+	s:STATE_ZHEJIANG = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 21483721
+			}
+			create_pop = {
+				culture = han
+				religion = catholic
+				size = 142837
+			}
+		}
+	}
+	s:STATE_JIANGSU = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 18472193
+			}
+		}
+	}
+	s:STATE_NANJING = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 6128472
+			}
+			create_pop = {
+				culture = american
+				religion = protestant
+				size = 4128
+			}
+		}
+	}
+	s:STATE_HENAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 842913
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 28471293
+			}
+		}
+	}
+	s:STATE_ZHILI = {
+		region_state:CCP = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 18472193
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 214837
+			}
+		}
+	}
+	s:STATE_JIANGXI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 14283741
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 42817
+			}
+		}
+	}
+	s:STATE_SOUTHERN_ANHUI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 10124837
+			}
+		}
+	}
+	s:STATE_NORTHERN_ANHUI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 12483721
+			}
+		}
+	}
+	s:STATE_WESTERN_HUBEI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 11248372
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 142837
+			}
+		}
+	}
+	s:STATE_EASTERN_HUBEI = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 14283721
+			}
+			create_pop = {
+				culture = hui
+				religion = sunni
+				size = 84293
+			}
+		}
+	}
+	s:STATE_HUNAN = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 26482913
+			}
+			create_pop = {
+				culture = miao
+				religion = animist
+				size = 642813
+			}
+		}
+	}
+	s:STATE_FORMOSA = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 6128472
+			}
+			create_pop = {
+				culture = yuanzhumin
+				religion = animist
+				size = 164283
+			}
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 18472
+			}
+		}
+	}
+	s:STATE_SHANDONG = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 38472913
+			}
+		}
+	}
+	s:STATE_SUZHOU = {
+		region_state:KMT = {
+			create_pop = {
+				culture = han
+				size = 14283742
+				religion = mahayana
+			}
+			create_pop = {
+				culture = han
+				size = 312847
+				religion = catholic
+			}
+			create_pop = {
+				culture = han
+				size = 142837
+				religion = protestant
+			}
+			create_pop = {
+				culture = english
+				size = 12483
+				religion = protestant
+			}
+			create_pop = {
+				culture = french
+				size = 6428
+				religion = catholic
+			}
+		}
+	}
+	# Population of Outer Mongolia should be somewhat over 600,000, but I could not find data for a more granular distribution in regards to West vs East. Due to the existence of more banners in the East, I have assumed this also means a somewhat higher population.
+	# Good instinct because the ingame state of Urga contains Ulaanbaatar and most non nomadic mongols at that time lived in Ulaanbaatar, So East Mongolia would have the higher population.
+	
+	s:STATE_ULIASTAI = {
+		region_state:CMN = {
+			create_pop = {
+				culture = mongol
+				religion = gelugpa # Tibetan Buddhism
+				size = 314273
+			}
+			create_pop = {
+				culture = kazak # Significant minority in the far west (Bayan-Olgii), a Turko-Mongol tribe actually
+				#fun fact, in a fantasy world I've built, some of the Ork population (Ork in my world are not green ghouls but just normal ostracized human ethnicities, some deformed like the Falmer) 
+				#derive from turko mongols irl and their holy scriptures I've called Olgha. Olgha is a turkic word for Scribe. Kind of similar to The Elder Scrolls Oghma, 
+				#although Oghma is just the celtic god of knowledge, also depicted as a scribe! I also have an Orkish city named "Bilgi", which is a similar word to Bayan, meaning King or leader.
+				religion = sunni
+				size = 38472
+			}
+			create_pop = {
+				culture = mongol
+				religion = animist # Shamanistic traditions
+				size = 12436
+			}
+		}
+	}
+	
+	s:STATE_URGA = {
+		region_state:CMN = {
+			create_pop = {
+				culture = mongol
+				religion = gelugpa
+				size = 382736
+			}
+			create_pop = {
+				culture = russian # Soviet advisors, technicians, and military
+				religion = orthodox
+				size = 14827
+			}
+			create_pop = {
+				culture = han # Residual Chinese merchant population
+				religion = mahayana
+				size = 8216
+			}
+			create_pop = {
+				culture = mongol
+				religion = atheism # The growing Party elite/secularists
+				size = 5472
+			}
+		}
+	}
+	s:STATE_CAMBODIA = {
+		region_state:CMD = {
+			create_pop = {
+				culture = khmer
+				religion = theravada
+				size = 3142736
+			}
+			create_pop = {
+				culture = vietnamese # Concentrated along the Mekong/Tonle Sap
+				religion = mahayana
+				size = 348472
+			}
+			create_pop = {
+				culture = han # Significant urban merchant population
+				religion = mahayana
+				pop_type = shopkeepers
+				size = 184273
+			}
+			create_pop = {
+				culture = khmer # Cham, The Muslim minority
+				religion = sunni
+				size = 84216
+			}
+			create_pop = {
+				culture = mon # Mon, upland "Khmer Loeu" tribes
+				religion = animist
+				size = 42836
+			}
+			create_pop = {
+				culture = french
+				pop_type = bureaucrats
+				religion = catholic
+				size = 4847
+			}
+		}
+	}
+	s:STATE_BANGKOK = {
+		region_state:THA = {
+			create_pop = {
+				culture = thai
+				religion = theravada
+				size = 4824736
+			}
+			create_pop = {
+				culture = han # Teochew/Hokkien merchants in Bangkok
+				religion = mahayana
+				size = 842736
+			}
+			create_pop = {
+				culture = mon # Historical Mon settlements in Central Thailand
+				religion = theravada
+				size = 148472
+			}
+			create_pop = {
+				culture = khmer
+				religion = theravada
+				size = 64273
+			}
+		}
+	}
+	s:STATE_TONKIN = {
+		region_state:VMN = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 8247360
+			}
+			create_pop = {
+				culture = hmong
+				religion = animist
+				size = 482736
+			}
+			create_pop = {
+				culture = thai # Tai-Dam and Tai-Don peoples
+				religion = animist
+				size = 314827
+			}
+		}
+		region_state:FRN = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 1482736
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = catholic # Strong Catholic urban base
+				size = 214836
+			}
+			create_pop = {
+				culture = han
+				religion = mahayana
+				size = 142836
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 18472
+			}
+		}
+	}
+	s:STATE_ANNAM = {
+		region_state:VMN = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 4242736
+			}
+			create_pop = {
+				culture = mon # Montagnard tribes (Uplanders)
+				religion = animist
+				size = 382736
+			}
+		}
+		region_state:ANM = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 1697572
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = catholic
+				size = 122736
+			}
+			create_pop = {
+				culture = cham
+				religion = sunni
+				size = 24472
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 4218
+			}
+		}
+	}
+	s:STATE_MEKONG = {
+		region_state:FRN = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 3842736
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = catholic # Huge influence in the South
+				size = 482736
+			}
+			create_pop = {
+				culture = han # Cholon (Saigon's Chinatown)
+				religion = mahayana
+				size = 642736
+			}
+			create_pop = {
+				culture = khmer # Khmer Krom in the Mekong Delta
+				religion = theravada
+				size = 384726
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 24836
+			}
+		}
+		region_state:VMN = {
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 842736
+			}
+		}
+	}
+	s:STATE_LAOS = {
+		region_state:LOS = { # Kingdom of Laos
+			create_pop = {
+				culture = lao
+				religion = theravada
+				size = 842736
+			}
+			create_pop = {
+				culture = miao # Upland hmong tribes (Lao Soung)
+				religion = animist
+				size = 214836
+			}
+			create_pop = {
+				culture = mon # mon, Khmu/Austroasiatic groups
+				religion = animist
+				size = 184273
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 38472
+			}
+			create_pop = {
+				culture = han # Merchant class in Luang Prabang/Vientiane
+				religion = mahayana
+				pop_type = shopkeepers
+				size = 12847
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				pop_type = bureaucrats
+				size = 1243
+			}
+		}
+	}
+	s:STATE_CHIANG_MAI = {
+		region_state:THA = {
+			create_pop = {
+				culture = lao # Lanna people
+				religion = theravada
+				size = 1842736
+			}
+			create_pop = {
+				culture = thai
+				religion = theravada
+				size = 482736
+			}
+			create_pop = {
+				culture = shan # Bordering the Shan States
+				religion = theravada
+				size = 114836
+			}
+			create_pop = {
+				culture = mon # Hmong, Hill tribes
+				religion = animist
+				size = 42836
+			}
+		}
+	}
+	s:STATE_NAKHON_RATCHASIMA = { # Isan Region (The Northeast)
+		region_state:THA = {
+			create_pop = {
+				culture = lao # Isan people
+				religion = theravada
+				size = 3842736
+			}
+			create_pop = {
+				culture = thai
+				religion = theravada
+				size = 1142736
+			}
+			create_pop = {
+				culture = khmer
+				religion = theravada
+				size = 248472
+			}
+			create_pop = {
+				culture = vietnamese
+				religion = mahayana
+				size = 32847
+			}
+		}
+	}
+	s:STATE_TENASSERIM = {
+		region_state:MYN = {
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 180800
+			}
+			create_pop = {
+				culture = karen
+				religion = animist
+				size = 180800
+			}
+			create_pop = {
+				culture = karen
+				religion = protestant
+				size = 180800
+			}
+			create_pop = {
+				culture = mon
+				religion = theravada
+				size = 180800
+			}
+			create_pop = {
+				culture = burmese
+				religion = animist
+				size = 180800
+			}
+			create_pop = {
+				culture = mon
+				religion = animist
+				size = 180800
+			}
+			create_pop = {
+				culture = burmese
+				religion = protestant
+				size = 180800
+			}
+			create_pop = {
+				culture = karen
+				religion = theravada
+				size = 180800
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 16842
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 9347
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 5276
+			}
+		}
+		region_state:THA = {
+			create_pop = {
+				culture = thai
+				religion = theravada
+				size = 1248736
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 114273
+			}
+			create_pop = {
+				culture = han # Tin mining communities
+				religion = mahayana
+				size = 84726
+			}
+		}
+	}
+	s:STATE_KACHIN = {
+		region_state:MYN = {
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 2148362
+			}
+			create_pop = {
+				culture = burmese
+				religion = animist
+				size = 84273
+			}
+			create_pop = {
+				culture = kachin
+				religion = protestant
+				size = 786421
+			}
+			create_pop = {
+				culture = kachin
+				religion = animist
+				size = 218374
+			}
+			create_pop = {
+				culture = naga
+				religion = animist
+				size = 402736
+			}
+			create_pop = {
+				culture = naga
+				religion = protestant
+				size = 128463
+			}
+			create_pop = {
+				culture = shan
+				religion = theravada
+				size = 148372
+			}
+			create_pop = {
+				culture = burmese
+				religion = protestant
+				size = 25483
+			}
+		}
+	}
+	s:STATE_SHAN_STATES = {
+		region_state:MSS = {
+			create_pop = {
+				culture = shan
+				religion = theravada
+				size = 1784216
+			}
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 462731
+			}
+			create_pop = {
+				culture = kachin
+				religion = protestant
+				size = 318472
+			}
+			create_pop = {
+				culture = karen
+				religion = animist
+				size = 84216
+			}
+			create_pop = {
+				culture = wa
+				religion = animist
+				size = 284736
+			}
+			create_pop = {
+				culture = chin
+				religion = protestant
+				size = 192847
+			}
+			create_pop = {
+				culture = chin
+				religion = animist
+				size = 78421
+			}
+			create_pop = {
+				culture = shan
+				religion = animist
+				size = 102842
+			}
+			create_pop = {
+				culture = karen
+				religion = theravada
+				size = 17480
+			}
+		}
+	}
+
+	s:STATE_MANDALAY = {
+		region_state:MYN = {
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 5721846
+			}
+			create_pop = {
+				culture = burmese
+				religion = animist
+				size = 132847
+			}
+			create_pop = {
+				culture = lushai
+				religion = animist
+				size = 284736
+			}
+			create_pop = {
+				culture = naga
+				religion = theravada
+				size = 241863
+			}
+			create_pop = {
+				culture = naga
+				religion = protestant
+				size = 68472
+			}
+			create_pop = {
+				culture = lushai
+				religion = animist
+				size = 312847
+			}
+			create_pop = {
+				culture = karen
+				religion = protestant
+				size = 102736
+			}
+			create_pop = {
+				culture = burmese
+				religion = protestant
+				size = 41236
+			}
+		}
+	}
+	s:STATE_PEGU = {
+		region_state:MYN = {
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 4328472
+			}
+			create_pop = {
+				culture = mon
+				religion = theravada
+				size = 624183
+			}
+			create_pop = {
+				culture = karen
+				religion = animist
+				size = 284736
+			}
+			create_pop = {
+				culture = karen
+				religion = protestant
+				size = 138472
+			}
+			create_pop = {
+				culture = karen
+				religion = animist
+				size = 56382
+			}
+			create_pop = {
+				culture = karen
+				religion = animist
+				size = 30491
+			}
+			create_pop = {
+				culture = karen
+				religion = protestant
+				size = 20100
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 1291
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 818
+			}
+		}
+		region_state:NEI = {
+			create_pop = {
+				culture = mon
+				religion = animist
+				size = 9102
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 12847
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 3164
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 8421
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 2148
+			}
+			create_pop = {
+				culture = mon
+				religion = animist
+				size = 2847
+			}
+			create_pop = {
+				culture = mon
+				religion = protestant
+				size = 2186
+			}
+		}
+	}
+	s:STATE_ARAKAN = {
+		region_state:MYN = {
+			create_pop = {
+				culture = rakhine
+				religion = theravada
+				size = 1827364
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 1084726
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 74216
+			}
+			create_pop = {
+				culture = burmese
+				religion = theravada
+				size = 84372
+			}
+			create_pop = {
+				culture = rakhine
+				religion = animist
+				size = 28463
+			}
+			create_pop = {
+				culture = bengali
+				religion = animist
+				size = 11206
+			}
+			create_pop = {
+				culture = burmese
+				religion = sunni
+				size = 18400
+			}
+		}
+	}
+	s:STATE_SAKHALIN = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 482164
+			}
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 23147
+			}
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 3842
+			}
+			create_pop = {
+				culture = japanese
+				religion = mahayana
+				size = 2169
+			}
+			create_pop = {
+				culture = ainu
+				religion = animist
+				size = 1431
+			}
+		}
+	}
+	s:STATE_HOKKAIDO = {
+		region_state:SUN = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 11432
+			}
+			create_pop = {
+				culture = japanese
+				religion = mahayana
+				size = 5214
+			}
+			create_pop = {
+				culture = ainu
+				religion = animist
+				size = 1846
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 318
+			}
+		}
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 3842736
+			}
+			create_pop = {
+				culture = ainu
+				religion = animist
+				size = 15827
+			}
+		}
+	}
+	
+	s:STATE_TOHOKU = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 8427360
+			}
+		}
+	}
+	
+	s:STATE_KANTO = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 14827360
+			}
+			create_pop = {
+				culture = american # Occupation forces & staff
+				religion = protestant
+				size = 48273
+			}
+			create_pop = {
+				culture = korean # Zainichi Koreans (repatriation era)
+				religion = mahayana
+				size = 184726
+			}
+		}
+	}
+	s:STATE_CHUBU = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 9842736
+			}
+		}
+	}
+	
+	s:STATE_KANSAI = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 12847360
+			}
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 214836
+			}
+		}
+	}
+	s:STATE_KYUSHU = {
+		region_state:USM = {
+			create_pop = {
+				culture = japanese # chamorro
+				religion = catholic
+				size = 54316
+			}
+			create_pop = {
+				culture = american
+				religion = protestant
+				size = 14319
+			}
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 3241
+			}
+		}
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 11842736
+			}
+			create_pop = {
+				culture = american
+				religion = protestant
+				size = 12472
+			}
+		}
+	}
+
+	s:STATE_RYUKYU_ISLANDS = {
+		region_state:JAP = {
+			create_pop = {
+				culture = japanese
+				size = 259181
+			}
+		}
+	}
+
+	s:STATE_CHUGOKU = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 6427360
+			}
+		}
+	}
+	
+	s:STATE_SHIKOKU = {
+		region_state:AOJ = {
+			create_pop = {
+				culture = japanese
+				religion = shinto
+				size = 4142736
+			}
+		}
+	}
+	s:STATE_SEOUL = {
+		region_state:NKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 1482736
+			}
+			create_pop = {
+				culture = korean
+				religion = catholic
+				size = 42836
+			}
+		}
+		region_state:SKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 5827360
+			}
+			create_pop = {
+				culture = korean
+				religion = catholic
+				size = 314827
+			}
+			create_pop = {
+				culture = american # US Military Government advisors
+				religion = protestant
+				size = 12847
+			}
+		}
+	}
+	s:STATE_BUSAN = {
+		region_state:SKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 5427360
+			}
+			create_pop = {
+				culture = korean
+				religion = animist
+				size = 284736
+			}
+		}
+	}
+	s:STATE_YANGHO = {
+		region_state:SKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 6842736
+			}
+			create_pop = {
+				culture = korean
+				religion = animist
+				size = 482736
+			}
+			create_pop = {
+				culture = japanese # Residual Japanese pops (mostly hidden/integrated)
+				religion = shinto
+				size = 1247
+			}
+		}
+	}
+	s:STATE_SARIWON = {
+		region_state:NKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 2842736
+			}
+			create_pop = {
+				culture = korean
+				religion = animist # Shamanism influence
+				size = 314827
+			}
+			create_pop = {
+				culture = russian # Soviet technical advisors and military
+				religion = orthodox
+				size = 8472
+			}
+		}
+	}
+	s:STATE_PYONGYANG = {
+		region_state:NKR = {
+			create_pop = {
+				culture = korean
+				religion = mahayana
+				size = 5842736
+			}
+			create_pop = {
+				culture = korean
+				religion = catholic # Pyongyang was known as the "Jerusalem of the East"
+				size = 214836
+			}
+			create_pop = {
+				culture = han # Merchant minorities
+				religion = mahayana
+				size = 48273
+			}
+		}
+	}
+}

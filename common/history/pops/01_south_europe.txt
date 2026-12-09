@@ -1,0 +1,1091 @@
+﻿POPS = {
+	s:STATE_LOMBARDY = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 6014407
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 91722
+			}
+			create_pop = {
+				culture = north_italian
+				religion = jewish
+				size = 8713
+			}
+		}
+	}
+	s:STATE_PIEDMONT = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 4302574
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 65432    # Nominal hardline secular Marxist core
+			}
+			create_pop = {
+				culture = north_italian
+				religion = protestant
+				size = 42117    # Historic Waldensian enclaves
+			}
+			create_pop = {
+				culture = occitan
+				religion = catholic
+				size = 22061    # Alpine border communities
+			}
+		}
+	}
+	s:STATE_SARDINIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 1222989
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 18623
+			}
+		}
+	}
+	s:STATE_MALTA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = maltese
+				religion = catholic
+				size = 284721
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 12483
+			}
+			create_pop = {
+				culture = italian # Italian-Maltese/Irredentist remnants
+				religion = catholic
+				size = 2148
+			}
+		}
+	}
+	s:STATE_UMBRIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 1913971
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 29146
+			}
+		}
+	}
+	s:STATE_CORSICA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = corsican
+				religion = catholic
+				size = 243216
+			}
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 14319
+			}
+		}
+	}
+	s:STATE_CAMPANIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 4126731
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 41682
+			}
+		}
+	}
+	s:STATE_CALABRIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 2506862
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 25322
+			}
+		}
+	}
+	s:STATE_APULIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 3146399
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 38213
+			}
+		}
+	}
+	s:STATE_ABRUZZO = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 1230757
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 12432
+			}
+		}
+	}
+	s:STATE_SAVOY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = francoprovencal
+				religion = catholic
+				size = 784312
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 382141
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 52192
+			}
+			create_pop = {
+				culture = francoprovencal
+				religion = protestant
+				size = 142317
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 48434
+			}
+		}
+	}
+	s:STATE_EMILIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 2061756
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 52863
+			}
+		}
+	}
+	s:STATE_TUSCANY = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 3036361
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 77852
+			}
+		}
+	}
+	s:STATE_ROMAGNA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 1114606
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 28578
+			}
+		}
+	}
+	s:STATE_LAZIO = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 2925643
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 44763
+			}
+			create_pop = {
+				culture = south_italian
+				religion = jewish
+				size = 13906
+			}
+		}
+	}
+	s:STATE_VENETIA = {
+		region_state:ITR = {
+			create_pop = {
+				culture = north_italian
+				religion = catholic
+				size = 3867962
+			}
+			create_pop = {
+				culture = north_italian
+				religion = atheist
+				size = 59142
+			}
+			create_pop = {
+				culture = slovene
+				religion = catholic
+				size = 16013
+			}
+		}
+	}
+	s:STATE_SICILY = {
+		region_state:ITR = {
+			create_pop = {
+				culture = south_italian
+				religion = catholic
+				size = 4318451
+			}
+			create_pop = {
+				culture = south_italian
+				religion = atheist
+				size = 65762
+			}
+		}
+	}
+	s:STATE_NEW_CASTILE = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 4351026
+			}
+			create_pop = {
+				culture = galician
+				religion = catholic
+				size = 130063
+			}
+		}
+	}
+	s:STATE_GALICIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = galician
+				religion = catholic
+				size = 2644676
+			}
+		}
+	}
+	s:STATE_ASTURIAS = {
+		region_state:ESP = {
+			create_pop = {
+				culture = asturleonese
+				religion = catholic
+				size = 875371
+			}
+		}
+	}
+	s:STATE_OLD_CASTILE = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 2334446
+			}
+		}
+	}
+	s:STATE_BASQUE_COUNTRY = {
+		region_state:ESP = {
+			create_pop = {
+				culture = basque
+				religion = catholic
+				size = 1047037
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 389743
+			}
+		}
+	}
+	s:STATE_ARAGON = {
+		region_state:ESP = {
+			create_pop = {
+				culture = aragonese
+				religion = catholic
+				size = 415292
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 615002
+			}
+		}
+	}
+	s:STATE_CATALONIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = catalan
+				religion = catholic
+				size = 2662552
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 462198
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 8036
+			}
+		}
+	}
+	s:STATE_BALEARIC_ISLANDS = {
+		region_state:ESP = {
+			create_pop = {
+				culture = mallorquin
+				religion = catholic
+				size = 373382
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 41241
+			}
+			create_pop = {
+				culture = chueta
+				religion = catholic
+				size = 11219
+			}
+			create_pop = {
+				culture = roma
+				religion = catholic
+				size = 1982
+			}
+		}
+	}
+	s:STATE_LOWER_ANDALUSIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 2568663
+			}
+			create_pop = {
+				culture = roma
+				religion = catholic
+				size = 54236
+			}
+		}
+	}
+	s:STATE_UPPER_ANDALUSIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 2183041
+			}
+			create_pop = {
+				culture = roma
+				religion = catholic
+				size = 35623
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 21146
+			}
+		}
+	}
+	s:STATE_EXTREMADURA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 1277753
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 11873
+			}
+		}
+	}
+	s:STATE_VALENCIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = catalan
+				religion = catholic
+				size = 1871797
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 336966
+			}
+		}
+	}
+	s:STATE_MURCIA = {
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 1164073
+			}
+		}
+	}
+	s:STATE_LEON = {
+		region_state:ESP = {
+			create_pop = {
+				culture = asturleonese
+				religion = catholic
+				size = 318521
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 756854
+			}
+		}
+	}
+	s:STATE_CANARY_ISLANDS = {
+		region_state:CNL = {
+			create_pop = {
+				culture = everypony
+				religion = friendship
+				size = 6767676767
+			}
+		}
+		region_state:ESP = {
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 694619
+			}
+		}
+	}
+	s:STATE_BEIRA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 1636133
+			}
+			create_pop = {
+				culture = portuguese
+				religion = jewish
+				size = 1544
+			}
+		}
+	}
+	s:STATE_ESTREMADURA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 2106912
+			}
+		}
+	}
+	s:STATE_ALENTEJO = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 689288
+			}
+		}
+	}
+	s:STATE_ENTRE_DOURO_E_MINHO = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 2601606
+			}
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 14813
+			}
+		}
+	}
+	s:STATE_CAPE_VERDE = {
+		region_state:PRT = {
+			create_pop = {
+				culture = afro_brazillian
+				religion = catholic
+				size = 138502
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 6412
+			}
+		}
+	}
+
+	s:STATE_MADEIRA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 251406
+			}
+		}
+	}
+	s:STATE_AZORES = {
+		region_state:PRT = {
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 281862
+			}
+		}
+	}
+	s:STATE_EASTERN_THRACE = {
+		region_state:ROT = {
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 1048736
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 84216
+			}
+			create_pop = {
+				culture = turkish
+				religion = sufi
+				size = 68472
+			}
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 28472
+			}
+		}
+	}
+	s:STATE_DOBRUDJA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 31284
+			}
+			create_pop = {
+				culture = russian # Lipovans/Old Believers
+				religion = orthodox
+				size = 12483
+			}
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 4128
+			}
+		}	
+		region_state:BPR = {
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 312847
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 128472
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 6128
+			}
+		}
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 428372
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 42817
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 21483
+			}
+			create_pop = {
+				culture = russian # Lipoveni
+				religion = orthodox
+				size = 18472
+			}
+		}
+	}
+	s:STATE_ALBANIA = {
+		region_state:APR = {
+			create_pop = {
+				culture = albanian
+				religion = sunni
+				size = 812483
+			}
+			create_pop = {
+				culture = albanian
+				religion = catholic
+				size = 124837
+			}
+			create_pop = {
+				culture = albanian
+				religion = orthodox
+				size = 214837
+			}
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 28471
+			}
+		}
+	}
+	s:STATE_BOSNIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 1124837
+			}
+			create_pop = {
+				culture = bosniak
+				religion = sunni
+				size = 842931
+			}
+			create_pop = {
+				culture = croat
+				religion = catholic
+				size = 612847
+			}
+		}
+	}
+	s:STATE_NORTHERN_THRACE = {
+		region_state:BPR = {
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 3684291
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 284721
+			}
+			create_pop = {
+				culture = bulgarian # Pomaks (Slavic Muslims)
+				religion = sunni
+				size = 142837
+			}
+			create_pop = {
+				culture = bulgarian # Post-war community before mass Aliyah
+				religion = jewish
+				size = 31284
+			}
+			create_pop = {
+				culture = armenian
+				religion = orthodox
+				size = 18472
+			}
+		}
+	}
+	s:STATE_BULGARIA = {
+		region_state:BPR = {
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 2847129
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 412837
+			}
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 12483
+			}
+		}
+	}
+	s:STATE_SLOVENIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = slovene
+				religion = catholic
+				size = 1284721
+			}
+			create_pop = {
+				culture = north_german
+				religion = catholic
+				size = 2148
+			}
+		}
+	}
+	s:STATE_DALMATIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = croat
+				religion = catholic
+				size = 582193
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 94283
+			}
+			create_pop = {
+				culture = italian
+				religion = catholic
+				size = 8124
+			}
+		}
+	}
+	s:STATE_CROATIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = croat
+				religion = catholic
+				size = 2148372
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 312847
+			}
+		}
+	}
+	s:STATE_SLAVONIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = croat
+				religion = catholic
+				size = 812483
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 284712
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 42837
+			}
+		}
+	}
+	s:STATE_ISTRIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = italian # Pre-exodus/ongoing exodus numbers
+				religion = catholic
+				size = 184721
+			}
+			create_pop = {
+				culture = croat
+				religion = catholic
+				size = 142837
+			}
+			create_pop = {
+				culture = slovene
+				religion = catholic
+				size = 64283
+			}
+		}
+	}
+	s:STATE_MONTENEGRO = {
+		region_state:SSN = {
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 342817
+			}
+			create_pop = {
+				culture = albanian
+				religion = sunni
+				size = 18472
+			}
+		}
+	}
+	s:STATE_WESTERN_SERBIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 2148372
+			}
+			create_pop = {
+				culture = serb
+				religion = jewish
+				size = 4128 # Holocaust survivors in Belgrade
+			}
+		}
+	}
+	s:STATE_EASTERN_SERBIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 842931
+			}
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 94283
+			}
+		}
+	}
+	s:STATE_KOSOVO = {
+		region_state:SSN = {
+			create_pop = {
+				culture = albanian
+				religion = sunni
+				size = 492837
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 184721
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 12483
+			}
+		}
+	}
+	s:STATE_CRETE = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 482937
+			}
+			create_pop = {
+				culture = greek # Cretan Muslims (mostly fled, but small pockets remained)
+				religion = sunni
+				size = 2148
+			}
+		}
+	}
+	s:STATE_WEST_AEGEAN_ISLANDS = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 312847
+			}
+		}
+	}
+
+	s:STATE_EAST_AEGEAN_ISLANDS = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 112847
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 14283
+			}
+			create_pop = {
+				culture = italian # Settlers and officials pre-repatriation
+				religion = catholic
+				size = 6124
+			}
+			create_pop = {
+				culture = sephardic # Sephardic community of Rhodes (severely reduced)
+				religion = jewish
+				size = 1428
+			}
+		}
+	}
+	s:STATE_ATTICA = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 2148372
+			}
+			create_pop = {
+				culture = greek
+				religion = catholic # Cyclades and small pockets
+				size = 42837
+			}
+		}
+		region_state:CGR = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 184721
+			}
+		}
+	}
+	s:STATE_THESSALIA = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 842931
+			}
+			create_pop = {
+				culture = albanian # Arvanites / Cham remnants
+				religion = orthodox
+				size = 18472
+			}
+		}
+		region_state:CGR = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 214837
+			}
+		}
+	}
+	s:STATE_SKOPIA = {
+		region_state:SSN = {
+			create_pop = {
+				culture = bulgarian # Best representation for Macedonian *wink* *wink*
+				religion = orthodox
+				size = 784293
+			}
+			create_pop = {
+				culture = albanian
+				religion = sunni
+				size = 194283
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 94281
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 31284
+			}
+		}
+	}
+	s:STATE_MACEDONIA = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 1428374
+			}
+			create_pop = {
+				culture = bulgarian # Slavic-speakers
+				religion = orthodox
+				size = 92837
+			}
+			create_pop = {
+				culture = greek # Massive loss in Holocaust, survivors in Thessaloniki
+				religion = jewish
+				size = 2148
+			}
+		}
+		region_state:CGR = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 312847
+			}
+			create_pop = {
+				culture = bulgarian # Many Slavic speakers supported the DSE
+				religion = orthodox
+				size = 64283
+			}
+		}
+	}
+	s:STATE_WESTERN_THRACE = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 284721
+			}
+			create_pop = {
+				culture = turkish
+				religion = sunni
+				size = 104283
+			}
+			create_pop = {
+				culture = bulgarian # Pomaks
+				religion = sunni
+				size = 31284
+			}
+		}
+		region_state:CGR = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 42837
+			}
+		}
+	}
+	s:STATE_IONIAN_ISLANDS = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 214837
+			}
+			create_pop = {
+				culture = greek
+				religion = catholic # Stronger Italian/Venetian influence here
+				size = 12483
+			}
+		}
+	}
+	s:STATE_PELOPONNESE = {
+		region_state:GRC = {
+			create_pop = {
+				culture = greek
+				religion = orthodox
+				size = 1124837
+			}
+		}
+	}
+}

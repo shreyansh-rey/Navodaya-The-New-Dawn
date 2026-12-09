@@ -1,0 +1,722 @@
+﻿POPS = {
+	s:STATE_INGRIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 1605736
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1481213
+			}
+		
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 21189
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = atheist
+				size = 3117
+			}
+		
+			create_pop = {
+				culture = russian # uralic
+				religion = protestant
+				size = 2958
+			}
+		}
+	}
+	s:STATE_MOSCOW = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 6418342
+			}
+			create_pop = {
+				culture = russian
+				religion = jewish
+				size = 74704
+			}
+			create_pop = {
+				culture = russian
+				religion = sunni
+				size = 92509
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 71203
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 94318
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 46132
+			}
+		}
+	}
+	s:STATE_ORYOL = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3124119
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 1188723
+			}
+		}
+	}
+	s:STATE_SMOLENSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 834119
+			}
+			create_pop = {
+				culture = russian
+				religion = atheist
+				size = 290493
+			}
+		}
+	}
+	s:STATE_TVER = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1324169
+			}
+			create_pop = {
+				culture = karelian
+				religion = orthodox
+				size = 54316
+			}
+		}
+	}
+	s:STATE_KURSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 6432168
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 184617
+			}
+			create_pop = {
+				culture = russian
+				religion = jewish
+				size = 14321
+			}
+		}
+	}
+	s:STATE_NOVGOROD = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1483617
+			}
+			create_pop = {
+				culture = karelian
+				religion = orthodox
+				size = 12431
+			}
+		}
+	}
+	s:STATE_ROSTOV = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2643219
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 124168
+			}
+			create_pop = {
+				culture = armenian
+				religion = oriental_orthodox
+				size = 46214
+			}
+		}
+	}
+	s:STATE_PERM = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1684319
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 84163
+			}
+			create_pop = {
+				culture = bashkir
+				religion = sunni
+				size = 42164
+			}
+			create_pop = {
+				culture = bashkir
+				religion = orthodox
+				size = 23147
+			}
+		}
+	}
+	s:STATE_LOWER_SILESIA = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Settlers from Lwow/Galicia
+				religion = catholic
+				size = 1942831
+			}
+			create_pop = {
+				culture = north_german # Rapidly being expelled from Wroclaw
+				religion = protestant
+				size = 142837
+			}
+			create_pop = {
+				culture = ashkenazi # Lower Silesia was a temporary hub for Jewish DPs
+				religion = jewish
+				size = 52931
+			}
+			create_pop = {
+				culture = greek # Political refugees from the Greek Civil War
+				religion = orthodox
+				size = 4283
+			}
+		}
+		region_state:SUN = {
+			create_pop = {
+				culture = north_german
+				religion = protestant
+				size = 112834
+			}
+			create_pop = {
+				culture = north_german # Refugees from across the Neisse (Breslau/Liegnitz)
+				religion = catholic
+				size = 58472
+			}
+			create_pop = {
+				culture = sorb # High concentration in the Niesky/Hoyerswerda area
+				religion = catholic
+				size = 5128
+			}
+			create_pop = {
+				culture = sorb
+				religion = protestant
+				size = 2417
+			}
+			create_pop = {
+				culture = ashkenazi # Small survivor community in Görlitz
+				religion = jewish
+				size = 429
+			}
+			create_pop = {
+				culture = russian # Soviet border guards and garrison
+				religion = orthodox
+				size = 1842
+			}
+		}
+	}
+	s:STATE_UPPER_SILESIA = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Upper Silesian Autochthons
+				religion = catholic
+				size = 1428372
+			}
+			create_pop = {
+				culture = polish # New settlers from the East (Lwow area)
+				religion = catholic
+				size = 842931
+			}
+			create_pop = {
+				culture = north_german # Germans permitted to stay as essential miners
+				religion = catholic
+				size = 112847
+			}
+		}
+	}
+	s:STATE_WEST_PRUSSIA = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Kashubians and settlers
+				religion = catholic
+				size = 782931
+			}
+			create_pop = {
+				culture = north_german # Former Danzigers
+				religion = protestant
+				size = 31284
+			}
+		}
+	}
+	s:STATE_EAST_PRUSSIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian # Primary settlers from Central Russia/Volga
+				religion = orthodox
+				size = 412837
+			}
+			create_pop = {
+				culture = north_german # Remaining Germans awaiting final deportation
+				religion = protestant
+				size = 94283
+			}
+			create_pop = {
+				culture = byelorussian
+				religion = orthodox
+				size = 56281
+			}
+			create_pop = {
+				culture = lithuanian # Concentrated in the Memel/Klaipėda district
+				religion = catholic
+				size = 42837
+			}
+			create_pop = {
+				culture = ukrainian # Industrial and agricultural settlers
+				religion = orthodox
+				size = 31284
+			}
+			create_pop = {
+				culture = ashkenazi # Survivors and resettlers in Kaliningrad city
+				religion = jewish
+				size = 6128
+			}
+		}
+		region_state:PPR = {
+			create_pop = {
+				culture = polish # Settlers from Central Poland and Kresy
+				religion = catholic
+				size = 384721
+			}
+			create_pop = {
+				culture = polish # "Autochthons" (Warmians/Masurians)
+				religion = protestant # Historically Lutheran
+				size = 62837
+			}
+			create_pop = {
+				culture = ukrainian # Relocated during Operation Vistula
+				religion = orthodox
+				size = 42817
+			}
+			create_pop = {
+				culture = north_german # Remaining Germans awaiting expulsion
+				religion = protestant
+				size = 21483
+			}
+		}
+	}
+	s:STATE_POSEN = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 3128472
+			}
+			create_pop = {
+				culture = north_german # Tiny remnant of pre-war minority
+				religion = protestant
+				size = 12483
+			}
+		}
+	}
+	s:STATE_WEST_GALICIA = {
+		region_state:PPR = {
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 4829371
+			}
+			create_pop = {
+				culture = ukrainian # Lemkos/Boykos (Pre-Operation Vistula)
+				religion = orthodox
+				size = 64283
+			}
+			create_pop = {
+				culture = ashkenazi # Krakow survivors
+				religion = jewish
+				size = 14281
+			}
+		}
+	}
+	s:STATE_EAST_GALICIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 3128472
+			}
+			create_pop = {
+				culture = polish # Remnants awaiting or avoiding repatriation
+				religion = catholic
+				size = 214837
+			}
+			create_pop = {
+				culture = russian # New Soviet administration/military
+				religion = orthodox
+				size = 94283
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 31284
+			}
+		}
+	}
+	s:STATE_CENTRAL_HUNGARY = {
+		region_state:HPR = {
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 3128472
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant # Calvinist "Reformed" Church (strong in the East)
+				size = 1284721
+			}
+			create_pop = {
+				culture = ashkenazi # Majority of survivors concentrated in Budapest
+				religion = jewish
+				size = 142837
+			}
+			create_pop = {
+				culture = south_german # Remaining Swabians in the Pest area
+				religion = catholic
+				size = 56281
+			}
+			create_pop = {
+				culture = slovak # Minority remaining post-exchange
+				religion = catholic
+				size = 28472
+			}
+			create_pop = {
+				culture = romanian # Border minorities in the East
+				religion = orthodox
+				size = 14283
+			}
+		}
+	}
+	s:STATE_BEKES = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 842931
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 284712
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant # Reforming church
+				size = 112847
+			}
+		}
+	}
+	s:STATE_TRANSDANUBIA = {
+		region_state:HPR = {
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 2847129
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant # Lutheran presence is higher here than in Alföld
+				size = 312847
+			}
+			create_pop = {
+				culture = south_german # The primary German settlement area
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = croatian # Gradišće Croats and southern border groups
+				religion = catholic
+				size = 34281
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 12483
+			}
+			create_pop = {
+				culture = slovene # Border minority in the West
+				religion = catholic
+				size = 4128
+			}
+		}
+	}
+	s:STATE_DELVIDEK = {
+		region_state:SSN = {
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 612483
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 424837
+			}
+			create_pop = {
+				culture = north_germangerman # Remaining Danube Swabians post-war
+				religion = catholic
+				size = 31284
+			}
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 56281
+			}
+		}
+	}
+	s:STATE_BANAT = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 542817
+			}
+			create_pop = {
+				culture = south_german # svabi banati
+				religion = catholic
+				size = 164283
+			}
+			create_pop = {
+				culture = serb
+				religion = orthodox
+				size = 42837
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 38472
+			}
+		}
+	}
+	s:STATE_SLOVAKIA = {
+		region_state:CSL = {
+			create_pop = {
+				culture = slovak
+				religion = catholic
+				size = 2342817
+			}
+			create_pop = {
+				culture = hungarian # Population remaining after the exchange and "re-Slovakization"
+				religion = catholic
+				size = 412847
+			}
+			create_pop = {
+				culture = slovak
+				religion = protestant # Primarily Lutheran (Augsburg Confession)
+				size = 384721
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant # Primarily Reformed
+				size = 82937
+			}
+			create_pop = {
+				culture = ashkenazi # Holocaust survivors in cities like Bratislava and Košice
+				religion = jewish
+				size = 28471
+			}
+			create_pop = {
+				culture = ukrainian # Rusyns in the East
+				religion = orthodox
+				size = 64283
+			}
+			create_pop = {
+				culture = south_german # Remnants of the Carpathian Germans
+				religion = catholic
+				size = 21483
+			}
+		}
+	}
+	s:STATE_RUTHENIA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian # Rusyns/Ukrainians
+				religion = orthodox
+				size = 482937
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = russian # Influx of Soviet administrators and workers
+				religion = orthodox
+				size = 31284
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 14283
+			}
+			create_pop = {
+				culture = slovak # Remaining minority after annexation
+				religion = catholic
+				size = 9428
+			}
+		}
+	}
+	s:STATE_SOUTHERN_TRANSYLVANIA = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 1284721
+			}
+			create_pop = {
+				culture = south_german
+				religion = protestant
+				size = 184293
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 94283
+			}
+		}
+	}
+	s:STATE_NORTHERN_TRANSYLVANIA = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 1428374
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant
+				size = 682937
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 312847
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 28472
+			}
+		}
+	}
+	s:STATE_BUKOVINA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 482937
+			}
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 184293
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 42817
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 21483
+			}
+		}
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 384721
+			}
+			create_pop = {
+				culture = north_german # Zipser Germans and Bukovina Germans
+				religion = catholic
+				size = 21483
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 14283
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 12487
+			}
+			create_pop = {
+				culture = polish
+				religion = catholic
+				size = 4128
+			}
+		}
+	}
+	s:STATE_MOLDAVIA = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 2482937
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 94281
+			}
+			create_pop = {
+				culture = romanian
+				religion = catholic
+				size = 61284
+			}
+		}
+	}
+	s:STATE_WALLACHIA = {
+		region_state:RPR = {
+			create_pop = {
+				culture = romanian
+				religion = orthodox
+				size = 6128472
+			}
+			create_pop = {
+				culture = ashkenazi # concentrated in Bucharest
+				religion = jewish
+				size = 142837
+			}
+			create_pop = {
+				culture = bulgarian
+				religion = orthodox
+				size = 12483
+			}
+		}
+	}
+}

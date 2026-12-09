@@ -1,0 +1,1939 @@
+﻿POPS = {
+	s:STATE_IVORY_COAST = {
+		region_state:FRN = {
+			# Akan Population (Baoulé, Agni, Lagoon tribes - Central, Eastern, and Southern Coastal regions)
+			create_pop = {
+				culture = akan
+				religion = animist
+				size = 418347
+			}
+			create_pop = {
+				culture = akan
+				religion = catholic
+				size = 301489
+			}
+			create_pop = {
+				culture = akan
+				religion = protestant # Represents mainstream missions and Harrist independent church followers
+				size = 114613
+			}
+		
+			# Voltaic Population (Senufo, Lobi, and historical northern agricultural labor pools)
+			create_pop = {
+				culture = voltaic
+				religion = animist
+				size = 362417
+			}
+			create_pop = {
+				culture = voltaic
+				religion = sunni
+				size = 73194
+			}
+		
+			# Mande Population (Predominantly Dioula urban trading networks and transport laborers)
+			create_pop = {
+				culture = mande
+				religion = sunni
+				size = 168362
+			}
+		
+			# French Population (Concentrated heavily in the administrative capital of Abidjan and trading ports)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 8391
+			}
+		}
+	}
+	s:STATE_WINDWARD_COAST = {
+		region_state:FRN = {
+			# Kru Population (Bété, Guéré, Dan, Bakwé - Western & Southern Forest Zones)
+			create_pop = {
+				culture = kru
+				religion = animist
+				size = 423412
+			}
+			create_pop = {
+				culture = kru
+				religion = catholic
+				size = 136819
+			}
+			create_pop = {
+				culture = kru
+				religion = protestant
+				size = 49164
+			}
+		
+			# Mande Population (Malinké, Mau, Dioula - Northern & North-Western Savannah)
+			create_pop = {
+				culture = mande
+				religion = sunni
+				size = 341743
+			}
+			create_pop = {
+				culture = mande
+				religion = animist
+				size = 80117
+			}
+		
+			# French Colonial Population (Administrators, military personnel, and lumber concessionaires)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1349
+			}
+		}
+	}
+	s:STATE_SENEGAL = {
+		region_state:UKN = {
+			create_pop = {
+				culture = bambara # Mandinka majority group
+				religion = sunni
+				size = 109504
+			}
+			create_pop = {
+				culture = fulbe # Fula pastoralists and traders
+				religion = sunni
+				size = 66768
+			}
+			create_pop = {
+				culture = wolof # Primarily urban population in Bathurst (Banjul)
+				religion = sunni
+				size = 45564
+			}
+			create_pop = {
+				culture = jola # Jola populations in the southern border areas
+				religion = animist
+				size = 30482
+			}
+			create_pop = {
+				culture = british # Colonial administrators and traders
+				religion = protestant
+				size = 1467
+			}
+		}
+		region_state:FRN = {
+			create_pop = {
+				culture = wolof # Dominant ethnic group of northwestern Senegal and the Serer groups
+				religion = sunni
+				size = 885913
+			}
+			create_pop = {
+				culture = fulbe # Toucouleur and Peul populations of the Senegal River valley
+				religion = sunni
+				size = 608499
+			}
+			create_pop = {
+				culture = bambara # Malinke and Bambara groups in eastern Senegal
+				religion = sunni
+				size = 328281
+			}
+			create_pop = {
+				culture = jola # Jola (Diola) people of the Casamance region
+				religion = animist
+				size = 118209
+			}
+			create_pop = {
+				culture = jola # Christianized Jola and Creole groups in the south
+				religion = catholic
+				size = 29979
+			}
+			create_pop = {
+				culture = french # Peak civil administration, military, and commercial class in Dakar
+				religion = catholic
+				size = 39728
+			}
+			create_pop = {
+				culture = arab # Syro-Lebanese merchant community ("Syriens") controlling retail trade
+				religion = catholic # Mostly Maronite / Melkite Christians
+				size = 11536
+			}
+		}
+	}
+	s:STATE_SIERRA_LEONE = {
+		# Approximate 1844 numbers
+		region_state:UKN = {
+			create_pop = {
+				culture = mande # Mende majority of the Southern Protectorate
+				religion = animist
+				size = 669992
+			}
+			create_pop = {
+				culture = kru # Temne and Limba populations of the Northern Protectorate
+				religion = sunni
+				size = 571618
+			}
+			create_pop = {
+				culture = mande # Mende/Temne groups influenced by Muslim trade networks
+				religion = sunni
+				size = 559256
+			}
+			create_pop = {
+				culture = kru # Sierra Leone Creoles (descendants of freed slaves in Freetown)
+				religion = protestant
+				size = 42611
+			}
+			create_pop = {
+				culture = british # Colonial officialdom and garrison forces
+				religion = protestant
+				size = 1066
+			}
+		}
+	}
+	s:STATE_VOLTA = {
+		region_state:FRN = {
+			# Voltaic Majority (Mossi, Lobi, Gurunsi)
+			create_pop = {
+				culture = voltaic
+				religion = animist
+				size = 1843211
+			}
+			create_pop = {
+				culture = voltaic
+				religion = sunni
+				size = 512413
+			}
+			create_pop = {
+				culture = voltaic
+				religion = catholic
+				size = 93417
+			}
+		
+			# Mande Minorities (Bobo, Dioula, Samo)
+			create_pop = {
+				culture = mande
+				religion = sunni
+				size = 421189
+			}
+			create_pop = {
+				culture = mande
+				religion = animist
+				size = 114312
+			}
+		
+			# Fulani Pastoralists
+			create_pop = {
+				culture = fulani
+				religion = sunni
+				size = 139243
+			}
+		
+			# French Colonial Officials & Missionaries
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 401
+			}
+		}
+	}
+	s:STATE_LIBERIA = {
+		region_state:LBR = {
+			create_pop = {
+				culture = bassa # Indigenous Kru, Kpelle, Grebo, and Bassa peoples
+				religion = animist
+				size = 782524
+			}
+			create_pop = {
+				culture = mande # Mandingo and Vai traders of the western/northern interior
+				religion = sunni
+				size = 182153
+			}
+			create_pop = {
+				culture = kru # Americo-Liberian ruling class
+				religion = protestant
+				size = 38422
+			}
+		}
+	}
+	s:STATE_HAUSALAND = {
+		region_state:UKN = {
+			create_pop = {
+				culture = hausa # The spiritual backbone of the Sokoto Caliphate
+				religion = sunni
+				size = 3914502
+			}
+			create_pop = {
+				culture = fulbe # High concentration of both nomadic Toronkawa and urban ruling clans
+				religion = sunni
+				size = 1865431
+			}
+			create_pop = {
+				culture = yoruba # Northern Yoruba populations of Ilorin and the Kwara borderlands
+				religion = sunni
+				size = 611024
+			}
+		}
+	}
+	s:STATE_BENIN = {
+		region_state:UKN = {
+			create_pop = {
+				culture = yoruba # Eastern Yoruba forest kingdoms (Ondo, Ekiti) heavily evangelized by Protestants
+				religion = protestant
+				size = 1321404
+			}
+			create_pop = {
+				culture = hausa # Representing the distinct Tiv, Igala, and Idoma Middle Belt block (using baseline engine culture)
+				religion = protestant
+				size = 941502
+			}
+			create_pop = {
+				culture = hausa # Traditionalist elements of the Benue valley hill and river groups
+				religion = animist
+				size = 511024
+			}
+		}
+	}
+	s:STATE_YORUBA_STATES = {
+		region_state:UKN = {
+			create_pop = {
+				culture = yoruba # Core Western Yoruba groups converted by the Anglican Church Missionary Society
+				religion = protestant
+				size = 2110453
+			}
+			create_pop = {
+				culture = yoruba # Mass urban Muslim populations in interior cities like Ibadan and Oyo
+				religion = sunni
+				size = 1865431
+			}
+			create_pop = {
+				culture = yoruba # Catholic strands established via returnee Brazilian "Aguda" communities
+				religion = catholic
+				size = 441024
+			}
+			create_pop = {
+				culture = british # Bureaucrats, trading firm managers (UAC), and colonial administration in Lagos
+				religion = protestant
+				size = 11840
+			}
+		}
+	}
+	s:STATE_NIGER_DELTA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = ibo # Core Igbo population heavily evangelized by Irish Holy Ghost Fathers
+				religion = catholic
+				size = 4415402
+			}
+			create_pop = {
+				culture = ibo # Anglican Igbo block matching the Church Missionary Society strongholds
+				religion = protestant
+				size = 2110245
+			}
+			create_pop = {
+				culture = equatorial_bantu # The massive coastal cluster: Efik, Ibibio, Ijaw, and Edo (Calabar Scottish Presbyterian/Anglican)
+				religion = protestant
+				size = 2765431
+			}
+			create_pop = {
+				culture = ibo # Traditional interior delta swamp communities
+				religion = animist
+				size = 791402
+			}
+		}
+	}
+	# If anyone has better numbers for ethnic makeup and overall population figures, hmu
+	s:STATE_OUTER_HAUSALAND = {
+		region_state:FRN = {
+			create_pop = {
+				culture = hausa # Largest group, especially in Zinder and Maradi
+				religion = sunni
+				size = 942837
+			}
+			create_pop = {
+				culture = songhai # Zarma/Djerma and Songhai in the West (Niamey/Tillaberi)
+				religion = sunni
+				size = 428371
+			}
+			create_pop = {
+				culture = tuareg # Southern clans and the Kel Gress (Tahoua)
+				religion = sunni
+				size = 184293
+			}
+			create_pop = {
+				culture = fulani # Wodaabe and sedentary Fulani herders
+				religion = sunni
+				size = 112847
+			}
+			create_pop = {
+				culture = kanuri # Dominant in the Diffa region (Lake Chad area)
+				religion = sunni
+				size = 64283
+			}
+			create_pop = {
+				culture = french # Administration in the capital Niamey
+				religion = catholic
+				size = 3128
+			}
+		}
+	}
+	s:STATE_BORNU = {
+		region_state:UKN = {
+			create_pop = {
+				culture = kanuri # The independent, non-Fulani Kanem-Bornu empire lineage
+				religion = sunni
+				size = 1431054
+			}
+			create_pop = {
+				culture = fulbe # Pastoralist and urban cattle-owning aristocratic strata
+				religion = sunni
+				size = 371402
+			}
+		}
+	}
+	s:STATE_NIGERIA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = hausa # Urban trading populations and localized Muslim plainsmen
+				religion = sunni
+				size = 1121404
+			}
+			create_pop = {
+				culture = fulbe # The Adamawa emirate lineage and pastoral cattle herders of the eastern savannas
+				religion = sunni
+				size = 891402
+			}
+			create_pop = {
+				culture = equatorial_bantu # Non-Hausa hill tribes (Birom, Angas, Tarok) converted by Sudan Interior Mission
+				religion = protestant
+				size = 865412
+			}
+			create_pop = {
+				culture = hausa # High-altitude and interior pagan communities resisting external religious integration
+				religion = animist
+				size = 721405
+			}
+			create_pop = {
+				culture = tiv
+				religion = animist
+				size = 173200
+			}
+		}
+	}
+	s:STATE_EAST_HAUSALAND = {
+		region_state:UKN = {
+			create_pop = {
+				culture = hausa # Urban and rural Islamic Hausa majority
+				religion = sunni
+				size = 4785120
+			}
+			create_pop = {
+				culture = fulbe # The ruling emirate elite descended from the 1804 Jihad
+				religion = sunni
+				size = 1591402
+			}
+			create_pop = {
+				culture = hausa # Maguzawa populations (indigenous Hausa who resisted Islamization)
+				religion = animist
+				size = 541203
+			}
+			create_pop = {
+				culture = ibo # Migrant rail workers, clerks, and traders in the urban Sabon Garis
+				religion = catholic
+				size = 124531
+			}
+		}
+	}
+	s:STATE_GUINEA = {
+		region_state:FRN = {
+			create_pop = {
+				culture = mande # Malinke (Upper Guinea) and Susu (Coastal regions)
+				religion = sunni
+				size = 1069946
+			}
+			create_pop = {
+				culture = fulbe # Fula of the Fouta Djallon highlands
+				religion = sunni
+				size = 868892
+			}
+			create_pop = {
+				culture = dyula # Guerze, Toma, Kissi groups of the Forest region
+				religion = animist
+				size = 251408
+			}
+			create_pop = {
+				culture = french # Mining engineers, plantation owners, and civil service
+				religion = catholic
+				size = 4839
+			}
+		}
+	}
+	s:STATE_GOLD_COAST = {
+		region_state:UKN = {
+			# Southern Akan Blocks (Ashanti, Fante, Ga, Ewe)
+			create_pop = {
+				culture = akan
+				religion = protestant
+				size = 1241893
+			}
+			create_pop = {
+				culture = akan
+				religion = animist
+				size = 1134217
+			}
+			create_pop = {
+				culture = akan
+				religion = catholic
+				size = 412341
+			}
+		
+			# Northern Voltaic Blocks (Mole-Dagbani groups)
+			create_pop = {
+				culture = voltaic
+				religion = animist
+				size = 834119
+			}
+			create_pop = {
+				culture = voltaic
+				religion = sunni
+				size = 387143
+			}
+		
+			# British Administrative, Commercial, and Military presence
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 4131
+			}
+		}
+	}
+	s:STATE_TOGO = {
+		region_state:FRN = {
+			create_pop = {
+				culture = ewe
+				religion = animist
+				size = 435982
+			}
+			create_pop = {
+				culture = fon
+				religion = animist
+				size = 377238
+			}
+			create_pop = {
+				culture = ewe
+				religion = catholic
+				size = 108708
+			}
+		}
+	}
+	s:STATE_DAHOMEY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = fon # Southern Fon, Adja, and Goun majority
+				religion = animist
+				size = 861433
+			}
+			create_pop = {
+				culture = mande # Northern Bariba and Somba equestrian/agricultural groups
+				religion = sunni
+				size = 305306
+			}
+			create_pop = {
+				culture = fon # Coastal educated classes and merchants
+				religion = catholic
+				size = 142869
+			}
+			create_pop = {
+				culture = yoruba # Eastern border communities linked to British Nigeria
+				religion = sunni
+				size = 120829
+			}
+		}
+	}
+	s:STATE_LINDI = {
+		region_state:UKN = {
+			create_pop = {
+				culture = yao # Southern Yao and coastal networks long integrated into East African Islamic trade
+				religion = sunni
+				size = 665431
+			}
+			create_pop = {
+				culture = swahili # Wagogo and central agricultural communities of the dry interior plains
+				religion = animist
+				size = 511024
+			}
+			create_pop = {
+				culture = nyamwezi # Central Nyamwezi caravan route populations converted to Islam
+				religion = sunni
+				size = 461402
+			}
+			create_pop = {
+				culture = swahili # Hehe and southern highland groups evangelized by Bavarian Benedictines
+				religion = catholic
+				size = 398512
+			}
+			create_pop = {
+				culture = hindustani # Merchant networks managing wholesaling out of regional hubs
+				religion = hindu
+				size = 17654
+			}
+		}
+	}
+	s:STATE_ZANZIBAR = {
+		region_state:UKN = {
+			create_pop = {
+				culture = swahili # Indigenous Shirazis and Afro-Arab Sunni Muslim majority
+				religion = sunni
+				size = 239415
+			}
+			create_pop = {
+				culture = arab # The elite Omani landowning aristocracy controlling the global clove monopolies
+				religion = sunni
+				size = 18214
+			}
+			create_pop = {
+				culture = hindustani # Financial houses, customs-collectors, and shipping magnates
+				religion = hindu
+				size = 13854
+			}
+		}
+	}
+	s:STATE_TANGANYIKA = {
+		region_state:UKN = {
+		create_pop = {
+			culture = ruanda # Banyarwanda core population heavily evangelized by the Catholic White Fathers
+			religion = catholic
+			size = 1912403
+		}
+		create_pop = {
+			culture = rundi # Barundi population base of the Urundi kingdom
+			religion = catholic
+			size = 1532405
+		}
+		create_pop = {
+			culture = nyamwezi
+			religion = animist
+			size = 503512
+		}
+		create_pop = {
+			culture = sukuma
+			religion = animist
+			size = 581919
+		}
+		create_pop = {
+			culture = swahili # Chagga coffee-growing clans around Kilimanjaro (Highly educated Lutheran/Leipzig mission converts)
+			religion = protestant
+			size = 365412
+		}
+		create_pop = {
+			culture = ruanda # Traditionalist Banyarwanda preserving indigenous structures
+			religion = animist
+			size = 192140
+		}
+		create_pop = {
+			culture = rundi # Traditionalist Barundi preserving indigenous structures
+			religion = animist
+			size = 176543
+		}
+		create_pop = {
+			culture = nyamwezi # Christianized lake-zone populations
+			religion = protestant
+			size = 241502
+		}
+		create_pop = {
+			culture = hindustani # Urban retail traders and colonial middle-tier managers in Tanga and Tabora
+			religion = hindu
+			size = 23941
+		}
+		}
+	}
+	s:STATE_KENYA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = swahili # Kamba and associated agricultural communities of the lower hills
+				religion = protestant
+				size = 611409
+			}
+			create_pop = {
+				culture = swahili # Coastal Mijikenda and urban Swahili populations
+				religion = sunni
+				size = 352401
+			}
+			create_pop = {
+				culture = somali # Nomadic pastoralists of the arid North-Eastern frontier district
+				religion = sunni
+				size = 181432
+			}
+			create_pop = {
+				culture = hindustani # Long-entrenched mercantile networks in the port city of Mombasa
+				religion = hindu
+				size = 22431
+			}
+			create_pop = {
+				culture = british # Coastal port administrators, shipping agents, and estate managers
+				religion = protestant
+				size = 4310
+			}
+		}
+	}
+	s:STATE_RIFT_VALLEY = {
+		region_state:UKN = {
+			create_pop = {
+				culture = kikuyu # Kikuyu, Embu, and Meru agricultural base
+				religion = protestant
+				size = 1114532
+			}
+			create_pop = {
+				culture = luo # Luo populations situated around the Victoria lake basin
+				religion = protestant
+				size = 641502
+			}
+			create_pop = {
+				culture = swahili # Luhya ethnic clusters in the far west
+				religion = protestant
+				size = 591402
+			}
+			create_pop = {
+				culture = maasai # Kalenjin, Maasai, and Samburu pastoralist groups
+				religion = animist
+				size = 405912
+			}
+			create_pop = {
+				culture = hindustani # Crucial urban commercial, trading, and rail clerk population in Nairobi
+				religion = hindu
+				size = 67214
+			}
+			create_pop = {
+				culture = british # The politically powerful "White Highlands" colonial farming elite
+				religion = protestant
+				size = 25143
+			}
+		}
+	}
+	s:STATE_OROMIA = {
+		region_state:ETH = {
+			create_pop = {
+				culture = oromo
+				religion = sunni
+				size = 3217413
+			}
+			create_pop = {
+				culture = oromo
+				religion = animist # Representing traditional Waaqeffanna believers
+				size = 1384071
+			}
+			create_pop = {
+				culture = sidamo # Umbrella for the various southern omotic/cushitic agricultural groups
+				religion = animist
+				size = 869324
+			}
+			create_pop = {
+				culture = somali # Inhabiting the vast Ogaden basin
+				religion = sunni
+				size = 670947
+			}
+			create_pop = {
+				culture = amhara # Neftenya military settlers and administrative lords in garrison towns
+				religion = oriental_orthodox
+				size = 315734
+			}
+		}
+	}
+	s:STATE_AMHARA = {
+		region_state:ETH = {
+			create_pop = {
+				culture = amhara # Core imperial population density
+				religion = oriental_orthodox
+				size = 2334246
+			}
+			create_pop = {
+				culture = oromo # Wollo Oromos of the north-eastern escarpment
+				religion = sunni
+				size = 943457
+			}
+			create_pop = {
+				culture = oromo # Shewan Oromos integrated closely into the political elite
+				religion = oriental_orthodox
+				size = 450107
+			}
+			create_pop = {
+				culture = amhara # cushitic (Gurage) tradesmen and agriculturalists
+				religion = oriental_orthodox
+				size = 183188
+			}
+			create_pop = {
+				culture = afar # Nomads along the Awash Valley and Danakil border
+				religion = sunni
+				size = 81947
+			}
+			create_pop = {
+				culture = armenian # Elite diaspora community in Addis Ababa (royal artisans, advisors)
+				religion = orthodox
+				size = 2101
+			}
+		}
+	}
+	s:STATE_GONDER = {
+		region_state:ETH = {
+			create_pop = {
+				culture = amhara
+				religion = oriental_orthodox
+				size = 1812154
+			}
+			create_pop = {
+				culture = tigray # Bordering the northern Tigray province
+				religion = oriental_orthodox
+				size = 259619
+			}
+			create_pop = {
+				culture = amhara # cushitic Agaw groups (indigenous substratum of the region)
+				religion = oriental_orthodox
+				size = 122247
+			}
+			create_pop = {
+				culture = ashkenazi # Beta Israel (Ethiopian Jews / "Falashas")
+				religion = jewish
+				size = 37373
+			}
+		}
+	}
+	s:STATE_KAZEMBE = {
+		region_state:UKN = {
+		create_pop = {
+			culture = bemba # Core population basin of the Bemba paramount chieftaincies
+			religion = protestant
+			size = 451430
+		}
+		create_pop = {
+			culture = tumbuka # Eastern agriculturalists and valley communities
+			religion = protestant
+			size = 296142
+		}
+		create_pop = {
+			culture = lunda # The historical core of the Luapula riverine Kazembe Lunda state
+			religion = protestant
+			size = 122043
+		}
+		}
+	}
+	s:STATE_SOMALILAND = {
+		region_state:UKN = {
+			#British Somaliland
+			create_pop = {
+				culture = somali # The overwhelming nomadic and urban majority
+				religion = sunni
+				size = 594283
+			}
+			create_pop = {
+				culture = arab # Yemeni and Hadhrami coastal merchants
+				religion = sunni
+				size = 11482
+			}
+			create_pop = {
+				culture = gujarati # Indian traders, clerks, and artisans
+				religion = sunni # Primarily Muslim Gujarati/Cutchi merchants
+				size = 2148
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 281
+			}
+			create_pop = {
+				culture = british # Colonial officials, military officers, and veterinarians
+				religion = protestant
+				size = 642
+			}
+			
+			#Italian Somaliland
+			create_pop = {
+				culture = somali # Primary nomadic and urban population
+				religion = sunni
+				size = 913883
+			}
+			create_pop = {
+				culture = swahili # Somali Bantu groups (Gosha/Mushunguli) along Shabelle/Juba rivers
+				religion = sunni
+				size = 43454
+			}
+			create_pop = {
+				culture = italian # Fascist-era agricultural settlers and urbanites in Mogadishu
+				religion = catholic
+				size = 21197
+			}
+			create_pop = {
+				culture = arab # Ancient Benadiri Arab merchant communities and Yemeni traders
+				religion = sunni
+				size = 18612
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 1191
+			}
+		}
+	}
+	s:STATE_SOUTH_MADAGASCAR = {
+		region_state:FRN = {
+			create_pop = {
+				culture = malagasy # Betsileo highland terrace-farmers (heavy French Catholic mission influence)
+				religion = catholic
+				size = 691452
+			}
+			create_pop = {
+				culture = malagasy # Bara, Antandroy, and Mahafaly arid-zone cattle pastoralists
+				religion = animist
+				size = 478210
+			}
+			create_pop = {
+				culture = french # Colonial district administrators and cattle ranch concessionaires
+				religion = catholic
+				size = 3912
+			}
+		}
+	}
+	s:STATE_NORTH_MADAGASCAR = {
+		region_state:FRN = {
+			create_pop = {
+				culture = malagasy # Merina population of the Imerina plateau (converted heavily via London Missionary Society)
+				religion = protestant
+				size = 1121404
+			}
+			create_pop = {
+				culture = malagasy # Betsimisaraka coastal vanilla and clove agricultural workers
+				religion = catholic
+				size = 621453
+			}
+			create_pop = {
+				culture = malagasy # Sakalava western plains and coastal maritime populations
+				religion = animist
+				size = 312045
+			}
+			create_pop = {
+				culture = french # Bureaucrats, planters, and naval personnel at the Diego-Suarez base
+				religion = catholic
+				size = 42105
+			}
+		}
+	}
+	s:STATE_UGANDA = {
+		region_state:UKN = {
+			# Southern Bantu Majority (Baganda, Banyankole, Basoga)
+			create_pop = {
+				culture = lacustrine_bantu
+				religion = protestant
+				size = 1642189
+			}
+			create_pop = {
+				culture = lacustrine_bantu
+				religion = catholic
+				size = 1431217
+			}
+			create_pop = {
+				culture = lacustrine_bantu
+				religion = animist
+				size = 734113
+			}
+		
+			# Northern Nilotic Minorities (Acholi, Langi, Iteso)
+			create_pop = {
+				culture = nilotic
+				religion = animist
+				size = 684319
+			}
+			create_pop = {
+				culture = nilotic
+				religion = protestant
+				size = 312417
+			}
+		
+			# Indian Diaspora (Crucial commercial, retail, and railway sector population)
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 31842
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni # Includes Ismaili and Ahmadiyya Muslim communities
+				size = 3112
+			}
+		
+			# British Colonial Administrators, Planters, and Missionaries
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 2405
+			}
+		}
+	}
+	s:STATE_EQUATORIA = {
+		region_state:AES = {
+			create_pop = {
+				culture = dinka
+				religion = animist
+				size = 912837
+			}
+			create_pop = {
+				culture = nuer
+				religion = animist
+				size = 482931
+			}
+			create_pop = {
+				culture = azande
+				religion = animist
+				size = 184271
+			}
+			create_pop = {
+				culture = dinka # Mission-educated minority
+				religion = catholic
+				size = 64283
+			}
+			create_pop = {
+				culture = nilotic #bari
+				religion = animist
+				size = 94283
+			}
+			create_pop = {
+				culture = nilotic #shilluk
+				religion = animist
+				size = 112847
+			}
+		}
+	}
+	s:STATE_MOCAMBIQUE = {
+		region_state:UKN = {
+			create_pop = {
+				culture = makua # Chewa, Nyanja, and Tumbuka population core (Highly dominant Presbyterian/CCAP influence)
+				religion = protestant
+				size = 1141503
+			}
+			create_pop = {
+				culture = makua # Roman Catholic converts primarily established by the Montfort Marist Fathers
+				religion = catholic
+				size = 405912
+			}
+			create_pop = {
+				culture = yao # Yao and associated lake-zone trading populations
+				religion = sunni
+				size = 362140
+			}
+			create_pop = {
+				culture = makua # Traditionalist rural populations preserving indigenous ancestral customs
+				religion = animist
+				size = 285412
+			}
+			create_pop = {
+				culture = british # Elite white colonial administrators in Zomba and tea/tobacco planters in the Shire Highlands
+				religion = protestant
+				size = 4612
+			}
+		}
+		region_state:PRT = {
+			create_pop = {
+				culture = makua # Coastal and trading Makua/Yao populations deeply integrated into Swahili Islam
+				religion = sunni
+				size = 1214502
+			}
+			create_pop = {
+				culture = makua # Interior Makua forest populations preserving traditional customs
+				religion = animist
+				size = 591402
+			}
+			create_pop = {
+				culture = makua # Catholic converts near state-backed mission centers
+				religion = catholic
+				size = 145102
+			}
+			create_pop = {
+				culture = portuguese # Scattered administrative personnel and sisal estate operators
+				religion = catholic
+				size = 4105
+			}
+		}
+	}
+	s:STATE_WADDAI = {
+		region_state:FRN = {
+			create_pop = {
+				culture = sara
+				religion = animist
+				size = 842937
+			}
+			create_pop = {
+				culture = sara # Mission-educated populations
+				religion = catholic
+				size = 112847
+			}
+			create_pop = {
+				culture = arab # Baguirmi and Shuwa Arabs in the central belt
+				religion = sunni
+				size = 284712
+			}
+			create_pop = {
+				culture = hausa # Hausa/Fulani merchants and pilgrims
+				religion = sunni
+				size = 56281
+			}
+			create_pop = {
+				culture = sara 
+				religion = sunni # Islamized Sara groups in the transition zones
+				size = 42837
+			}
+			create_pop = {
+				culture = french # Colonial officials and merchant families in Fort-Lamy
+				religion = catholic
+				size = 4283
+			}
+		}
+	}
+	s:STATE_NORTH_CAMEROON = {
+		region_state:FRN = {
+			# Northern Voltaic / Chadic / Grassfields groups (Bamileke, Tikar, Mandara "Kirdi")
+			create_pop = {
+				culture = voltaic
+				religion = animist
+				size = 614312
+			}
+			create_pop = {
+				culture = voltaic
+				religion = catholic
+				size = 112189
+			}
+		
+			# Fulani (Peul) Ruling Elite and Pastoralists (Adamawa/Garoua/Maroua)
+			create_pop = {
+				culture = fulani
+				religion = sunni
+				size = 397143
+			}
+		
+			# European Trust Administrators (French and British border officials)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 813
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 385
+			}
+		}
+	}
+	s:STATE_SOUTH_CAMEROON = {
+		region_state:FRN = {
+			# Southern Bantu & Coast Blocks (Bassa, Duala, Beti-Pahuin/Fang)
+			create_pop = {
+				culture = equatorial_bantu
+				religion = catholic
+				size = 841219
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = protestant
+				size = 612413
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = animist
+				size = 523194
+			}
+		
+			# French Trusteeship Personnel, Planters, and Merchants (Centered in Douala/Yaoundé)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 7387
+			}
+		}
+		region_state:ESP = {
+			create_pop = {
+				culture = equatorial_bantu # Indigenous Bubi populations and Fernandino English-Creole elites
+				religion = catholic
+				size = 28542
+			}
+			create_pop = {
+				culture = fang # Migrant Fang plantation laborers from Rio Muni (mainland)
+				religion = animist
+				size = 9112
+			}
+			create_pop = {
+				culture = spanish # Cacao plantation managers and Spanish colonial staff
+				religion = catholic
+				size = 1602
+			}
+		}
+		region_state:PRT = {
+			create_pop = {
+				culture = equatorial_bantu
+				religion = catholic
+				size = 41402
+			}
+			create_pop = {
+				culture = bakongo
+				religion = catholic
+				size = 14212
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 1213
+			}
+		}
+	}
+	s:STATE_UBANGI_SHARI = {
+		region_state:FRN = {
+			# Ubangian/Central African Majority 
+			create_pop = {
+				culture = equatorial_bantu
+				religion = animist
+				size = 743189
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = protestant
+				size = 162413
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = catholic
+				size = 141117
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = sunni # Minorities along the northern/Chadian border zones
+				size = 21311
+			}
+		
+			# French Administrators and Concession Agents
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 383
+			}
+		}
+	}
+	s:STATE_CONGO = {
+		region_state:PRT = {
+			create_pop = {
+				culture = bakongo # Coastal Kongo/Fiote population under historic Catholic treaties
+				religion = catholic
+				size = 46102
+			}
+			create_pop = {
+				culture = bakongo # Protestant minority influenced by nearby Lower Congo mission networks
+				religion = protestant
+				size = 14851
+			}
+		}
+		region_state:FRN = {
+			# Coastal & Southern Kongo groups (Lari, Vili, Kongo)
+			create_pop = {
+				culture = bakongo
+				religion = catholic
+				size = 231412
+			}
+			create_pop = {
+				culture = bakongo
+				religion = animist
+				size = 194317
+			}
+			create_pop = {
+				culture = fluvian_bantu
+				religion = protestant # Strong presence of Swedish and salvationist mission history
+				size = 62119
+			}
+		
+			# Northern & Interior Groups (Teke, Mbochi)
+			create_pop = {
+				culture = fluvian_bantu
+				religion = animist
+				size = 151842
+			}
+		
+			# French Colonial Population (Brazzaville administrative hub, rail officials, traders)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 3494
+			}
+		}
+	}
+	s:STATE_CONGO_ORIENTALE = {
+		region_state:BLM = {
+			create_pop = {
+				culture = fluvian_bantu # The dense agrarian populations of the eastern lakes and mountain highlands
+				religion = catholic
+				size = 1912403
+			}
+			create_pop = {
+				culture = azande # The powerful northern savanna frontier nations bridging the Sudan/UBA borders
+				religion = animist
+				size = 731542
+			}
+			create_pop = {
+				culture = fluvian_bantu # "Bangwana" Swahili-speaking Muslim communities descended from Zanzibar trading networks
+				religion = sunni
+				size = 276541
+			}
+			create_pop = {
+				culture = luba # South-eastern migrant trade extensions near Maniema
+				religion = catholic
+				size = 176543
+			}
+			create_pop = {
+				culture = belgian # Coffee plantation operators, gold mine administrators, and Kivu highland settlers
+				religion = catholic
+				size = 4105
+			}
+		}
+	}
+	s:STATE_KASAI = {
+		region_state:BLM = {
+			create_pop = {
+				culture = fluvian_bantu # Baseline riverine and savanna agriculturalists
+				religion = catholic
+				size = 1114502
+			}
+			create_pop = {
+				culture = luba # Highly urbanized/educated Luba core converted by American Presbyterian missions (BPM)
+				religion = protestant
+				size = 661405
+			}
+			create_pop = {
+				culture = fluvian_bantu # Traditionalist interior communities
+				religion = animist
+				size = 541024
+			}
+			create_pop = {
+				culture = luba # Luba populations aligned with state-favored Catholic educational tracks
+				religion = catholic
+				size = 391450
+			}
+			create_pop = {
+				culture = lunda # Western Kasai/Lulua-fringe borderlands preserving historical ties
+				religion = animist
+				size = 62140
+			}
+		}
+	}
+	s:STATE_BAS_CONGO = {
+		region_state:BLM = {
+			create_pop = {
+				culture = bakongo # Historic Lower Congo maritime population base with long-running Catholic contact
+				religion = catholic
+				size = 1314502
+			}
+			create_pop = {
+				culture = fluvian_bantu # Massive migrant worker boom flowing into the capital along the Kwango-Kwilu rivers
+				religion = catholic
+				size = 941502
+			}
+			create_pop = {
+				culture = bakongo # Highly politicized Protestant factions and underground Kimbanguist prophetic followers
+				religion = protestant
+				size = 461405
+			}
+			create_pop = {
+				culture = lunda # Kwango district savanna traditionalist extensions
+				religion = animist
+				size = 312403
+			}
+			create_pop = {
+				culture = belgian # Administrative core, state bureaucrats, shipping barons, and colonial military staff in Léopoldville
+				religion = catholic
+				size = 22415
+			}
+		}
+	}
+	s:STATE_EQUATEUR = {
+		region_state:BLM = {
+			create_pop = {
+				culture = mongo # The massive Mongo nation of the central river basin, heavily evangelized by Scheut Fathers
+				religion = catholic
+				size = 1421405
+			}
+			create_pop = {
+				culture = mongo # Deep-forest interior traditionalists maintaining autonomous hunting/farming structures
+				religion = animist
+				size = 641502
+			}
+		}
+	}
+	s:STATE_NORTH_ANGOLA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = bakongo # Northern Kongo populations with centuries of direct European contact
+				religion = catholic
+				size = 731542
+			}
+			create_pop = {
+				culture = bakongo # Northern Kongo groups evangelized by British/American Baptist missions
+				religion = protestant
+				size = 221405
+			}
+			create_pop = {
+				culture = kavango_bantu # The core Mbundu populations of Luanda and the Cuanza valley floor
+				religion = catholic
+				size = 112403
+			}
+			create_pop = {
+				culture = kavango_bantu # Traditionalist interior Mbundu communities
+				religion = animist
+				size = 143105
+			}
+			create_pop = {
+				culture = portuguese # Urban administrative, mercantile, and industrial population of Luanda city
+				religion = catholic
+				size = 31054
+			}
+		}
+	}
+	s:STATE_SOUTH_ANGOLA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = ovimbundu # Southern agriculturalists and coastal railway labor forces
+				religion = animist
+				size = 661402
+			}
+			create_pop = {
+				culture = ovimbundu # Central-South mission converts along the Benguela rail head
+				religion = catholic
+				size = 241502
+			}
+			create_pop = {
+				culture = kavango_bantu # Arid southwestern agro-pastoralist communities
+				religion = animist
+				size = 176543
+			}
+			create_pop = {
+				culture = herero # The desert-fringe Herero populations bridging the South-West Africa borderlands
+				religion = animist
+				size = 148512
+			}
+			create_pop = {
+				culture = portuguese # Settlers in the fishing hubs of Moçâmedes and upland farming families in Huíla
+				religion = catholic
+				size = 14210
+			}
+		}
+	}
+	s:STATE_EAST_ANGOLA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = ovimbundu # The dense Planalto population converted by the American Board (IECA) missions
+				religion = protestant
+				size = 831450
+			}
+			create_pop = {
+				culture = ovimbundu # Plateau communities converted by rival Catholic Holy Ghost Fathers
+				religion = catholic
+				size = 391405
+			}
+			create_pop = {
+				culture = lunda # The diamond-basin Lunda and Chokwe peoples under Catholic colonial influence
+				religion = catholic
+				size = 214502
+			}
+			create_pop = {
+				culture = lunda # Traditionalist savanna and deep eastern forest kingdoms
+				religion = animist
+				size = 276543
+			}
+			create_pop = {
+				culture = kavango_bantu # Eastward Mbundu extensions and eastern interior groups
+				religion = animist
+				size = 312403
+			}
+			create_pop = {
+				culture = bakongo # Eastern diaspora and historical trade fragments matching the 1836 CHK lines
+				religion = animist
+				size = 38541
+			}
+			create_pop = {
+				culture = portuguese # High-altitude maize/coffee planters and railway hub technicians in Nova Lisboa (Huambo)
+				religion = catholic
+				size = 11840
+			}
+		}
+	}
+	s:STATE_KATANGA = {
+		region_state:BLM = {
+			create_pop = {
+				culture = lunda # Upland populations heavily integrated into the industrial mining complexes
+				religion = catholic
+				size = 765412
+			}
+			create_pop = {
+				culture = fluvian_bantu # Diverse riverine laborers recruited or migrated to the copperbelt mines
+				religion = animist
+				size = 461024
+			}
+			create_pop = {
+				culture = lunda # Deep rural southern traditionalist chiefdoms
+				religion = animist
+				size = 341502
+			}
+			create_pop = {
+				culture = luba # Northern Katanga Luba populations working within industrial logistics
+				religion = catholic
+				size = 276541
+			}
+			create_pop = {
+				culture = belgian # High-tier mining engineers, Union Minière corporate executives, and colonial forces
+				religion = catholic
+				size = 14310
+			}
+		}
+	}
+	s:STATE_GABON = {
+		region_state:ESP = {
+			# Fang Majority
+			create_pop = {
+				culture = fang
+				religion = catholic
+				size = 84317
+			}
+			create_pop = {
+				culture = fang
+				religion = animist
+				size = 68143
+			}
+		
+			# Spanish Colonial Administrators, Guardias Civiles, and Plantation Managers
+			create_pop = {
+				culture = spanish
+				religion = catholic
+				size = 2152
+			}
+		}
+		region_state:FRN = {
+			# Fang Population (Dominant in the North/Interior)
+			create_pop = {
+				culture = fang
+				religion = animist
+				size = 153412
+			}
+			create_pop = {
+				culture = fang
+				religion = catholic
+				size = 112189
+			}
+		
+			# Coastal & Southern Bantu Groups (Mpongwe, Eshira, Teke)
+			create_pop = {
+				culture = equatorial_bantu
+				religion = animist
+				size = 74313
+			}
+			create_pop = {
+				culture = equatorial_bantu
+				religion = catholic
+				size = 51421
+			}
+		
+			# French Population (Concentrated in Libreville, colonial commerce)
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 2852
+			}
+		}
+	}
+	s:STATE_ZAMBIA = {
+		region_state:UKN = {
+			create_pop = {
+				culture = bemba # Industrial labor force drawn into the booming mining centers
+				religion = protestant
+				size = 491402
+			}
+			create_pop = {
+				culture = sotho # Lozi people of the Barotseland Protectorate (culturally/linguistically Sotho-tied)
+				religion = protestant
+				size = 321450
+			}
+			create_pop = {
+				culture = lunda # Lozi people of the Barotseland Protectorate (culturally/linguistically Sotho-tied)
+				religion = protestant
+				size = 192010
+			}
+			create_pop = {
+				culture = tonga # Agriculturalists of the southern Zambezi maize belts
+				religion = protestant
+				size = 378415
+			}
+			create_pop = {
+				culture = british # White miners, railway workers, and corporate managers on the Copperbelt
+				religion = protestant
+				size = 27140
+			}
+		}
+	}
+	s:STATE_ZAMBEZIA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = shona # Sena, Ndau, and Chuabo agriculturalists
+				religion = catholic
+				size = 891402
+			}
+			create_pop = {
+				culture = shona # Lower Zambezi valley traditionalists
+				religion = animist
+				size = 641502
+			}
+			create_pop = {
+				culture = portuguese # Port authorities, Beira-Mashonaland railway operators, and plantation managers
+				religion = catholic
+				size = 7941
+			}
+		}
+	}
+	s:STATE_ZAMBEZI = {
+		region_state:UKN = {
+			# Shona Majority (Makaranga, Zezuru, Manyika)
+			create_pop = {
+				culture = shona
+				religion = animist
+				size = 943187
+			}
+			create_pop = {
+				culture = shona
+				religion = protestant
+				size = 481219
+			}
+			create_pop = {
+				culture = shona
+				religion = catholic
+				size = 212413
+			}
+		
+			# Northern & Western Ndebele (Matabele) Population
+			create_pop = {
+				culture = nguni # Nguni cultural block covers the Ndebele branch
+				religion = animist
+				size = 143117
+			}
+			create_pop = {
+				culture = nguni
+				religion = protestant
+				size = 62413
+			}
+		
+			# White Settler Population (Experiencing sharp post-war growth)
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 94319
+			}
+			create_pop = {
+				culture = afrikaner
+				religion = protestant
+				size = 5843
+			}
+		
+			# Migrant Mine & Plantation Workers from Nyasaland/Malawi
+			create_pop = {
+				culture = malawi
+				religion = protestant
+				size = 607
+			}
+		}
+	}
+	s:STATE_NAMAQUALAND = {
+		region_state:USF = {
+			create_pop = {
+				culture = nama # Nama, Damara, and San populations of the Namib and Karoo fringes
+				religion = animist
+				size = 46701
+			}
+			create_pop = {
+				culture = boer # Post-WWI Afrikaner cattle ranchers and Windhoek administrators
+				religion = protestant
+				size = 19344
+			}
+			create_pop = {
+				culture = baster # Rehoboth Basters (autonomous mixed-race community with unique legal status)
+				religion = protestant
+				size = 9328
+			}
+			create_pop = {
+				culture = south_german # Entrenched German community remaining after 1915 capitulation
+				religion = catholic
+				size = 8174
+			}
+		}
+	}
+	s:STATE_HEREROLAND = {
+		region_state:USF = {
+			create_pop = {
+				culture = ovimbundu # Ovambo majority concentrated north of the "Red Line" police boundary
+				religion = protestant  # High penetration of Finnish Lutheran missions
+				size = 191659
+			}
+			create_pop = {
+				culture = herero # Traditional pastoralists recovering from the 1904-1908 genocide
+				religion = animist
+				size = 42952
+			}
+			create_pop = {
+				culture = kavango_bantu # Kavango and Okavango riverine agricultural populations
+				religion = animist
+				size = 31429
+			}
+			create_pop = {
+				culture = boer # Farmers in the fertile Otavi triangle and mining outposts
+				religion = protestant
+				size = 7128
+			}
+			create_pop = {
+				culture = south_german # Northern ranchers, miners, and coastal traders (Swakopmund)
+				religion = protestant
+				size = 5061
+			}
+		}
+	}
+	s:STATE_ZULULAND = {
+		region_state:USF = {
+			create_pop = {
+				culture = zulu # Indigenous Zulu majority occupying the rural reserves and urban townships
+				religion = protestant
+				size = 1790256
+			}
+			create_pop = {
+				culture = british # English-speaking sugarcane barons, shipping magnates, and urban elite
+				religion = protestant
+				size = 233254
+			}
+			create_pop = {
+				culture = hindustani # The focal point of South Africa's Indian community
+				religion = hindu
+				size = 227381
+			}
+			create_pop = {
+				culture = boer # Afrikaner farmers in northern Natal
+				religion = protestant
+				size = 43518
+			}
+		}
+		region_state:LST = {
+			create_pop = {
+				culture = sotho
+				religion = protestant
+				size = 243912
+			}
+			create_pop = {
+				culture = sotho
+				religion = catholic
+				size = 231487
+			}
+			create_pop = {
+				culture = sotho
+				religion = animist
+				size = 93814
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 1143
+			}
+			create_pop = {
+				culture = afrikaner
+				religion = protestant
+				size = 681
+			}
+		}
+	}
+	s:STATE_VRYSTAAT = {
+		region_state:USF = {
+			create_pop = {
+				culture = sotho # Southern Sotho agricultural laborers and gold mine workers
+				religion = protestant
+				size = 659613
+			}
+			create_pop = {
+				culture = boer # The deeply conservative bedrock of the old Orange Free State Boer Republic
+				religion = protestant
+				size = 207851
+			}
+			create_pop = {
+				culture = british # Minor urban trading and administrative presence in Bloemfontein
+				religion = protestant
+				size = 15581
+			}
+		}
+	}
+	s:STATE_TRANSVAAL = {
+		region_state:USF = {
+			create_pop = {
+				culture = sotho # Pedi and Tswana majority populations + large mine working pools
+				religion = protestant
+				size = 2098933
+			}
+			create_pop = {
+				culture = zulu # Shangaan/Tsonga populations along the Mozambican border + Swazi miners
+				religion = protestant
+				size = 902297
+			}
+			create_pop = {
+				culture = boer # The bureaucratic and agricultural core of the Afrikaner platteland
+				religion = protestant
+				size = 627804
+			}
+			create_pop = {
+				culture = british # English financial and corporate class dominating the Witwatersrand gold exchanges
+				religion = protestant
+				size = 39501
+			}
+			create_pop = {
+				culture = hindustani # Urban merchant class concentrated in Pretoria and the Rand
+				religion = hindu
+				size = 38532
+			}
+		}
+		region_state:EWT = {
+			create_pop = {
+				culture = tswana
+				religion = protestant # Includes mainstream and African Independent/Zionist churches
+				size = 101237
+			}
+			create_pop = {
+				culture = tswana
+				religion = animist
+				size = 77419
+			}
+			create_pop = {
+				culture = tswana
+				religion = catholic
+				size = 7321
+			}
+		
+			create_pop = {
+				culture = afrikaner
+				religion = protestant
+				size = 2143
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 1044
+			}
+		}
+	}
+	s:STATE_EASTERN_CAPE = {
+		region_state:USF = {
+			create_pop = {
+				culture = xhosa # The absolute core population basin of the Xhosa nation (Transkei/Ciskei)
+				religion = protestant
+				size = 1800166
+			}
+			create_pop = {
+				culture = british # Descendants of the 1820 Settlers in Port Elizabeth and Grahamstown
+				religion = protestant
+				size = 59842
+			}
+			create_pop = {
+				culture = boer # Karoo frontier agriculturalists and rail workers
+				religion = protestant
+				size = 48211 # Adjusted dynamically for historical province balance
+			}
+		}
+	}
+	s:STATE_CAPE_COLONY = {
+		region_state:USF = {
+			create_pop = {
+				culture = afrikaner # The massive urban and rural Cape Coloured population center
+				religion = protestant
+				size = 753574
+			}
+			create_pop = {
+				culture = boer # Western Cape Afrikaners (historically more moderate than their northern cousins)
+				religion = protestant
+				size = 296961
+			}
+			create_pop = {
+				culture = british # Elite mercantile, legal, and academic English community in Cape Town
+				religion = protestant
+				size = 194143
+			}
+			create_pop = {
+				culture = xhosa # Rising migrant labor population in the industrializing Cape Flats
+				religion = protestant
+				size = 123719
+			}
+		}
+	}
+	# 73000
+	s:STATE_NORTHERN_CAPE = {
+		region_state:USF = {
+			create_pop = {
+				culture = afrikaner # Large rural mixed-race working-class and agricultural population
+				religion = protestant
+				size = 193306
+			}
+			create_pop = {
+				culture = sotho # Tswana communities historically native to the northern fringes (Griqualand West)
+				religion = protestant
+				size = 165594
+			}
+			create_pop = {
+				culture = boer # Afrikaner sheep farmers and Kimberley diamond syndicate workers
+				religion = protestant
+				size = 111803
+			}
+		}
+	}
+	s:STATE_BOTSWANA = {
+		region_state:USF = {
+			create_pop = {
+				culture = sotho # Lozi-adjacent / Caprivi populations culturally tied to the upper Zambezi networks
+				religion = protestant
+				size = 13847
+			}
+			create_pop = {
+				culture = tswana # Standard western Kalahari border extensions
+				religion = protestant
+				size = 8193
+			}
+		}
+		region_state:UKN = {
+			# Tswana Majority
+			create_pop = {
+				culture = tswana
+				religion = protestant
+				size = 212419
+			}
+			create_pop = {
+				culture = tswana
+				religion = animist
+				size = 78113
+			}
+		
+			# British Border Administrators and Cattle Ranchers
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 1184
+			}
+		
+			# Afrikaner Farmers (Primarily in the Tuli Block and Ghanzi areas)
+			create_pop = {
+				culture = afrikaner
+				religion = protestant
+				size = 596
+			}
+		}
+	}
+	s:STATE_LOURENCO_MARQUES = {
+		region_state:PRT = {
+			create_pop = {
+				culture = shona # Tsonga/Thonga southern groups using baseline engine culture
+				religion = catholic
+				size = 1114502
+			}
+			create_pop = {
+				culture = nguni # Traditionalist interior communities
+				religion = animist
+				size = 541024
+			}
+			create_pop = {
+				culture = tonga # Swiss Mission and Methodist converts in the southern lowlands
+				religion = protestant
+				size = 176543
+			}
+			create_pop = {
+				culture = portuguese # High concentration of metropolitan colonial bureaucrats and urban workers
+				religion = catholic
+				size = 25140
+			}
+		}
+	}
+}

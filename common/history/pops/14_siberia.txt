@@ -1,0 +1,374 @@
+﻿POPS = {
+	s:STATE_TOMSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 3416219
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 114631
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 53416
+			}
+			create_pop = {
+				culture = siberian # chulym
+				religion = orthodox
+				size = 1382
+			}
+		}
+	}
+	s:STATE_TOBOLSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 2384167
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 94132
+			}
+			create_pop = {
+				culture = tatar
+				religion = sunni
+				size = 62148
+			}
+			create_pop = {
+				culture = kazak
+				religion = sunni
+				size = 31684
+			}
+			create_pop = {
+				culture = ugrian # khanty
+				religion = animist
+				size = 2146
+			}
+		}
+	}
+	s:STATE_TUVA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = tuvan
+				religion = gelugpa
+				size = 92431
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 16843
+			}
+		}
+	}
+	s:STATE_KRASNOYARSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1642831
+			}
+			create_pop = {
+				culture = siberian # khakas
+				religion = orthodox
+				size = 48316
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 42168
+			}
+		}
+	}
+	s:STATE_UPPER_YENISEYSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 84613
+			}
+			create_pop = {
+				culture = siberian # dolgan
+				religion = animist
+				size = 4168
+			}
+			create_pop = {
+				culture = siberian # evenk
+				religion = animist
+				size = 3241
+			}
+			create_pop = {
+				culture = ugrian # nenets
+				religion = animist
+				size = 2167
+			}
+		}
+	}
+	s:STATE_BURYATIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = buryat
+				religion = gelugpa
+				size = 364219
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 132146
+			}
+		}
+	}
+	s:STATE_IRKUTSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1184613
+			}
+			create_pop = {
+				culture = buryat
+				religion = gelugpa
+				size = 64319
+			}
+			create_pop = {
+				culture = siberian
+				religion = animist
+				size = 23146
+			}
+		}
+	}
+	s:STATE_OB = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 46132
+			}
+			create_pop = {
+				culture = ugrian # nenets
+				religion = animist
+				size = 14321
+			}
+			create_pop = {
+				culture = ugrian # khanty
+				religion = animist
+				size = 5214
+			}
+			create_pop = {
+				culture = ugrian # komi
+				religion = orthodox
+				size = 3168
+			}
+		}
+	}
+
+	s:STATE_SURGUT = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 68431
+			}
+			create_pop = {
+				culture = ugrian # khanty
+				religion = animist
+				size = 14319
+			}
+			create_pop = {
+				culture = siberian # mansi
+				religion = animist
+				size = 6241
+			}
+			create_pop = {
+				culture = ugrian # nenets
+				religion = animist
+				size = 2164
+			}
+			create_pop = {
+				culture = siberian # komi
+				religion = orthodox
+				size = 1432
+			}
+		}
+	}
+
+	s:STATE_KAMCHATKA = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 114316
+			}
+			create_pop = {
+				culture = siberian # koryak
+				religion = animist
+				size = 8241
+			}
+			create_pop = {
+				culture = siberian # itelmen
+				religion = animist
+				size = 2163
+			}
+			
+			#Chukotka from old 1.14 version, state no longer exists in 1.15
+			create_pop = {
+				culture = inuit # chukchi
+				religion = animist
+				size = 12417
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 9318
+			}
+			create_pop = {
+				culture = inuit # yupik
+				religion = animist
+				size = 1164
+			}
+		}
+	}
+
+	s:STATE_OKHOTSK = {
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 184319
+			}
+			create_pop = {
+				culture = siberian # even
+				religion = animist
+				size = 9146
+			}
+			create_pop = {
+				culture = siberian # evenk
+				religion = animist
+				size = 4318
+			}
+		}
+	}
+
+	s:STATE_YAKUTSK = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = yakut # sakha
+				religion = orthodox
+				size = 238416
+			}
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 143217
+			}
+			create_pop = {
+				culture = siberian # evenk
+				religion = animist
+				size = 11463
+			}
+			create_pop = {
+				culture = yakut # yukaghir
+				religion = animist
+				size = 1246
+			}
+		}
+	}
+
+	s:STATE_KOLYMA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 42168
+			}
+			create_pop = {
+				culture = yakut # sakha
+				religion = orthodox
+				size = 31642
+			}
+			create_pop = {
+				culture = yakut # evan
+				religion = animist
+				size = 8431
+			}
+			create_pop = {
+				culture = yakut # chukchi
+				religion = animist
+				size = 3219
+			}
+			create_pop = {
+				culture = yakut # yukaghir
+				religion = animist
+				size = 1384
+			}
+		}
+	}
+
+	s:STATE_TRANS_BAIKAL = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 643218
+			}
+			create_pop = {
+				culture = buryat
+				religion = mahayana
+				size = 38416
+			}
+			create_pop = {
+				culture = siberian # evenk
+				religion = animist
+				size = 3217
+			}
+		}
+	}
+	s:STATE_OUTER_MANCHURIA = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 1214632
+			}
+			create_pop = {
+				culture = manchu
+				religion = mahayana
+				size = 92418
+			}
+			create_pop = {
+				culture = siberian
+				religion = animist
+				size = 8341
+			}
+		}
+	}
+	s:STATE_AMUR = { #DONE
+		region_state:SUN = {
+			create_pop = {
+				culture = russian
+				religion = orthodox
+				size = 942168
+			}
+			create_pop = {
+				culture = ukrainian
+				religion = orthodox
+				size = 138419
+			}
+			create_pop = {
+				culture = ashkenazi
+				religion = jewish
+				size = 31462
+			}
+			create_pop = {
+				culture = siberian # evenk
+				religion = animist
+				size = 4613
+			}
+		}
+	}
+}

@@ -1,0 +1,3560 @@
+﻿POPS = {
+	s:STATE_JHARKHAND = {
+		region_state:ROI = {
+			create_pop = {
+				culture = kurukh
+				religion = sarna
+				size = 2184362
+			}
+			create_pop = {
+				culture = kurukh
+				religion = protestant
+				size = 696841
+			}
+			create_pop = {
+				culture = munda
+				religion = sarna
+				size = 617284
+			}
+			create_pop = {
+				culture = munda
+				religion = protestant
+				size = 308642
+			}
+			create_pop = {
+				culture = santal
+				religion = sarna
+				size = 617284
+			}
+			create_pop = {
+				culture = santal
+				religion = hindu
+				size = 205761
+			}
+			create_pop = {
+				culture = khortha
+				religion = hindu
+				size = 617284
+			}
+			create_pop = {
+				culture = khortha
+				religion = sunni
+				size = 205761
+			}
+			create_pop = {
+				culture = bihari
+				religion = hindu
+				size = 1852634
+			}
+			create_pop = {
+				culture = bihari
+				religion = sunni
+				size = 617454
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1131321
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 411390
+			}
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 617284
+			}
+		}
+	}
+	s:STATE_BHOJPUR = {
+		region_state:ROI = {
+			create_pop = {
+				culture = bhojpuri
+				religion = hindu
+				size = 19842736
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = sunni
+				size = 4312846
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = shiite
+				size = 168472
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 157262
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 74615
+			}
+		}
+	}
+	s:STATE_BIHAR = {
+		region_state:ROI = {
+			create_pop = {
+				culture = maithili
+				religion = hindu
+				size = 5284736
+			}
+			create_pop = {
+				culture = maithili
+				religion = sunni
+				size = 1102483
+			}
+			create_pop = {
+				culture = magahi
+				religion = hindu
+				size = 4842615
+			}
+			create_pop = {
+				culture = magahi
+				religion = sunni
+				size = 1942514
+			}
+			create_pop = {
+				culture = bihari
+				religion = hindu
+				size = 4218736
+			}
+			create_pop = {
+				culture = bihari
+				religion = sunni
+				size = 846382
+			}
+		}
+	}
+	s:STATE_MURSHIDABAD = {
+		region_state:ROI = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 5284193
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 3621847
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 96318
+			}
+			create_pop = {
+				culture = bengali #sarna
+				religion = animist
+				size = 142675
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 73482
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 65002
+			}
+		}
+	}
+	s:STATE_JALPAIGURI = {
+		region_state:ROI = {
+			create_pop = {
+				culture = rajbongshi
+				religion = hindu
+				size = 412758
+			}
+			create_pop = {
+				culture = rajbongshi
+				religion = sunni
+				size = 146382
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 298417
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 128746
+			}
+			create_pop = {
+				culture = nepali
+				religion = hindu
+				size = 176934
+			}
+			create_pop = {
+				culture = nepali
+				religion = theravada
+				size = 54218
+			}
+			create_pop = {
+				culture = nepali
+				religion = animist
+				size = 43184
+			}
+		}
+		region_state:BCB = {
+			#Cooch Behar
+			create_pop = {
+				culture = rajbongshi
+				religion = hindu
+				size = 342915
+			}
+			create_pop = {
+				culture = rajbongshi
+				religion = sunni
+				size = 118642
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 92417
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 38715
+			}
+			create_pop = {
+				culture = bodo
+				religion = animist
+				size = 12846
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 6943
+			}
+		}
+	}
+	s:STATE_WEST_BENGAL = {
+		region_state:ROI = {
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 12214836
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 3142517
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 128641
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 162384
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 54317
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 86742
+			}
+			create_pop = {
+				culture = bengali
+				religion = animist
+				size = 73504
+			}
+		}
+	}
+	
+	s:STATE_SYLHET = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 1872463
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 872615
+			}
+			create_pop = {
+				culture = khasi
+				religion = protestant
+				size = 146382
+			}
+			create_pop = {
+				culture = manipuri
+				religion = hindu
+				size = 64218
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 38441
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 47168
+			
+		}
+	}
+	s:STATE_CHATTOGRAM = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 4928173
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1028472
+			}
+			create_pop = {
+				culture = bengali
+				religion = theravada
+				size = 248736
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 38216
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 18472
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = sunni
+				size = 21836
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = theravada
+				size = 1328
+			}
+		}
+	}
+	s:STATE_KHULNA = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 4128473
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 2418364
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 28741
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 24817
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = sunni
+				size = 12463
+			}
+		}
+	}
+	s:STATE_BARISAL = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 3982147
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1427364
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 21736
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 18472
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = sunni
+				size = 8264
+			}
+		}
+	}
+	s:STATE_RAJSHAHI = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 3827463
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1684217
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 21463
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 14382
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = sunni
+				size = 12463
+			}
+		}
+	}
+	s:STATE_RANGPUR = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 2896859
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 967938
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 20644
+			}
+			create_pop = {
+				culture = bengali
+				religion = theravada
+				size = 39846
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = protestant
+				size = 13683
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 3632
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = theravada
+				size = 1053
+			}
+		}
+	}
+	s:STATE_EAST_BENGAL = {
+		region_state:IRP = {
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 7451821
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 2348173
+			}
+			create_pop = {
+				culture = bengali
+				religion = shiite
+				size = 68217
+			}
+			create_pop = {
+				culture = bengali
+				religion = protestant
+				size = 31842
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = sunni
+				size = 74214
+			}
+			create_pop = {
+				culture = bihari
+				pop_type = laborers
+				religion = shiite
+				size = 4471
+			}
+		}
+	}
+	
+	s:STATE_TRIPURA = {
+		region_state:ITP = {
+			create_pop = {
+				culture = tipra
+				religion = hindu
+				size = 278463
+			}
+			create_pop = {
+				culture = tipra
+				religion = animist
+				size = 82715
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 156284
+			}
+			create_pop = {
+				culture = bengali
+				religion = animist
+				size = 48362
+			}
+			create_pop = {
+				culture = kuki
+				religion = sakhua
+				size = 12846
+			}
+			create_pop = {
+				culture = tipra
+				religion = protestant
+				size = 6066
+			}
+		}
+	}
+	s:STATE_MANIPUR = {
+		region_state:IMP = {
+			create_pop = {
+				culture = manipuri
+				religion = hindu
+				size = 268417
+			}
+			create_pop = {
+				culture = manipuri
+				religion = sanamaha
+				size = 28463
+			}
+			create_pop = {
+				culture = naga
+				religion = protestant
+				size = 96284
+			}
+			create_pop = {
+				culture = kuki
+				religion = protestant
+				size = 64815
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 21736
+			}
+			create_pop = {
+				culture = naga
+				religion = heraka
+				size = 9603
+			}
+			create_pop = {
+				culture = manipuri
+				religion = protestant
+				size = 7281
+			}
+		}
+	}
+	s:STATE_NAGA = {
+		region_state:ROI = {
+			create_pop = {
+				culture = naga
+				religion = heraka
+				size = 198742
+			}
+			create_pop = {
+				culture = naga
+				religion = protestant
+				size = 58316
+			}
+			create_pop = {
+				culture = kuki
+				religion = sakhua
+				size = 18473
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 4574
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1238
+			}
+			create_pop = {
+				culture = assamese
+				religion = hindu
+				size = 5048
+			}
+			create_pop = {
+				culture = assamese
+				religion = sunni
+				size = 1025
+			}
+		}
+	}
+	s:STATE_MIZORAM = {
+		region_state:ROI = {
+			create_pop = {
+				culture = lushai
+				religion = sakhua
+				size = 121374
+			}
+			create_pop = {
+				culture = lushai
+				religion = protestant
+				size = 74628
+			}
+			create_pop = {
+				culture = kuki
+				religion = sakhua
+				size = 9842
+			}
+			create_pop = {
+				culture = kuki
+				religion = protestant
+				size = 3716
+			}
+			create_pop = {
+				culture = assamese
+				religion = hindu
+				size = 1508
+			}
+			create_pop = {
+				culture = assamese
+				religion = sunni
+				size = 1061
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 1221
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 1233
+			}
+		}
+	}
+	s:STATE_MEGHALAYA = {
+		region_state:ROI = {
+			create_pop = {
+				culture = khasi
+				religion = niam
+				size = 184736
+			}
+			create_pop = {
+				culture = khasi
+				religion = protestant
+				size = 126482
+			}
+			create_pop = {
+				culture = jaintia
+				religion = niamtre
+				size = 102615
+			}
+			create_pop = {
+				culture = jaintia
+				religion = protestant
+				size = 81394
+			}
+			create_pop = {
+				culture = garo
+				religion = songsarek
+				size = 64218
+			}
+			create_pop = {
+				culture = garo
+				religion = protestant
+				size = 52806
+			}
+			create_pop = {
+				culture = assamese
+				religion = hindu
+				size = 34915
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 15287
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 21764
+			}
+		}
+	}
+	s:STATE_ASSAM = {
+		region_state:ROI = {
+			create_pop = {
+				culture = assamese
+				religion = hindu
+				size = 3142684
+			}
+			create_pop = {
+				culture = assamese
+				religion = sunni
+				size = 1284736
+			}
+			create_pop = {
+				culture = bengali
+				religion = sunni
+				size = 1102483
+			}
+			create_pop = {
+				culture = bengali
+				religion = hindu
+				size = 628417
+			}
+			create_pop = {
+				culture = bodo
+				religion = donyipolo
+				size = 612846
+			}
+			create_pop = {
+				culture = bodo
+				religion = donyipolo
+				size = 438615
+				pop_type = slaves
+			}
+			create_pop = {
+				culture = bodo
+				religion = protestant
+				size = 184215
+			}
+			create_pop = {
+				culture = nyishi
+				religion = donyipolo
+				size = 146382
+			}
+			create_pop = {
+				culture = nyishi
+				religion = protestant
+				size = 52714
+			}
+			create_pop = {
+				culture = naga
+				religion = heraka
+				size = 38615
+			}
+			create_pop = {
+				culture = drukpa
+				religion = theravada
+				size = 24518
+			}
+			create_pop = {
+				culture = doya
+				religion = hindu
+				size = 96297
+			}
+			create_pop = {
+				culture = kuki
+				religion = protestant
+				size = 43821
+			}
+		}
+	}
+	
+	s:STATE_HARYANA = {
+		region_state:PPS = {
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 842615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 382417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 82916
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 18482
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 4842617
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 1482748
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 382417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 96382
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 19204
+			}
+		}
+		region_state:JND = {
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 482615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 248391
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 62817
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 12839
+			}
+		}
+	}
+	s:STATE_DELHI = {
+		region_state:ROI = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 468217
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 284736
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 182615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 82463
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 8417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = protestant
+				size = 15728
+			}
+		}
+	}
+	
+	s:STATE_VARANASI = {
+		region_state:VRN = {
+			create_pop = {
+				culture = avadhi
+				religion = hindu
+				size = 642318
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = hindu
+				size = 268417
+			}
+			create_pop = {
+				culture = avadhi
+				religion = sunni
+				size = 104736
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = sunni
+				size = 42615
+			}
+			create_pop = {
+				culture = avadhi
+				religion = shiite
+				size = 8942
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 9842
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = avadhi
+				religion = hindu
+				size = 2318746
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = hindu
+				size = 1842615
+			}
+			create_pop = {
+				culture = avadhi
+				religion = sunni
+				size = 684217
+			}
+			create_pop = {
+				culture = bhojpuri
+				religion = sunni
+				size = 392846
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 126384
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 58532
+			}
+			create_pop = {
+				culture = avadhi
+				religion = shiite
+				size = 15921
+			}
+		}
+	}
+	s:STATE_CHITRAKOOT = {
+		region_state:ROI = {
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 4218736
+			}
+			create_pop = {
+				culture = bundeli
+				religion = sunni
+				size = 612846
+			}
+			create_pop = {
+				culture = avadhi
+				religion = hindu
+				size = 1482615
+			}
+			create_pop = {
+				culture = avadhi
+				religion = sunni
+				size = 684217
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 342615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 128417
+			}
+		}
+	}
+	s:STATE_AWADH = {
+		region_state:ROI = {
+			create_pop = {
+				culture = avadhi
+				religion = hindu
+				size = 8642318
+			}
+			create_pop = {
+				culture = avadhi
+				religion = sunni
+				size = 3214586
+			}
+			create_pop = {
+				culture = avadhi
+				religion = shiite
+				size = 328417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 146382
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 98736
+			}
+		}
+	}
+	s:STATE_GUJARAT = {
+		region_state:GBD = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 2418732
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 248316
+			}
+			create_pop = {
+				culture = gujarati
+				religion = animist
+				size = 41286
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 138481
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 298743
+			}
+			create_pop = {
+				culture = marathi
+				religion = jain
+				size = 24186
+			}
+			create_pop = {
+				culture = bhil
+				religion = animist
+				size = 183274
+			}
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 84284
+			}
+		}
+		region_state:GKT = {
+			create_pop = {
+				culture = kutchi
+				religion = hindu
+				size = 452318
+			}
+			create_pop = {
+				culture = kutchi
+				religion = animist
+				size = 17364
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 21438
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 10362
+			}
+		}
+		region_state:GBH = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 451276
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 32486
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 18237
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 8134
+			}
+		}
+		region_state:GDH = {
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 142836
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 78423
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 62418
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 10327
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 5024
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 2819
+			}
+		}
+		region_state:GJN = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 498231
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 118746
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 28763
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 14326
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 10218
+			}
+		}
+		region_state:GNW = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 472186
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 40182
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 32446
+			}
+		}
+		region_state:GPL = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 198742
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 82163
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 17382
+			}
+			create_pop = {
+				culture = bhil
+				religion = animist
+				size = 18263
+			}
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 9368
+			}
+			create_pop = {
+				culture = bhil
+				religion = jain
+				size = 6085
+			}
+		}
+		region_state:GID = {
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 248731
+			}
+			create_pop = {
+				culture = bhil
+				religion = jain
+				size = 18462
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 102846
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 46328
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 8638
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 5412738
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 712643
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 84216
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 286314
+			}
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 176482
+			}
+			create_pop = {
+				culture = bhil
+				religion = animist
+				size = 98427
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 18436
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 10724
+			}
+			create_pop = {
+				culture = marathi
+				religion = jain
+				size = 1829
+			}
+		}
+		region_state:PRT = {
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 121736
+			}
+			create_pop = {
+				culture = gujarati
+				religion = sunni
+				size = 42183
+			}
+			create_pop = {
+				culture = gujarati
+				religion = catholic
+				size = 18324
+			}
+			create_pop = {
+				culture = bhil
+				religion = catholic
+				size = 14286
+			}
+			create_pop = {
+				culture = bhil
+				religion = hindu
+				size = 6821
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 3278
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 4216
+			}
+			create_pop = {
+				culture = marathi
+				religion = jain
+				size = 2163
+			}
+		}
+	}
+	s:STATE_MALWA = {
+		region_state:CGW = {
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 2142615
+			}
+			create_pop = {
+				culture = bundeli
+				religion = sunni
+				size = 482736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 842615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 384217
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 482188
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 142515
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 102384
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 32501
+			}
+		}
+		region_state:CBO = {
+			create_pop = {
+				culture = malvi
+				religion = hindu
+				size = 655248
+			}
+			create_pop = {
+				culture = malvi
+				religion = sunni
+				size = 142913
+			}
+			create_pop = {
+				culture = malvi
+				religion = shiite
+				size = 19842
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 162577
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 118264
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 21433
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 301692
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 7642
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 172845
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 12658
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 84621
+				pop_type = aristocrats
+			}
+			create_pop = {
+				culture = pashtun
+				religion = sunni
+				size = 21529
+				pop_type = bureaucrats
+			}
+		}
+		region_state:CIN = {
+			create_pop = {
+				culture = malvi
+				religion = hindu
+				size = 648219
+			}
+			create_pop = {
+				culture = malvi
+				religion = sunni
+				size = 21437
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 356842
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 8931
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 171506
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 109384
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 22864
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 78716
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 2101
+			}
+		}
+	}
+	s:STATE_GILGIT = {
+		region_state:JNK = {
+			create_pop = {
+				culture = dardic
+				religion = shiite
+				size = 90000
+			}
+			create_pop = {
+				culture = dardic
+				religion = sunni
+				size = 30000
+			}
+			create_pop = {
+				culture = dardic
+				religion = hindu
+				size = 200
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 5000
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 6000
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 800
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 300
+			}
+		}
+	}
+	s:STATE_BALTISTAN = {
+		region_state:JNK = {
+			create_pop = {
+				culture = balti
+				religion = shiite
+				size = 95000
+			}
+			create_pop = {
+				culture = balti
+				religion = sunni
+				size = 8000
+			}
+			create_pop = {
+				culture = balti
+				religion = hindu
+				size = 50
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 2000
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 2000
+			}
+		}
+	}
+	s:STATE_LADAKH = {
+		region_state:JNK = {
+			create_pop = {
+				culture = tibetan
+				religion = theravada
+				size = 60000
+			}
+			create_pop = {
+				culture = tibetan
+				religion = shiite
+				size = 35000
+			}
+			create_pop = {
+				culture = tibetan
+				religion = sunni
+				sikh = 3000
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 1000
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 1000
+			}
+		}
+	}
+	s:STATE_AKSAICHIN = {
+		region_state:JNK = {
+			create_pop = {
+				culture = tibetan
+				religion = theravada
+				size = 1486
+			}
+			create_pop = {
+				culture = tibetan
+				religion = shiite
+				size = 417
+			}
+			create_pop = {
+				culture = tibetan
+				religion = hindu
+				size = 371
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 278
+			}
+		}
+	}
+	s:STATE_JAMMU = {
+		region_state:JNK = {
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 1041293
+			}
+			create_pop = {
+				culture = dogra
+				religion = sunni
+				size = 782615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 96842
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 74531
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 58136
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = hindu
+				size = 21398
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 11224
+			}
+		}
+	}
+	s:STATE_KASHMIRVALLEY = {
+		region_state:JNK = {
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 1542417
+			}
+			create_pop = {
+				culture = kashmiri
+				religion = hindu
+				size = 156728
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 26514
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 17208
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 9608
+			}
+			create_pop = {
+				culture = dardic
+				religion = sunni
+				size = 3212
+			}
+		}
+	}
+	s:STATE_KASHMIR = {
+		region_state:JNK = {
+			create_pop = {
+				culture = kashmiri
+				religion = sunni
+				size = 1032784
+			}
+			create_pop = {
+				culture = dogra
+				religion = hindu
+				size = 82163
+			}
+			create_pop = {
+				culture = dogra
+				religion = sunni
+				size = 3891
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 34917
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 21608
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 7308
+			}
+		}
+	}
+	s:STATE_PUNJAB = {
+		region_state:IRP = {
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 15500000
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 4500000
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 2500000
+			}
+			
+			create_pop = {
+				culture = saraiki
+				religion = sunni
+				size = 6300000
+			}
+			create_pop = {
+				culture = saraiki
+				religion = hindu
+				size = 1100000
+			}
+			create_pop = {
+				culture = saraiki
+				religion = sikh
+				size = 100000
+			}
+		}
+		region_state:PBA = {
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 42000
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 24000
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 4000
+			}
+			create_pop = {
+				culture = saraiki
+				religion = sunni
+				size = 1120000
+			}
+			create_pop = {
+				culture = saraiki
+				religion = hindu
+				sikh = 210000
+			}
+		}
+	}
+	s:STATE_CENTRAL_PROVINCES = {
+		region_state:ROI = {
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 4215832
+			}
+			create_pop = {
+				culture = bundeli
+				religion = sunni
+				size = 412764
+			}
+		
+			create_pop = {
+				culture = bageli
+				religion = hindu
+				size = 3129476
+			}
+			create_pop = {
+				culture = bageli
+				religion = sunni
+				size = 318442
+			}
+		
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 978214
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 1004628
+			}
+		
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 2418753
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 137642
+			}
+		
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 1984732
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 689214
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 78246
+			}
+		
+			create_pop = {
+				culture = chhattisgarhi
+				religion = hindu
+				size = 2149836
+			}
+			create_pop = {
+				culture = chhattisgarhi
+				religion = sunni
+				size = 162735
+			}
+			create_pop = {
+				culture = chhattisgarhi
+				religion = animist
+				size = 23894
+			}
+		}
+		region_state:CBS = {
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 382615
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 18417
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 48382
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 18463
+			}
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 12384
+			}
+		}
+	}
+	s:STATE_SINDH = {
+		region_state:SKP = {
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 362915
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 108642
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 26438
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 7814
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 4275
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 1294
+			}
+			create_pop = {
+				culture = sindi
+				religion = shiite
+				size = 2700
+			}
+		}
+		region_state:IRP = {
+			create_pop = {
+				culture = sindi
+				religion = sunni
+				size = 2891524
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 1028364
+			}
+			create_pop = {
+				culture = sindi
+				religion = shiite
+				size = 62418
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 71295
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 38672
+			}
+			create_pop = {
+				culture = baluchi
+				religion = sunni
+				size = 34466
+			}
+		}
+	}
+	s:STATE_RAJPUTANA = {
+		region_state:RBK = {
+			create_pop = {
+				culture = marwari
+				religion = hindu
+				size = 842615
+			}
+			create_pop = {
+				culture = marwari
+				religion = sunni
+				size = 82818
+			}
+			create_pop = {
+				culture = bagri
+				religion = hindu
+				size = 182615
+			}
+			create_pop = {
+				culture = bagri
+				religion = sunni
+				size = 22186
+			}
+			create_pop = {
+				culture = bagri
+				religion = sikh
+				size = 22823
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 20023
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 15919
+			}
+		}
+		region_state:RJS = {
+			create_pop = {
+				culture = marwari
+				religion = hindu
+				size = 332615
+			}
+			create_pop = {
+				culture = marwari
+				religion = sunni
+				size = 28417
+			}
+			create_pop = {
+				culture = sindi
+				religion = hindu
+				size = 6814
+			}
+		}
+		region_state:RUD = {
+			create_pop = {
+				culture = mewari
+				religion = hindu
+				size = 2642616
+			}
+			create_pop = {
+				culture = mewari
+				religion = sunni
+				size = 284736
+			}
+			create_pop = {
+				culture = wagri
+				religion = hindu
+				size = 142615
+			}
+			create_pop = {
+				culture = wagri
+				religion = sunni
+				size = 42591
+			}
+		}
+		region_state:RJD = {
+			create_pop = {
+				culture = marwari
+				religion = hindu
+				size = 3284736
+			}
+			create_pop = {
+				culture = marwari
+				religion = sunni
+				size = 684217
+			}
+			create_pop = {
+				culture = wagri
+				religion = hindu
+				size = 218463
+			}
+			create_pop = {
+				culture = wagri
+				religion = sunni
+				size = 84736
+			}
+		}
+		region_state:RJA = {
+			create_pop = {
+				culture = dhundhari
+				religion = hindu
+				size = 3142615
+			}
+			create_pop = {
+				culture = dhundhari
+				religion = sunni
+				size = 482736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 84736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 168417
+			}
+			create_pop = {
+				culture = mewari
+				religion = hindu
+				size = 102615
+			}
+			create_pop = {
+				culture = harauti
+				religion = hindu
+				size = 42619
+			}
+		}
+		region_state:RAL = {
+			create_pop = {
+				culture = mewati
+				religion = sunni
+				size = 842818
+			}
+			create_pop = {
+				culture = mewati
+				religion = hindu
+				size = 1342615
+			}
+			create_pop = {
+				culture = mewati
+				religion = shiite
+				size = 38417
+			}
+			create_pop = {
+				culture = braj
+				religion = hindu
+				size = 284736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 47569
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 142615
+			}
+		}
+		region_state:RKT = {
+			create_pop = {
+				culture = harauti
+				religion = hindu
+				size = 1642615
+			}
+			create_pop = {
+				culture = harauti
+				religion = sunni
+				size = 284736
+			}
+			create_pop = {
+				culture = malvi
+				religion = hindu
+				size = 284729
+			}
+			create_pop = {
+				culture = malvi
+				religion = sunni
+				size = 82811
+			}
+			create_pop = {
+				culture = wagri
+				religion = hindu
+				size = 52913
+			}
+			create_pop = {
+				culture = wagri
+				religion = sunni
+				size = 34615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 52919
+			}
+			create_pop = {
+				culture = harauti
+				religion = shiite
+				size = 8417
+			}
+		}
+		region_state:RBT = {
+			create_pop = {
+				culture = braj
+				religion = hindu
+				size = 1642919
+			}
+			create_pop = {
+				culture = braj
+				religion = sunni
+				size = 382417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 84736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 42518
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 19481
+			}
+			create_pop = {
+				culture = braj
+				religion = sikh
+				size = 15915
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = dhundhari
+				religion = hindu
+				size = 248736
+			}
+			create_pop = {
+				culture = marwari
+				religion = hindu
+				size = 182615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 124719
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = dhundhari
+				religion = sunni
+				size = 42516
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 28417
+				pop_type = aristocrats
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 7828
+			}
+		}
+		region_state:GWA = {
+			create_pop = {
+				culture = rajput
+				size = 26010
+			}
+			create_pop = {
+				culture = rajput
+				religion = sunni
+				size = 1769
+			}
+		}
+	}
+	s:STATE_LAXADWEEP = {
+		region_state:ROI = {
+			create_pop = {
+				culture = afro_antillean
+				religion = sunni
+				size = 3818
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 28
+				pop_type = aristocrats
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 314
+				pop_type = bureaucrats
+			}
+		}
+	}
+	s:STATE_JAFFNA = {
+		region_state:ICY = {
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 407277
+			}
+			create_pop = {
+				culture = tamil
+				religion = catholic
+				size = 52824
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 30793
+			}
+			create_pop = {
+				culture = tamil
+				religion = protestant
+				size = 9632
+			}
+			create_pop = {
+				culture = sinhala
+				religion = theravada
+				size = 20232
+			}
+			create_pop = {
+				culture = sinhala
+				religion = catholic
+				size = 2170
+			}
+			create_pop = {
+				culture = sinhala
+				religion = protestant
+				size = 362
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 1038
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 717
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 613
+			}
+		}
+	}
+	s:STATE_BATTICALOA = {
+		region_state:ICY = {
+			create_pop = {
+				culture = sinhala
+				religion = theravada
+				size = 159268
+			}
+			create_pop = {
+				culture = sinhala
+				religion = catholic
+				size = 1193
+			}
+			create_pop = {
+				culture = sinhala
+				religion = protestant
+				size = 195
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 98801
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 90575
+			}
+			create_pop = {
+				culture = tamil
+				religion = catholic
+				size = 7654
+			}
+			create_pop = {
+				culture = tamil
+				religion = protestant
+				size = 1441
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 1509
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 816
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 551
+			}
+		}
+	}
+	s:STATE_CEYLON = {
+		region_state:ICY = {
+			create_pop = {
+				culture = sinhala
+				religion = theravada
+				size = 4227068
+			}
+			create_pop = {
+				culture = sinhala
+				religion = catholic
+				size = 306011
+			}
+			create_pop = {
+				culture = sinhala
+				religion = protestant
+				size = 42610
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 848653
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 303490
+			}
+			create_pop = {
+				culture = tamil
+				religion = catholic
+				size = 120952
+			}
+			create_pop = {
+				culture = tamil
+				religion = protestant
+				size = 21850
+			}
+			create_pop = {
+				culture = british
+				religion = catholic
+				size = 30951
+			}
+			create_pop = {
+				culture = british
+				religion = protestant
+				size = 18162
+			}
+			create_pop = {
+				culture = malay
+				religion = sunni
+				size = 20971
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 1246
+			}
+		}
+	}
+	s:STATE_INDIAN_OCEAN_TERRITORY = {
+		region_state:FRN = {
+			create_pop = {
+				culture = french # Broad Creole/Malagasy/French mix (integrated as an Overseas Department in 1946)
+				religion = catholic
+				size = 221405
+			}
+			create_pop = {
+				culture = afro_antillean # Indo-Réunionnais population ("Malabars") brought for plantation labor
+				religion = hindu
+				size = 24868
+			}
+		}
+		region_state:UKN = {
+			create_pop = {
+				culture = afro_antillean # Indo-Mauritian core brought under British indenture system
+				religion = hindu
+				size = 265412
+			}
+			create_pop = {
+				culture = french # Afro-Creole population and the old "Franco-Mauritian" planter class
+				religion = catholic
+				size = 121502
+			}
+			create_pop = {
+				culture = hindustani # Indo-Mauritian Muslim trading networks
+				religion = sunni
+				size = 31102
+			}
+			create_pop = {
+				culture = british # British colonial authorities and garrison forces
+				religion = protestant
+				size = 5405
+			}
+		}
+	}
+	s:STATE_ORISSA = {
+		region_state:ONP = {
+			create_pop = {
+				culture = sambalpuriya
+				religion = hindu
+				size = 226314
+			}
+			create_pop = {
+				culture = sambalpuriya
+				religion = sarna
+				size = 14283
+			}
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 131842
+			}
+			create_pop = {
+				culture = oriya
+				religion = sunni
+				size = 9463
+			}
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 18176
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 9932
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 4862317
+			}
+			create_pop = {
+				culture = telegu
+				religion = sunni
+				size = 18371
+			}
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 82631
+			}
+			create_pop = {
+				culture = sambalpuriya
+				religion = hindu
+				size = 52318
+			}
+		}
+		region_state:OMB = {
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 402318
+			}
+			create_pop = {
+				culture = oriya
+				religion = sarna
+				size = 68421
+			}
+			create_pop = {
+				culture = santal
+				religion = sarna
+				size = 236742
+			}
+			create_pop = {
+				culture = santal
+				religion = hindu
+				size = 68215
+			}
+			create_pop = {
+				culture = munda
+				religion = sarna
+				size = 118364
+			}
+			create_pop = {
+				culture = munda
+				religion = hindu
+				size = 38427
+			}
+			create_pop = {
+				culture = sambalpuriya
+				religion = hindu
+				size = 189532
+			}
+			create_pop = {
+				culture = sambalpuriya
+				religion = sarna
+				size = 27481
+			}
+			create_pop = {
+				culture = oriya
+				religion = sunni
+				size = 21436
+			}
+			create_pop = {
+				culture = santal
+				religion = protestant
+				size = 17367
+			}
+		}
+		region_state:OPG = {
+			create_pop = {
+				culture = sambalpuriya
+				religion = hindu
+				size = 398215
+			}
+			create_pop = {
+				culture = sambalpuriya
+				religion = sarna
+				size = 18427
+			}
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 163842
+			}
+			create_pop = {
+				culture = oriya
+				religion = sunni
+				size = 12736
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 18163
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 8597
+			}
+		}
+	}
+	s:STATE_CIRCARS = {
+		region_state:ROI = {
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 10028364
+			}
+			create_pop = {
+				culture = telegu
+				religion = sunni
+				size = 1047362
+			}
+			create_pop = {
+				culture = telegu
+				religion = protestant
+				size = 1317428
+			}
+			create_pop = {
+				culture = telegu
+				religion = shiite
+				size = 43928
+			}
+		}
+		region_state:OJP = {
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 312487
+			}
+			create_pop = {
+				culture = gondi
+				religion = hindu
+				size = 214936
+			}
+			create_pop = {
+				culture = oriya
+				religion = hindu
+				size = 246581
+			}
+			create_pop = {
+				culture = oriya
+				religion = animist
+				size = 28472
+			}
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 171243
+			}
+			create_pop = {
+				culture = telegu
+				religion = animist
+				size = 7648
+			}
+			create_pop = {
+				culture = telegu
+				religion = sunni
+				size = 8633
+			}
+		}
+	}
+	
+	s:STATE_MYSORE = {
+		region_state:NZH = {
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 2847316
+			}
+			create_pop = {
+				culture = kannada
+				religion = sunni
+				size = 932648
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 76342
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 48216
+			}
+			create_pop = {
+				culture = deccani
+				religion = hindu
+				size = 186734
+			}
+		}
+		region_state:KMS = {
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 5227314
+			}
+			create_pop = {
+				culture = kannada
+				religion = jain
+				size = 29728
+			}
+			create_pop = {
+				culture = kannada
+				religion = protestant
+				size = 248217
+			}
+			create_pop = {
+				culture = kannada
+				religion = sunni
+				size = 712463
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 227836
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 4568217
+			}
+			create_pop = {
+				culture = kannada
+				religion = sunni
+				size = 612843
+			}
+			create_pop = {
+				culture = malayalam
+				religion = catholic
+				size = 24186
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 148732
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 84652
+			}
+		}
+	}
+	s:STATE_TULU = {
+		region_state:ROI = {
+			create_pop = {
+				culture = tulu
+				religion = hindu
+				size = 154082
+			}
+			create_pop = {
+				culture = tulu
+				religion = protestant
+				size = 32645
+			}
+		}
+		region_state:KMS = {
+			create_pop = {
+				culture = tulu
+				religion = hindu
+				size = 77792
+			}
+			create_pop = {
+				culture = tulu
+				religion = protestant
+				size = 15572
+			}
+		}
+	}
+	
+	s:STATE_TRAVANCORE = {
+		region_state:KTV = {
+			create_pop = {
+				culture = malayalam
+				religion = hindu
+				size = 3519274
+			}
+			create_pop = {
+				culture = malayalam
+				religion = protestant
+				size = 1478362
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 82367
+			}
+			create_pop = {
+				culture = malayalam
+				religion = sunni
+				size = 953418
+			}
+			create_pop = {
+				culture = tamil
+				religion = catholic
+				size = 23919
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = malayalam
+				religion = hindu
+				size = 2817364
+			}
+			create_pop = {
+				culture = malayalam
+				religion = sunni
+				size = 1764285
+			}
+			create_pop = {
+				culture = malayalam
+				religion = protestant
+				size = 804732
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 16382
+			}
+		}
+		region_state:KCC = {
+			create_pop = {
+				culture = malayalam
+				religion = hindu
+				size = 708531
+			}
+			create_pop = {
+				culture = malayalam
+				religion = protestant
+				size = 471284
+			}
+			create_pop = {
+				culture = malayalam
+				religion = sunni
+				size = 270946
+			}
+			create_pop = {
+				culture = malayalam
+				religion = catholic
+				size = 13221
+			}
+		}
+	}
+	
+	s:STATE_KONGU = {
+		region_state:ROI = {
+			create_pop = {
+				culture = kongu
+				religion = hindu
+				size = 4478216
+			}
+			create_pop = {
+				culture = kongu
+				religion = sunni
+				size = 214736
+			}
+			create_pop = {
+				culture = tamil
+				religion = shiite
+				size = 128463
+			}
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 118472
+			}
+			create_pop = {
+				culture = malayalam
+				religion = hindu
+				size = 42430
+			}
+		}
+	}
+	s:STATE_MADRAS = {
+		region_state:FRN = {
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 182736
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 28463
+			}
+			create_pop = {
+				culture = french
+				religion = catholic
+				size = 9173
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = tamil
+				religion = catholic
+				size = 62418
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 24618372
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 1984726
+			}
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 341862
+			}
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 152757
+			}
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 52452
+			}
+		}
+		region_state:TPD = {
+			create_pop = {
+				culture = tamil
+				religion = hindu
+				size = 371842
+			}
+			create_pop = {
+				culture = tamil
+				religion = sunni
+				size = 28416
+			}
+			create_pop = {
+				culture = tamil
+				religion = protestant
+				size = 34287
+			}
+		}
+	}
+	
+	s:STATE_MARATHWADA = {
+		region_state:NZH = {
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 4018263
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 1084726
+			}
+			create_pop = {
+				culture = deccani
+				religion = hindu
+				size = 84217
+			}
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 61283
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 21364
+			}
+		}
+	}
+	s:STATE_HYDERABAD = {
+		region_state:NZH = {
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 3158264
+			}
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 1119201
+				pop_type = slaves
+			}
+			create_pop = {
+				culture = telegu
+				religion = sunni
+				size = 1089426
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 2164837
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 16817
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 12819
+				pop_type = clergy
+			}
+			create_pop = {
+				culture = deccani
+				religion = hindu
+				size = 238472
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 634218
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 115964
+			}
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 141834
+				pop_type = slaves
+			}
+		}
+	}
+	
+	s:STATE_GOA = {
+		region_state:PRT = {
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 318472
+			}
+			create_pop = {
+				culture = marathi
+				religion = catholic
+				size = 2918
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = marathi #konkani
+				religion = catholic
+				size = 214736
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 41827
+			}
+			create_pop = {
+				culture = portuguese
+				religion = catholic
+				size = 5681
+				pop_type = bureaucrats
+			}
+			create_pop = {
+				culture = marathi #konkani
+				religion = hindu
+				size = 38216
+			}
+			create_pop = {
+				culture = marathi
+				religion = jain
+				size = 11298
+			}
+		}
+	}
+	s:STATE_BOMBAY = {
+		region_state:ROI = {
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 7821634
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 1028473
+			}
+			create_pop = {
+				culture = marathi
+				religion = protestant
+				size = 218364
+			}
+			create_pop = {
+				culture = marathi
+				religion = shiite
+				size = 38472
+			}
+			create_pop = {
+				culture = gujarati
+				religion = hindu
+				size = 62184
+			}
+			create_pop = {
+				culture = gujarati
+				religion = jain
+				size = 41836
+			}
+			create_pop = {
+				culture = parsi
+				religion = mazdayasna
+				size = 18674
+			}
+		}
+		region_state:BKP = {
+			create_pop = {
+				culture = marathi
+				religion = hindu
+				size = 406673
+			}
+			create_pop = {
+				culture = marathi
+				religion = jain
+				size = 28642
+			}
+			create_pop = {
+				culture = marathi
+				religion = sunni
+				size = 128736
+			}
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 31874
+			}
+			create_pop = {
+				culture = kannada
+				religion = sunni
+				size = 9042
+			}
+		}
+	}
+	s:STATE_KURNOOL = {
+		region_state:ROI = {
+			create_pop = {
+				culture = telegu
+				religion = hindu
+				size = 6551824
+			}
+			create_pop = {
+				culture = telegu
+				religion = sunni
+				size = 1042837
+			}
+			create_pop = {
+				culture = telegu
+				religion = protestant
+				size = 33566
+			}
+			create_pop = {
+				culture = kannada
+				religion = hindu
+				size = 30120
+			}
+		}
+	}
+	s:STATE_BUNDELKHAND = {
+		region_state:CBN = {
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 842615
+			}
+			create_pop = {
+				culture = bundeli
+				religion = sunni
+				size = 142736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 82384
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 42615
+			}
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 18417
+			}
+		}
+		region_state:CBG = {
+			create_pop = {
+				culture = bageli
+				religion = hindu
+				size = 3142615
+			}
+			create_pop = {
+				culture = bageli
+				religion = sunni
+				size = 684217
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 182615
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 84736
+			}
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 82384
+			}
+			create_pop = {
+				culture = bageli
+				religion = animist
+				size = 18417
+			}
+		}
+		region_state:CSR = {
+			create_pop = {
+				culture = gondi
+				religion = animist
+				size = 382615
+			}
+			create_pop = {
+				culture = gondi
+				religion = sunni
+				size = 142736
+			}
+			create_pop = {
+				culture = bageli
+				religion = hindu
+				size = 168417
+			}
+			create_pop = {
+				culture = bageli
+				religion = sunni
+				size = 62384
+			}
+			create_pop = {
+				culture = bundeli
+				religion = hindu
+				size = 42615
+			}
+			create_pop = {
+				culture = deccani
+				religion = sunni
+				size = 18417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 18472
+			}
+			create_pop = {
+				culture = gondi
+				religion = protestant
+				size = 7014
+			}
+		}
+	}
+	
+	s:STATE_KUMAON = {
+		region_state:PTG = {
+			create_pop = {
+				culture = pahari
+				size = 173599
+			}
+			create_pop = {
+				culture = hindustani
+				size = 10102
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 9121
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = kumaoni
+				religion = hindu
+				size = 1042849
+			}
+			create_pop = {
+				culture = pahari
+				religion = hindu
+				size = 6842924
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 85736
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 42417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 15493
+			}
+		}
+	}
+	s:STATE_BRAJ = {
+		region_state:ROI = {
+			create_pop = {
+				culture = braj
+				religion = hindu
+				size = 6142736
+			}
+			create_pop = {
+				culture = braj
+				religion = sunni
+				size = 1184215
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 684217
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 421384
+			}
+			create_pop = {
+				culture = braj
+				religion = shiite
+				size = 96382
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 74681
+			}
+		}
+	}
+	s:STATE_AGRA = {
+		region_state:RMP = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 268315
+			}
+			create_pop = {
+				culture = braj
+				religion = hindu
+				size = 142684
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 121746
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 18263
+			}
+			create_pop = {
+				culture = kumaoni
+				religion = hindu
+				size = 14206
+			}
+			create_pop = {
+				culture = pahari
+				religion = hindu
+				size = 9203
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 7281
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 919
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 7142684
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 3184215
+			}
+			create_pop = {
+				culture = hindustani
+				religion = shiite
+				size = 214736
+			}
+			create_pop = {
+				culture = braj
+				religion = hindu
+				size = 1142615
+			}
+			create_pop = {
+				culture = avadhi
+				religion = hindu
+				size = 846382
+			}
+			create_pop = {
+				culture = avadhi
+				religion = sunni
+				size = 659716
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 196384
+			}
+		}
+	}
+	
+	s:STATE_HIMACHAL = {
+		region_state:PTG = {
+			create_pop = {
+				culture = pahari
+				religion = hindu
+				size = 1384217
+			}
+			create_pop = {
+				culture = kumaoni
+				religion = hindu
+				size = 82436
+			}
+			create_pop = {
+				culture = tibetan
+				religion = theravada
+				size = 249192
+			}
+			create_pop = {
+				culture = hindustani
+				religion = jain
+				size = 1928
+			}
+		}
+		region_state:ROI = {
+			create_pop = {
+				culture = kumaoni
+				religion = hindu
+				size = 1127351
+			}
+			create_pop = {
+				culture = pahari
+				religion = hindu
+				size = 736601
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 96382
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sunni
+				size = 61032
+			}
+		}
+	}
+	s:STATE_HILL_PUNJAB = {
+		region_state:ROI = {
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 5542615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 5284736
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 182519
+			}
+			create_pop = {
+				culture = panjabi
+				religion = shiite
+				size = 42959
+			}
+			create_pop = {
+				culture = hindustani
+				religion = sikh
+				size = 168417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 468271
+			}
+		}
+		region_state:PPS = {
+			create_pop = {
+				culture = panjabi
+				religion = sikh
+				size = 1428615
+			}
+			create_pop = {
+				culture = panjabi
+				religion = hindu
+				size = 1042736
+			}
+			create_pop = {
+				culture = panjabi
+				religion = sunni
+				size = 412846
+			}
+			create_pop = {
+				culture = panjabi
+				religion = shiite
+				size = 28417
+			}
+			create_pop = {
+				culture = hindustani
+				religion = hindu
+				size = 96382
+			}
+		}
+	}
+}
